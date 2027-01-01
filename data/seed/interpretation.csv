@@ -1,0 +1,1005 @@
+﻿combo_key,lang,content_type,summary,advice,tags,source_id,version
+SUN_ARIES,zh,natal_sign,行動直接、敢當第一,先想三秒再衝，成果更穩。,personality,NTEXT,1
+SUN_ARIES,en,natal_sign,Direct and quick to lead,pause before you charge and results last.,personality,NTEXT,1
+SUN_TAURUS,zh,natal_sign,踏實有耐心，重視安全感與品質,別因為習慣而拒絕改變。,personality,NTEXT,1
+SUN_TAURUS,en,natal_sign,"Patient and steady, you value security and quality",don’t refuse change out of habit.,personality,NTEXT,1
+SUN_GEMINI,zh,natal_sign,反應快、好奇心強，擅長連結人與資訊,專注一件事會走得更遠。,personality,NTEXT,1
+SUN_GEMINI,en,natal_sign,"Quick, curious and good at linking people and ideas",focus takes you further.,personality,NTEXT,1
+SUN_CANCER,zh,natal_sign,重感情、會照顧人，把家人放心上,也要記得照顧自己。,personality,NTEXT,1
+SUN_CANCER,en,natal_sign,Caring and loyal to your people,remember to care for yourself too.,personality,NTEXT,1
+SUN_LEO,zh,natal_sign,自信大方，天生有舞台感,掌聲之外，也要看見別人的努力。,personality,NTEXT,1
+SUN_LEO,en,natal_sign,"Confident and warm, at home on stage",notice others’ efforts beyond the applause.,personality,NTEXT,1
+SUN_VIRGO,zh,natal_sign,細心負責，總想把事情做好,允許自己做到八十分就好。,personality,NTEXT,1
+SUN_VIRGO,en,natal_sign,"Careful and responsible, always improving things",let good enough be enough.,personality,NTEXT,1
+SUN_LIBRA,zh,natal_sign,重視公平與和諧，善於合作,做決定時也要說出自己的想法。,personality,NTEXT,1
+SUN_LIBRA,en,natal_sign,"Fair, gracious and cooperative",say what you want when it is time to decide.,personality,NTEXT,1
+SUN_SCORPIO,zh,natal_sign,專注深刻，一旦認定就投入到底,學會放手會更自在。,personality,NTEXT,1
+SUN_SCORPIO,en,natal_sign,Intense and all-in once you commit,learning to let go sets you free.,personality,NTEXT,1
+SUN_SAGITTARIUS,zh,natal_sign,樂觀愛自由，總在尋找更大的世界,答應的事要記得做完。,personality,NTEXT,1
+SUN_SAGITTARIUS,en,natal_sign,"Optimistic and free, always seeking a wider world",finish what you promise.,personality,NTEXT,1
+SUN_CAPRICORN,zh,natal_sign,有目標、肯努力，重視長遠成果,別把休息當成浪費。,personality,NTEXT,1
+SUN_CAPRICORN,en,natal_sign,Ambitious and hardworking with a long view,rest is not a waste.,personality,NTEXT,1
+SUN_AQUARIUS,zh,natal_sign,獨立有創見，關心群體與未來,偶爾也讓人靠近你的感受。,personality,NTEXT,1
+SUN_AQUARIUS,en,natal_sign,"Independent and original, you care about the group and the future",let people near your feelings.,personality,NTEXT,1
+SUN_PISCES,zh,natal_sign,溫柔有想像力，能體會別人的心情,界線清楚才不會累。,personality,NTEXT,1
+SUN_PISCES,en,natal_sign,"Gentle, imaginative and empathetic",clear limits keep you from wearing out.,personality,NTEXT,1
+MOON_ARIES,zh,natal_sign,情緒來得快去得也快，需要立刻行動,生氣時先離開現場。,emotion,NTEXT,1
+MOON_ARIES,en,natal_sign,Feelings flare and pass quickly and want action,step away when angry.,emotion,NTEXT,1
+MOON_TAURUS,zh,natal_sign,需要穩定、美食與熟悉的環境才安心,變動時給自己緩衝。,emotion,NTEXT,1
+MOON_TAURUS,en,natal_sign,"Stability, good food and familiar places calm you",allow a buffer when things change.,emotion,NTEXT,1
+MOON_GEMINI,zh,natal_sign,靠聊天和吸收新知整理心情,想太多時讓身體動一動。,emotion,NTEXT,1
+MOON_GEMINI,en,natal_sign,You sort feelings by talking and learning,move your body when you overthink.,emotion,NTEXT,1
+MOON_CANCER,zh,natal_sign,情感細膩，重視家與回憶,受傷時直接說，別只退進殼裡。,emotion,NTEXT,1
+MOON_CANCER,en,natal_sign,"Tender, home-loving and nostalgic",say you are hurt instead of retreating.,emotion,NTEXT,1
+MOON_LEO,zh,natal_sign,需要被看見與欣賞，熱情大方,沒有掌聲時也要肯定自己。,emotion,NTEXT,1
+MOON_LEO,en,natal_sign,You need to be seen and are generous,affirm yourself when no one claps.,emotion,NTEXT,1
+MOON_VIRGO,zh,natal_sign,把事情做好才安心，習慣默默付出,別把擔心當成責任。,emotion,NTEXT,1
+MOON_VIRGO,en,natal_sign,You feel safe when things are in order and help quietly,worry is not a duty.,emotion,NTEXT,1
+MOON_LIBRA,zh,natal_sign,喜歡平和與陪伴，不愛衝突,自己的不滿也值得說出來。,emotion,NTEXT,1
+MOON_LIBRA,en,natal_sign,You like peace and company and avoid conflict,your complaints deserve a voice.,emotion,NTEXT,1
+MOON_SCORPIO,zh,natal_sign,感受強烈、不輕易表露,找一個信得過的人說出來。,emotion,NTEXT,1
+MOON_SCORPIO,en,natal_sign,You feel deeply and hide it,tell one person you trust.,emotion,NTEXT,1
+MOON_SAGITTARIUS,zh,natal_sign,需要自由與新鮮感，心情容易開朗,別用玩笑帶過難過。,emotion,NTEXT,1
+MOON_SAGITTARIUS,en,natal_sign,You need freedom and fresh views and cheer up easily,don’t joke past sadness.,emotion,NTEXT,1
+MOON_CAPRICORN,zh,natal_sign,習慣自己承擔，情緒比較克制,求助不是軟弱。,emotion,NTEXT,1
+MOON_CAPRICORN,en,natal_sign,You carry things alone and hold feelings in,asking for help is not weakness.,emotion,NTEXT,1
+MOON_AQUARIUS,zh,natal_sign,需要空間，習慣用理性看情緒,先承認感受再分析。,emotion,NTEXT,1
+MOON_AQUARIUS,en,natal_sign,You need space and view feelings logically,admit them before analysing.,emotion,NTEXT,1
+MOON_PISCES,zh,natal_sign,敏感有同理心，容易吸收周圍的情緒,每天留一段獨處。,emotion,NTEXT,1
+MOON_PISCES,en,natal_sign,"Sensitive and empathetic, you absorb the mood around you",keep daily alone time.,emotion,NTEXT,1
+MERCURY_ARIES,zh,natal_sign,說話直接、決定快,重要的話多等一分鐘再說。,communication,NTEXT,1
+MERCURY_ARIES,en,natal_sign,You speak straight and decide fast,wait a minute before the important lines.,communication,NTEXT,1
+MERCURY_TAURUS,zh,natal_sign,想得慢但扎實，記得牢,別太快否定新想法。,communication,NTEXT,1
+MERCURY_TAURUS,en,natal_sign,You think slowly but solidly and remember well,don’t dismiss new ideas too soon.,communication,NTEXT,1
+MERCURY_GEMINI,zh,natal_sign,反應快、口才好、興趣廣,挑一個主題深入會更有力。,communication,NTEXT,1
+MERCURY_GEMINI,en,natal_sign,"Quick, articulate and broadly curious",go deep on one subject for more impact.,communication,NTEXT,1
+MERCURY_CANCER,zh,natal_sign,靠感覺與記憶思考，說話體貼,別把別人的話都往心裡放。,communication,NTEXT,1
+MERCURY_CANCER,en,natal_sign,You think through feeling and memory and speak kindly,don’t take every word to heart.,communication,NTEXT,1
+MERCURY_LEO,zh,natal_sign,表達有自信、有感染力,也要留時間聽別人說完。,communication,NTEXT,1
+MERCURY_LEO,en,natal_sign,You express yourself with confidence and flair,let others finish.,communication,NTEXT,1
+MERCURY_VIRGO,zh,natal_sign,分析細、邏輯清楚，擅長整理,別讓細節蓋過重點。,communication,NTEXT,1
+MERCURY_VIRGO,en,natal_sign,"Analytical, logical and organised",keep details from burying the point.,communication,NTEXT,1
+MERCURY_LIBRA,zh,natal_sign,會從兩面看事情，說話得體,比較完就要下決定。,communication,NTEXT,1
+MERCURY_LIBRA,en,natal_sign,You see both sides and speak with tact,"once compared, decide.",communication,NTEXT,1
+MERCURY_SCORPIO,zh,natal_sign,觀察敏銳，問題問到核心,懷疑之前先求證。,communication,NTEXT,1
+MERCURY_SCORPIO,en,natal_sign,"Perceptive, you ask the core question",check before you suspect.,communication,NTEXT,1
+MERCURY_SAGITTARIUS,zh,natal_sign,想法開闊，喜歡談大方向,數字與細節要再確認。,communication,NTEXT,1
+MERCURY_SAGITTARIUS,en,natal_sign,"Broad-minded, you love the big picture",double-check numbers and details.,communication,NTEXT,1
+MERCURY_CAPRICORN,zh,natal_sign,思考有結構，重視實際可行,偶爾也讓想像力出來走走。,communication,NTEXT,1
+MERCURY_CAPRICORN,en,natal_sign,Structured and practical in thought,let imagination out now and then.,communication,NTEXT,1
+MERCURY_AQUARIUS,zh,natal_sign,想法新穎，看得到趨勢,說明時用別人聽得懂的話。,communication,NTEXT,1
+MERCURY_AQUARIUS,en,natal_sign,Original and quick to spot trends,explain in words others follow.,communication,NTEXT,1
+MERCURY_PISCES,zh,natal_sign,靠直覺與圖像思考，適合創作,重要的事要寫下來。,communication,NTEXT,1
+MERCURY_PISCES,en,natal_sign,"You think in images and intuition, good for creating",write key things down.,communication,NTEXT,1
+VENUS_ARIES,zh,natal_sign,喜歡就主動，愛情來得熱烈,熱度之後也要經營。,love,NTEXT,1
+VENUS_ARIES,en,natal_sign,You pursue what you like and love burns bright,tend it after the spark.,love,NTEXT,1
+VENUS_TAURUS,zh,natal_sign,重視穩定與感官享受，感情長久,別把擁有當成安全感。,love,NTEXT,1
+VENUS_TAURUS,en,natal_sign,You love stability and comfort and stay long,possession is not security.,love,NTEXT,1
+VENUS_GEMINI,zh,natal_sign,喜歡聊得來的人，關係要有新鮮感,承諾前先想清楚。,love,NTEXT,1
+VENUS_GEMINI,en,natal_sign,You like people you can talk to and need variety,think before you commit.,love,NTEXT,1
+VENUS_CANCER,zh,natal_sign,用照顧表達愛，重視家的感覺,需要什麼要直接說。,love,NTEXT,1
+VENUS_CANCER,en,natal_sign,You love by caring and want a homely bond,say what you need.,love,NTEXT,1
+VENUS_LEO,zh,natal_sign,愛得大方，喜歡浪漫與驚喜,付出不必等掌聲。,love,NTEXT,1
+VENUS_LEO,en,natal_sign,Generous and romantic in love,give without waiting for applause.,love,NTEXT,1
+VENUS_VIRGO,zh,natal_sign,用實際行動表達關心，標準高,別太快挑剔自己或對方。,love,NTEXT,1
+VENUS_VIRGO,en,natal_sign,You show care through deeds and hold high standards,go easy on faults.,love,NTEXT,1
+VENUS_LIBRA,zh,natal_sign,有品味、懂相處，重視平等,別為了和諧委屈自己。,love,NTEXT,1
+VENUS_LIBRA,en,natal_sign,"Tasteful and sociable, you value equality",don’t shrink yourself for harmony.,love,NTEXT,1
+VENUS_SCORPIO,zh,natal_sign,愛得深、重視忠誠,信任比試探更能留住人。,love,NTEXT,1
+VENUS_SCORPIO,en,natal_sign,You love deeply and prize loyalty,trust keeps people better than tests.,love,NTEXT,1
+VENUS_SAGITTARIUS,zh,natal_sign,喜歡一起探索的伴侶，討厭被綁住,自由與承諾可以並存。,love,NTEXT,1
+VENUS_SAGITTARIUS,en,natal_sign,"You want a partner to explore with, not a cage",freedom and commitment can coexist.,love,NTEXT,1
+VENUS_CAPRICORN,zh,natal_sign,對感情認真，重視責任與未來,也要留一點輕鬆。,love,NTEXT,1
+VENUS_CAPRICORN,en,natal_sign,"Serious about love, duty and the future",leave room for fun.,love,NTEXT,1
+VENUS_AQUARIUS,zh,natal_sign,像朋友一樣相處最自在,偶爾要說出「我在乎你」。,love,NTEXT,1
+VENUS_AQUARIUS,en,natal_sign,You love best as friends,say “I care about you” sometimes.,love,NTEXT,1
+VENUS_PISCES,zh,natal_sign,浪漫、願意付出,看清對方真實的樣子再投入。,love,NTEXT,1
+VENUS_PISCES,en,natal_sign,Romantic and giving,see the real person before you give all.,love,NTEXT,1
+MARS_ARIES,zh,natal_sign,行動快、不怕競爭,開始之後記得把它完成。,personality,NTEXT,1
+MARS_ARIES,en,natal_sign,Fast and unafraid of rivals,finish what you start.,personality,NTEXT,1
+MARS_TAURUS,zh,natal_sign,動作慢但持久，一步一步到位,別撐到爆發才說。,personality,NTEXT,1
+MARS_TAURUS,en,natal_sign,"Slow but lasting, step by step",speak up before you explode.,personality,NTEXT,1
+MARS_GEMINI,zh,natal_sign,同時做很多事，靠腦力取勝,先完成一件再開下一件。,personality,NTEXT,1
+MARS_GEMINI,en,natal_sign,You juggle tasks and win by wit,finish one before the next.,personality,NTEXT,1
+MARS_CANCER,zh,natal_sign,為了保護在乎的人會很有力量,生氣時別冷戰。,personality,NTEXT,1
+MARS_CANCER,en,natal_sign,You fight for those you love,avoid the silent treatment.,personality,NTEXT,1
+MARS_LEO,zh,natal_sign,有熱情、有氣勢，適合帶頭,別把意見不同當成挑戰。,personality,NTEXT,1
+MARS_LEO,en,natal_sign,"Passionate and bold, made to lead",disagreement is not a challenge.,personality,NTEXT,1
+MARS_VIRGO,zh,natal_sign,做事精準有方法,求好的同時也要放過自己。,personality,NTEXT,1
+MARS_VIRGO,en,natal_sign,Precise and methodical,aim high without being hard on yourself.,personality,NTEXT,1
+MARS_LIBRA,zh,natal_sign,靠合作推動事情，不愛正面衝突,該爭取時要開口。,personality,NTEXT,1
+MARS_LIBRA,en,natal_sign,You move things through cooperation and avoid clashes,speak up when it matters.,personality,NTEXT,1
+MARS_SCORPIO,zh,natal_sign,意志強、能忍耐，不達目的不放手,別把精力用在報復。,personality,NTEXT,1
+MARS_SCORPIO,en,natal_sign,Strong-willed and enduring,don’t spend energy on revenge.,personality,NTEXT,1
+MARS_SAGITTARIUS,zh,natal_sign,敢冒險、衝勁足,先看路線再出發。,personality,NTEXT,1
+MARS_SAGITTARIUS,en,natal_sign,Adventurous and driven,check the route before you go.,personality,NTEXT,1
+MARS_CAPRICORN,zh,natal_sign,有紀律、有耐力，適合長期目標,別只用成果衡量自己。,personality,NTEXT,1
+MARS_CAPRICORN,en,natal_sign,Disciplined with stamina for long goals,you are more than your results.,personality,NTEXT,1
+MARS_AQUARIUS,zh,natal_sign,用新方法解決問題，不愛被指揮,合作時先說明想法。,personality,NTEXT,1
+MARS_AQUARIUS,en,natal_sign,You solve things in new ways and dislike orders,explain your idea to the team.,personality,NTEXT,1
+MARS_PISCES,zh,natal_sign,隨感覺行動，適合藝術與助人,訂下期限才不會散掉。,personality,NTEXT,1
+MARS_PISCES,en,natal_sign,"You act on feeling, good for art and helping",deadlines keep you together.,personality,NTEXT,1
+JUPITER_ARIES,zh,natal_sign,主動嘗試就有好運,別因為太有把握而跳過準備。,growth,NTEXT,1
+JUPITER_ARIES,en,natal_sign,Luck follows when you take the first step,don’t skip preparation.,growth,NTEXT,1
+JUPITER_TAURUS,zh,natal_sign,在累積資源與耐心上有福氣,享受之餘留意過量。,growth,NTEXT,1
+JUPITER_TAURUS,en,natal_sign,Blessed in building resources patiently,watch for excess.,growth,NTEXT,1
+JUPITER_GEMINI,zh,natal_sign,學習、寫作與人脈帶來機會,別什麼都想學。,growth,NTEXT,1
+JUPITER_GEMINI,en,natal_sign,"Study, writing and contacts bring openings",you can’t learn it all.,growth,NTEXT,1
+JUPITER_CANCER,zh,natal_sign,家庭與照顧他人帶來福氣,付出要有限度。,growth,NTEXT,1
+JUPITER_CANCER,en,natal_sign,Family and caring bring good fortune,give within limits.,growth,NTEXT,1
+JUPITER_LEO,zh,natal_sign,自信與創意會打開機會,大方之外也要算清楚。,growth,NTEXT,1
+JUPITER_LEO,en,natal_sign,Confidence and creativity open doors,"be generous, but do the sums.",growth,NTEXT,1
+JUPITER_VIRGO,zh,natal_sign,把小事做好就會被看見,別讓擔心縮小了格局。,growth,NTEXT,1
+JUPITER_VIRGO,en,natal_sign,Small things done well get noticed,don’t let worry shrink your view.,growth,NTEXT,1
+JUPITER_LIBRA,zh,natal_sign,合作與好人緣帶來成長,別只靠別人幫你決定。,growth,NTEXT,1
+JUPITER_LIBRA,en,natal_sign,Partnership and goodwill help you grow,don’t let others decide for you.,growth,NTEXT,1
+JUPITER_SCORPIO,zh,natal_sign,深入研究與共享資源是你的強項,用信任代替控制。,growth,NTEXT,1
+JUPITER_SCORPIO,en,natal_sign,Deep research and shared resources are your strength,trust over control.,growth,NTEXT,1
+JUPITER_SAGITTARIUS,zh,natal_sign,眼界寬，教學、旅行與信念帶來好運,說到要做到。,growth,NTEXT,1
+JUPITER_SAGITTARIUS,en,natal_sign,"Wide horizons: teaching, travel and belief bring luck",keep your word.,growth,NTEXT,1
+JUPITER_CAPRICORN,zh,natal_sign,踏實爬升，成就來得慢但穩,也要相信自己值得。,growth,NTEXT,1
+JUPITER_CAPRICORN,en,natal_sign,You climb steadily and success comes slow but sure,believe you deserve it.,growth,NTEXT,1
+JUPITER_AQUARIUS,zh,natal_sign,群體、創新與公益帶來機會,理想要配上做法。,growth,NTEXT,1
+JUPITER_AQUARIUS,en,natal_sign,"Groups, innovation and causes bring openings",match ideals with method.,growth,NTEXT,1
+JUPITER_PISCES,zh,natal_sign,善意與直覺會帶來幫助,分清楚幫忙與犧牲。,growth,NTEXT,1
+JUPITER_PISCES,en,natal_sign,Kindness and intuition bring support,helping is not sacrificing.,growth,NTEXT,1
+SATURN_ARIES,zh,natal_sign,課題是建立自信與主動,慢慢來，也算有勇氣。,life_lesson,NTEXT,1
+SATURN_ARIES,en,natal_sign,Your lesson is confidence and initiative,going slowly is brave too.,life_lesson,NTEXT,1
+SATURN_TAURUS,zh,natal_sign,課題是金錢與安全感,存下的不只是錢，也是信心。,life_lesson,NTEXT,1
+SATURN_TAURUS,en,natal_sign,Your lesson is money and security,you save confidence as well as cash.,life_lesson,NTEXT,1
+SATURN_GEMINI,zh,natal_sign,課題是專注學習與清楚表達,準備充分就敢開口。,life_lesson,NTEXT,1
+SATURN_GEMINI,en,natal_sign,Your lesson is focus and clear speech,preparation gives you a voice.,life_lesson,NTEXT,1
+SATURN_CANCER,zh,natal_sign,課題是情感與家庭責任,允許自己也被照顧。,life_lesson,NTEXT,1
+SATURN_CANCER,en,natal_sign,Your lesson is feeling and family duty,let yourself be cared for.,life_lesson,NTEXT,1
+SATURN_LEO,zh,natal_sign,課題是相信自己的創造力,不必完美才站上台。,life_lesson,NTEXT,1
+SATURN_LEO,en,natal_sign,Your lesson is trusting your creativity,you need not be perfect to step up.,life_lesson,NTEXT,1
+SATURN_VIRGO,zh,natal_sign,課題是放下過度要求,規律比完美更重要。,life_lesson,NTEXT,1
+SATURN_VIRGO,en,natal_sign,Your lesson is easing harsh standards,routine beats perfection.,life_lesson,NTEXT,1
+SATURN_LIBRA,zh,natal_sign,課題是公平而長久的關係,先談清楚再承諾。,life_lesson,NTEXT,1
+SATURN_LIBRA,en,natal_sign,"Your lesson is fair, lasting bonds",talk it through before you commit.,life_lesson,NTEXT,1
+SATURN_SCORPIO,zh,natal_sign,課題是信任與分享,把控制慾換成耐心。,life_lesson,NTEXT,1
+SATURN_SCORPIO,en,natal_sign,Your lesson is trust and sharing,trade control for patience.,life_lesson,NTEXT,1
+SATURN_SAGITTARIUS,zh,natal_sign,課題是找到可以實踐的信念,大目標要拆小步。,life_lesson,NTEXT,1
+SATURN_SAGITTARIUS,en,natal_sign,Your lesson is a belief you can live by,cut big goals into steps.,life_lesson,NTEXT,1
+SATURN_CAPRICORN,zh,natal_sign,責任感強、耐得住磨練,成功之外也要有生活。,life_lesson,NTEXT,1
+SATURN_CAPRICORN,en,natal_sign,Strong duty and staying power,have a life beyond success.,life_lesson,NTEXT,1
+SATURN_AQUARIUS,zh,natal_sign,適合把新想法變成制度,別把距離當成保護。,life_lesson,NTEXT,1
+SATURN_AQUARIUS,en,natal_sign,You can turn new ideas into systems,distance is not protection.,life_lesson,NTEXT,1
+SATURN_PISCES,zh,natal_sign,課題是界線與現實感,把慈悲放進可行的計畫裡。,life_lesson,NTEXT,1
+SATURN_PISCES,en,natal_sign,Your lesson is limits and realism,put compassion into workable plans.,life_lesson,NTEXT,1
+URANUS_ARIES,zh,natal_sign,這一代敢開創新路,你的改變從「我先做」開始。,generation,NTEXT,1
+URANUS_ARIES,en,natal_sign,Your generation breaks new ground,your change begins with going first.,generation,NTEXT,1
+URANUS_TAURUS,zh,natal_sign,這一代改變對金錢與資源的看法,你會找到不同的賺錢方式。,generation,NTEXT,1
+URANUS_TAURUS,en,natal_sign,Your generation rethinks money and resources,you find other ways to earn.,generation,NTEXT,1
+URANUS_GEMINI,zh,natal_sign,這一代改變溝通與學習方式,你的點子來得又快又新。,generation,NTEXT,1
+URANUS_GEMINI,en,natal_sign,Your generation changes how people talk and learn,your ideas come fast and fresh.,generation,NTEXT,1
+URANUS_CANCER,zh,natal_sign,這一代重新定義家庭,你適合打造自己的歸屬方式。,generation,NTEXT,1
+URANUS_CANCER,en,natal_sign,Your generation redefines family,build your own way to belong.,generation,NTEXT,1
+URANUS_LEO,zh,natal_sign,這一代要活出個人特色,你的創意不必和別人一樣。,generation,NTEXT,1
+URANUS_LEO,en,natal_sign,Your generation lives its individuality,your creativity need not match others’.,generation,NTEXT,1
+URANUS_VIRGO,zh,natal_sign,這一代革新工作與健康觀念,你擅長改良流程。,generation,NTEXT,1
+URANUS_VIRGO,en,natal_sign,Your generation renews work and health,you are good at improving methods.,generation,NTEXT,1
+URANUS_LIBRA,zh,natal_sign,這一代重新談平等關係,你需要有空間的伴侶。,generation,NTEXT,1
+URANUS_LIBRA,en,natal_sign,Your generation renegotiates equality,you need a partner who gives space.,generation,NTEXT,1
+URANUS_SCORPIO,zh,natal_sign,這一代敢碰禁忌與深層改變,你在危機中反而清醒。,generation,NTEXT,1
+URANUS_SCORPIO,en,natal_sign,Your generation faces taboos and deep change,crisis makes you clear-headed.,generation,NTEXT,1
+URANUS_SAGITTARIUS,zh,natal_sign,這一代想突破信念與國界,你適合走沒走過的路。,generation,NTEXT,1
+URANUS_SAGITTARIUS,en,natal_sign,Your generation crosses beliefs and borders,take the untried road.,generation,NTEXT,1
+URANUS_CAPRICORN,zh,natal_sign,這一代改寫制度與權威,你能在框架裡找到新做法。,generation,NTEXT,1
+URANUS_CAPRICORN,en,natal_sign,Your generation rewrites rules and authority,you find new ways within structure.,generation,NTEXT,1
+URANUS_AQUARIUS,zh,natal_sign,這一代重視科技與群體自由,你看得到未來的樣子。,generation,NTEXT,1
+URANUS_AQUARIUS,en,natal_sign,Your generation values technology and freedom together,you glimpse the future.,generation,NTEXT,1
+URANUS_PISCES,zh,natal_sign,這一代用直覺與想像力求變,你的靈感常突然出現。,generation,NTEXT,1
+URANUS_PISCES,en,natal_sign,Your generation changes through intuition,your inspiration arrives suddenly.,generation,NTEXT,1
+NEPTUNE_ARIES,zh,natal_sign,這一代對「重新開始」懷抱理想,把夢想化成第一步。,generation,NTEXT,1
+NEPTUNE_ARIES,en,natal_sign,Your generation idealises new beginnings,turn the dream into a first step.,generation,NTEXT,1
+NEPTUNE_TAURUS,zh,natal_sign,這一代想要更美好的物質生活,分清楚需要與想要。,generation,NTEXT,1
+NEPTUNE_TAURUS,en,natal_sign,Your generation dreams of a better material life,tell needs from wants.,generation,NTEXT,1
+NEPTUNE_GEMINI,zh,natal_sign,這一代被語言與媒體打動,訊息要多查證。,generation,NTEXT,1
+NEPTUNE_GEMINI,en,natal_sign,Your generation is moved by words and media,verify what you read.,generation,NTEXT,1
+NEPTUNE_CANCER,zh,natal_sign,這一代嚮往理想的家園,接受家人真實的樣子。,generation,NTEXT,1
+NEPTUNE_CANCER,en,natal_sign,Your generation longs for an ideal home,accept family as they are.,generation,NTEXT,1
+NEPTUNE_LEO,zh,natal_sign,這一代崇拜浪漫與明星,你的光芒不必模仿別人。,generation,NTEXT,1
+NEPTUNE_LEO,en,natal_sign,Your generation adores romance and stars,your light need not imitate.,generation,NTEXT,1
+NEPTUNE_VIRGO,zh,natal_sign,這一代想用服務改善世界,別忘了自己的健康。,generation,NTEXT,1
+NEPTUNE_VIRGO,en,natal_sign,Your generation wants to heal through service,mind your own health.,generation,NTEXT,1
+NEPTUNE_LIBRA,zh,natal_sign,這一代嚮往和平與理想關係,真實比完美更長久。,generation,NTEXT,1
+NEPTUNE_LIBRA,en,natal_sign,Your generation longs for peace and ideal love,real outlasts perfect.,generation,NTEXT,1
+NEPTUNE_SCORPIO,zh,natal_sign,這一代探索心理與神祕,深入之後記得回到日常。,generation,NTEXT,1
+NEPTUNE_SCORPIO,en,natal_sign,Your generation explores psyche and mystery,return to daily life after the dive.,generation,NTEXT,1
+NEPTUNE_SAGITTARIUS,zh,natal_sign,這一代追尋信仰與遠方,相信之前先求證。,generation,NTEXT,1
+NEPTUNE_SAGITTARIUS,en,natal_sign,Your generation seeks faith and far places,check before you believe.,generation,NTEXT,1
+NEPTUNE_CAPRICORN,zh,natal_sign,這一代對權威與成功有新想像,理想要能落地。,generation,NTEXT,1
+NEPTUNE_CAPRICORN,en,natal_sign,Your generation reimagines authority and success,ground the ideal.,generation,NTEXT,1
+NEPTUNE_AQUARIUS,zh,natal_sign,這一代夢想平等與科技帶來的未來,也要照顧眼前的人。,generation,NTEXT,1
+NEPTUNE_AQUARIUS,en,natal_sign,Your generation dreams of equality and technology,care for the people before you.,generation,NTEXT,1
+NEPTUNE_PISCES,zh,natal_sign,這一代有很深的慈悲與想像力,界線能保護你的善意。,generation,NTEXT,1
+NEPTUNE_PISCES,en,natal_sign,Your generation is deeply compassionate and imaginative,limits protect your kindness.,generation,NTEXT,1
+PLUTO_ARIES,zh,natal_sign,這一代用開創帶來巨變,力量用在建立，不只推翻。,generation,NTEXT,1
+PLUTO_ARIES,en,natal_sign,Your generation transforms by starting anew,"use power to build, not only to break.",generation,NTEXT,1
+PLUTO_TAURUS,zh,natal_sign,這一代改變財富與資源的規則,真正的價值不只在錢。,generation,NTEXT,1
+PLUTO_TAURUS,en,natal_sign,Your generation changes the rules of wealth,true worth is more than money.,generation,NTEXT,1
+PLUTO_GEMINI,zh,natal_sign,這一代改變資訊與思想,你的話有影響力，要慎用。,generation,NTEXT,1
+PLUTO_GEMINI,en,natal_sign,Your generation transforms information and thought,"your words carry weight, so choose them.",generation,NTEXT,1
+PLUTO_CANCER,zh,natal_sign,這一代重寫家庭與歸屬,療癒從自己的家開始。,generation,NTEXT,1
+PLUTO_CANCER,en,natal_sign,Your generation rewrites family and belonging,healing starts at home.,generation,NTEXT,1
+PLUTO_LEO,zh,natal_sign,這一代追求自我力量,領導是讓別人也發光。,generation,NTEXT,1
+PLUTO_LEO,en,natal_sign,Your generation seeks personal power,to lead is to let others shine.,generation,NTEXT,1
+PLUTO_VIRGO,zh,natal_sign,這一代改革工作與健康,從小習慣開始改變。,generation,NTEXT,1
+PLUTO_VIRGO,en,natal_sign,Your generation reforms work and health,change starts with small habits.,generation,NTEXT,1
+PLUTO_LIBRA,zh,natal_sign,這一代重塑婚姻與合作,平等需要雙方練習。,generation,NTEXT,1
+PLUTO_LIBRA,en,natal_sign,Your generation reshapes marriage and partnership,equality takes practice.,generation,NTEXT,1
+PLUTO_SCORPIO,zh,natal_sign,這一代敢面對深層真相,放下才能重生。,generation,NTEXT,1
+PLUTO_SCORPIO,en,natal_sign,Your generation faces deep truths,letting go makes rebirth possible.,generation,NTEXT,1
+PLUTO_SAGITTARIUS,zh,natal_sign,這一代改寫信念與全球觀,包容不同的答案。,generation,NTEXT,1
+PLUTO_SAGITTARIUS,en,natal_sign,Your generation rewrites belief and worldview,make room for other answers.,generation,NTEXT,1
+PLUTO_CAPRICORN,zh,natal_sign,這一代改變企業與權力結構,建立經得起考驗的事。,generation,NTEXT,1
+PLUTO_CAPRICORN,en,natal_sign,Your generation changes business and power,build what stands the test.,generation,NTEXT,1
+PLUTO_AQUARIUS,zh,natal_sign,這一代翻轉科技與社會,個人自由與群體要一起顧。,generation,NTEXT,1
+PLUTO_AQUARIUS,en,natal_sign,Your generation overturns technology and society,balance freedom with the group.,generation,NTEXT,1
+PLUTO_PISCES,zh,natal_sign,這一代深化靈性與慈悲,看清楚再付出。,generation,NTEXT,1
+PLUTO_PISCES,en,natal_sign,Your generation deepens spirit and compassion,see clearly before you give.,generation,NTEXT,1
+ASC_ARIES,zh,natal_sign,給人直率有活力的印象,初次見面可以放慢一點。,personality,NTEXT,1
+ASC_ARIES,en,natal_sign,You come across as direct and lively,slow down at first meetings.,personality,NTEXT,1
+ASC_TAURUS,zh,natal_sign,給人沉穩可靠的印象,試著主動打開話題。,personality,NTEXT,1
+ASC_TAURUS,en,natal_sign,You come across as calm and reliable,try opening the conversation.,personality,NTEXT,1
+ASC_GEMINI,zh,natal_sign,給人聰明健談的印象,讓人也看見你的專注。,personality,NTEXT,1
+ASC_GEMINI,en,natal_sign,You come across as bright and talkative,show your focus as well.,personality,NTEXT,1
+ASC_CANCER,zh,natal_sign,給人溫和親切的印象,不必照顧每一個人。,personality,NTEXT,1
+ASC_CANCER,en,natal_sign,You come across as gentle and kind,you need not look after everyone.,personality,NTEXT,1
+ASC_LEO,zh,natal_sign,給人自信耀眼的印象,真誠比氣勢更動人。,personality,NTEXT,1
+ASC_LEO,en,natal_sign,You come across as confident and radiant,sincerity moves people more than show.,personality,NTEXT,1
+ASC_VIRGO,zh,natal_sign,給人細心有禮的印象,放鬆一點會更好親近。,personality,NTEXT,1
+ASC_VIRGO,en,natal_sign,You come across as careful and polite,relax and people come closer.,personality,NTEXT,1
+ASC_LIBRA,zh,natal_sign,給人優雅好相處的印象,有主見會更有魅力。,personality,NTEXT,1
+ASC_LIBRA,en,natal_sign,You come across as graceful and easy to be with,a clear view adds charm.,personality,NTEXT,1
+ASC_SCORPIO,zh,natal_sign,給人神祕、有力量的印象,適時微笑能拉近距離。,personality,NTEXT,1
+ASC_SCORPIO,en,natal_sign,You come across as mysterious and strong,a smile closes the distance.,personality,NTEXT,1
+ASC_SAGITTARIUS,zh,natal_sign,給人開朗好奇的印象,細節做到位會更有說服力。,personality,NTEXT,1
+ASC_SAGITTARIUS,en,natal_sign,You come across as open and curious,handled details make you convincing.,personality,NTEXT,1
+ASC_CAPRICORN,zh,natal_sign,給人成熟穩重的印象,不妨讓人看見你的幽默。,personality,NTEXT,1
+ASC_CAPRICORN,en,natal_sign,You come across as mature and steady,let people see your humour.,personality,NTEXT,1
+ASC_AQUARIUS,zh,natal_sign,給人獨特有想法的印象,主動關心會讓人更想靠近。,personality,NTEXT,1
+ASC_AQUARIUS,en,natal_sign,You come across as unique and thoughtful,showing care draws people in.,personality,NTEXT,1
+ASC_PISCES,zh,natal_sign,給人柔和有藝術感的印象,說清楚立場才不會被誤會。,personality,NTEXT,1
+ASC_PISCES,en,natal_sign,You come across as soft and artistic,state your position to avoid confusion.,personality,NTEXT,1
+SUN_H1,zh,natal_house,你的重心是活出自己，走到哪裡都有存在感,也要為別人留位置。,personality,NTEXT,1
+SUN_H1,en,natal_house,You are here to be yourself and are noticed anywhere,leave room for others.,personality,NTEXT,1
+SUN_H2,zh,natal_house,靠建立自己的價值與收入得到自信,你不等於你擁有的東西。,personality|money,NTEXT,1
+SUN_H2,en,natal_house,Confidence comes from building worth and income,you are not what you own.,personality|money,NTEXT,1
+SUN_H3,zh,natal_house,在學習、表達與交流中發光,選重點說會更有力。,personality|communication,NTEXT,1
+SUN_H3,en,natal_house,You shine in learning and expression,choosing key points adds weight.,personality|communication,NTEXT,1
+SUN_H4,zh,natal_house,家與根源是你的力量來源,先安頓自己，再照顧家人。,personality|family,NTEXT,1
+SUN_H4,en,natal_house,Home and roots give you strength,"settle yourself, then tend the family.",personality|family,NTEXT,1
+SUN_H5,zh,natal_house,創作、玩樂與愛讓你發光,別只為掌聲而做。,personality|love,NTEXT,1
+SUN_H5,en,natal_house,"Creating, play and love make you shine",don’t do it only for applause.,personality|love,NTEXT,1
+SUN_H6,zh,natal_house,從把工作做好中得到成就感,忙碌之外也要照顧身體。,personality|health|career,NTEXT,1
+SUN_H6,en,natal_house,Good work gives you pride,care for your body beyond being busy.,personality|health|career,NTEXT,1
+SUN_H7,zh,natal_house,透過伴侶與合作認識自己,別在關係裡失去主見。,personality|love|social,NTEXT,1
+SUN_H7,en,natal_house,You find yourself through partners,keep your own view in the bond.,personality|love|social,NTEXT,1
+SUN_H8,zh,natal_house,在深度關係與危機中成長,分享能減輕壓力。,personality|money|inner,NTEXT,1
+SUN_H8,en,natal_house,You grow through deep ties and crises,sharing lightens the load.,personality|money|inner,NTEXT,1
+SUN_H9,zh,natal_house,進修、遠行與信念給你方向,把眼界化成行動。,personality|growth,NTEXT,1
+SUN_H9,en,natal_house,"Study, travel and belief guide you",turn vision into action.,personality|growth,NTEXT,1
+SUN_H10,zh,natal_house,事業與社會角色是人生重心,成功也要留時間給家人。,personality|career,NTEXT,1
+SUN_H10,en,natal_house,Career and public role are central,keep time for family too.,personality|career,NTEXT,1
+SUN_H11,zh,natal_house,在朋友與團體中找到使命,別忘了自己想要什麼。,personality|social,NTEXT,1
+SUN_H11,en,natal_house,You find purpose among friends and groups,remember what you want.,personality|social,NTEXT,1
+SUN_H12,zh,natal_house,在安靜與幕後得到力量,需要時讓人看見你的付出。,personality|inner,NTEXT,1
+SUN_H12,en,natal_house,"Quiet, behind-the-scenes work strengthens you",let it be seen when needed.,personality|inner,NTEXT,1
+MOON_H1,zh,natal_house,情緒寫在臉上，反應真實,心情不好時先照顧自己。,emotion|personality,NTEXT,1
+MOON_H1,en,natal_house,Your feelings show and are genuine,tend to yourself on bad days.,emotion|personality,NTEXT,1
+MOON_H2,zh,natal_house,財務穩定才安心,情緒低落時別靠購物。,emotion|money,NTEXT,1
+MOON_H2,en,natal_house,Financial stability calms you,don’t shop when low.,emotion|money,NTEXT,1
+MOON_H3,zh,natal_house,說出來、寫下來就會舒服,手足與鄰里對你很重要。,emotion|communication,NTEXT,1
+MOON_H3,en,natal_house,Talking and writing soothe you,siblings and neighbours matter.,emotion|communication,NTEXT,1
+MOON_H4,zh,natal_house,家是情緒的中心，念舊重感情,給自己一個安靜角落。,emotion|family,NTEXT,1
+MOON_H4,en,natal_house,Home is your emotional centre and you treasure the past,keep a quiet corner.,emotion|family,NTEXT,1
+MOON_H5,zh,natal_house,玩樂、創作與孩子讓你開心,別把心情交給戀情決定。,emotion|love,NTEXT,1
+MOON_H5,en,natal_house,"Play, creating and children delight you",don’t let romance rule your mood.,emotion|love,NTEXT,1
+MOON_H6,zh,natal_house,規律生活讓你安定，壓力容易反映在身體,定時休息。,emotion|health|career,NTEXT,1
+MOON_H6,en,natal_house,Routine steadies you and stress shows in the body,rest on schedule.,emotion|health|career,NTEXT,1
+MOON_H7,zh,natal_house,有人陪伴才安心，很會體察對方,也要學會獨處。,emotion|love|social,NTEXT,1
+MOON_H7,en,natal_house,Company calms you and you read others well,learn to be alone too.,emotion|love|social,NTEXT,1
+MOON_H8,zh,natal_house,感受深、直覺強,把心事說給信任的人聽。,emotion|money|inner,NTEXT,1
+MOON_H8,en,natal_house,"Deep feelings, strong intuition",tell your worries to someone you trust.,emotion|money|inner,NTEXT,1
+MOON_H9,zh,natal_house,旅行與學習能療癒你,心煩時換個環境。,emotion|growth,NTEXT,1
+MOON_H9,en,natal_house,Travel and study heal you,change the scene when troubled.,emotion|growth,NTEXT,1
+MOON_H10,zh,natal_house,工作表現會牽動心情，容易得到大眾好感,公私要分開。,emotion|career,NTEXT,1
+MOON_H10,en,natal_house,Work sways your mood and the public warms to you,separate job and self.,emotion|career,NTEXT,1
+MOON_H11,zh,natal_house,朋友像家人,選擇能互相支持的圈子。,emotion|social,NTEXT,1
+MOON_H11,en,natal_house,Friends feel like family,choose circles that support each other.,emotion|social,NTEXT,1
+MOON_H12,zh,natal_house,情緒藏得深，需要獨處充電,夢與直覺值得記錄。,emotion|inner,NTEXT,1
+MOON_H12,en,natal_house,Feelings run hidden and solitude recharges you,note dreams and hunches.,emotion|inner,NTEXT,1
+MERCURY_H1,zh,natal_house,腦筋動得快，靠說話給人印象,先聽再說更加分。,communication|personality,NTEXT,1
+MERCURY_H1,en,natal_house,"Quick-minded, you impress by talking",listening first helps.,communication|personality,NTEXT,1
+MERCURY_H2,zh,natal_house,擅長用知識與口才賺錢,合約與帳目要看仔細。,communication|money,NTEXT,1
+MERCURY_H2,en,natal_house,You can earn through knowledge and words,read contracts closely.,communication|money,NTEXT,1
+MERCURY_H3,zh,natal_house,學習力與表達力強，消息靈通,別讓自己資訊過量。,communication,NTEXT,1
+MERCURY_H3,en,natal_house,"Strong at learning and expression, well informed",avoid overload.,communication,NTEXT,1
+MERCURY_H4,zh,natal_house,常思考家庭與過去，家裡是你的書房,有話好好說。,communication|family,NTEXT,1
+MERCURY_H4,en,natal_house,"You think about family and the past, and home is your study",talk gently.,communication|family,NTEXT,1
+MERCURY_H5,zh,natal_house,想法有趣，適合寫作、教學與遊戲,感情裡也要說真心話。,communication|love,NTEXT,1
+MERCURY_H5,en,natal_house,"Playful ideas suit writing, teaching and games",speak from the heart in love.,communication|love,NTEXT,1
+MERCURY_H6,zh,natal_house,擅長分析與改善流程,別讓細節變成焦慮。,communication|health|career,NTEXT,1
+MERCURY_H6,en,natal_house,You analyse and improve processes,don’t let details become worry.,communication|health|career,NTEXT,1
+MERCURY_H7,zh,natal_house,在對話中建立關係，擅長協商,聽懂對方沒說出口的。,communication|love|social,NTEXT,1
+MERCURY_H7,en,natal_house,You bond through dialogue and negotiate well,hear what is unsaid.,communication|love|social,NTEXT,1
+MERCURY_H8,zh,natal_house,喜歡追根究柢，適合研究與理財分析,別鑽牛角尖。,communication|money|inner,NTEXT,1
+MERCURY_H8,en,natal_house,"You dig to the root, good for research and finance",don’t over-fixate.,communication|money|inner,NTEXT,1
+MERCURY_H9,zh,natal_house,對外語、學術與旅行有興趣,觀點要有依據。,communication|growth,NTEXT,1
+MERCURY_H9,en,natal_house,"Drawn to languages, study and travel",back up your views.,communication|growth,NTEXT,1
+MERCURY_H10,zh,natal_house,靠溝通與專業建立名聲,公開發言前先準備。,communication|career,NTEXT,1
+MERCURY_H10,en,natal_house,You build a name by expertise and speech,prepare before speaking publicly.,communication|career,NTEXT,1
+MERCURY_H11,zh,natal_house,朋友圈是點子的來源,和不同領域的人多聊。,communication|social,NTEXT,1
+MERCURY_H11,en,natal_house,Your circle feeds your ideas,talk with people from other fields.,communication|social,NTEXT,1
+MERCURY_H12,zh,natal_house,想得深、說得少，適合獨自研究與寫作,想法要記下來。,communication|inner,NTEXT,1
+MERCURY_H12,en,natal_house,"You think much and say little, suited to solo study",write ideas down.,communication|inner,NTEXT,1
+VENUS_H1,zh,natal_house,親和有魅力，容易得到好感,自信不必靠別人稱讚。,love|personality,NTEXT,1
+VENUS_H1,en,natal_house,Charming and approachable,your confidence need not rest on praise.,love|personality,NTEXT,1
+VENUS_H2,zh,natal_house,對美與品質有眼光，也有財緣,享受前先訂預算。,love|money,NTEXT,1
+VENUS_H2,en,natal_house,An eye for beauty and a knack for money,budget before you indulge.,love|money,NTEXT,1
+VENUS_H3,zh,natal_house,說話好聽、人緣佳,適合寫作、設計與交際。,love|communication,NTEXT,1
+VENUS_H3,en,natal_house,Pleasant in speech and well liked,"suited to writing, design and social life.",love|communication,NTEXT,1
+VENUS_H4,zh,natal_house,喜歡把家布置得舒服，家庭關係較溫暖,家事也要分工。,love|family,NTEXT,1
+VENUS_H4,en,natal_house,You make home lovely and warm,share the chores.,love|family,NTEXT,1
+VENUS_H5,zh,natal_house,戀愛、藝術與孩子帶來喜悅,開心之餘看清承諾。,love,NTEXT,1
+VENUS_H5,en,natal_house,"Love, art and children bring joy",see commitments clearly.,love,NTEXT,1
+VENUS_H6,zh,natal_house,和同事處得好，適合美感或服務工作,別怕拒絕別人。,love|health|career,NTEXT,1
+VENUS_H6,en,natal_house,You get on with colleagues and suit beauty or service work,it is fine to say no.,love|health|career,NTEXT,1
+VENUS_H7,zh,natal_house,重視伴侶關係，容易遇到好對象,平等才能長久。,love|social,NTEXT,1
+VENUS_H7,en,natal_house,Partnership matters and good matches come,equality makes it last.,love|social,NTEXT,1
+VENUS_H8,zh,natal_house,愛得深，可能從合作或伴侶得到資源,錢與情要分清楚。,love|money|inner,NTEXT,1
+VENUS_H8,en,natal_house,You love deeply and may gain through partners,keep money and love distinct.,love|money|inner,NTEXT,1
+VENUS_H9,zh,natal_house,喜歡異國文化與有見識的人,感情也能一起成長。,love|growth,NTEXT,1
+VENUS_H9,en,natal_house,You like other cultures and worldly people,love can grow through learning.,love|growth,NTEXT,1
+VENUS_H10,zh,natal_house,工作上有人緣，適合公關、藝術與設計,實力要跟上形象。,love|career,NTEXT,1
+VENUS_H10,en,natal_house,"Popular at work, suited to PR, art and design",let skill match image.,love|career,NTEXT,1
+VENUS_H11,zh,natal_house,朋友多、社交順，常由朋友牽線,選擇真心的圈子。,love|social,NTEXT,1
+VENUS_H11,en,natal_house,"Many friends and smooth social life, often your matchmakers",pick sincere circles.,love|social,NTEXT,1
+VENUS_H12,zh,natal_house,愛得低調，願意默默付出,值得的人才給。,love|inner,NTEXT,1
+VENUS_H12,en,natal_house,You love quietly and give unseen,give to those who deserve it.,love|inner,NTEXT,1
+MARS_H1,zh,natal_house,行動力強、有競爭心,運動能幫你釋放火氣。,personality,NTEXT,1
+MARS_H1,en,natal_house,Energetic and competitive,exercise releases the heat.,personality,NTEXT,1
+MARS_H2,zh,natal_house,賺錢有衝勁,花錢前先等一天。,personality|money,NTEXT,1
+MARS_H2,en,natal_house,Driven to earn,wait a day before you spend.,personality|money,NTEXT,1
+MARS_H3,zh,natal_house,說話有力、反應快,爭論時對事不對人。,personality|communication,NTEXT,1
+MARS_H3,en,natal_house,Forceful and quick in speech,"argue the issue, not the person.",personality|communication,NTEXT,1
+MARS_H4,zh,natal_house,在家裡主導性強，願意為家打拚,火氣留在門外。,personality|family,NTEXT,1
+MARS_H4,en,natal_house,You take charge at home and work hard for it,leave anger at the door.,personality|family,NTEXT,1
+MARS_H5,zh,natal_house,熱情、愛冒險，追愛主動,勝負心放輕一點。,personality|love,NTEXT,1
+MARS_H5,en,natal_house,"Passionate, daring and forward in love",ease the need to win.,personality|love,NTEXT,1
+MARS_H6,zh,natal_house,工作效率高，肯拚,受傷多半是因為太急。,personality|health|career,NTEXT,1
+MARS_H6,en,natal_house,Efficient and hardworking,haste is what tends to hurt you.,personality|health|career,NTEXT,1
+MARS_H7,zh,natal_house,和伴侶容易激出火花,把競爭變成合作。,personality|love|social,NTEXT,1
+MARS_H7,en,natal_house,Sparks fly with partners,turn rivalry into teamwork.,personality|love|social,NTEXT,1
+MARS_H8,zh,natal_house,面對危機有膽量,共同財務要先講清楚。,personality|money|inner,NTEXT,1
+MARS_H8,en,natal_house,Brave in a crisis,agree on shared money first.,personality|money|inner,NTEXT,1
+MARS_H9,zh,natal_house,為信念與夢想而戰，喜歡旅行挑戰,尊重不同看法。,personality|growth,NTEXT,1
+MARS_H9,en,natal_house,You fight for beliefs and love adventurous travel,respect other views.,personality|growth,NTEXT,1
+MARS_H10,zh,natal_house,事業心強，適合開創與領導,和上司溝通留點餘地。,personality|career,NTEXT,1
+MARS_H10,en,natal_house,"Ambitious, suited to founding and leading",leave room with superiors.,personality|career,NTEXT,1
+MARS_H11,zh,natal_house,能帶動團體，行動有號召力,尊重每個人的步調。,personality|social,NTEXT,1
+MARS_H11,en,natal_house,You rally groups into action,respect each person’s pace.,personality|social,NTEXT,1
+MARS_H12,zh,natal_house,力量藏在內心，怒氣容易壓抑,用獨自運動來釋放。,personality|inner,NTEXT,1
+MARS_H12,en,natal_house,Your drive is hidden and anger held in,release it with solo exercise.,personality|inner,NTEXT,1
+JUPITER_H1,zh,natal_house,樂觀大方，容易得到信任,承諾前先衡量。,growth|personality,NTEXT,1
+JUPITER_H1,en,natal_house,"Optimistic and generous, easily trusted",weigh promises first.,growth|personality,NTEXT,1
+JUPITER_H2,zh,natal_house,財運與資源較寬裕,花費別跟著放大。,growth|money,NTEXT,1
+JUPITER_H2,en,natal_house,Money and resources come more easily,don’t let spending grow with them.,growth|money,NTEXT,1
+JUPITER_H3,zh,natal_house,學習與人脈是你的福氣,把知識分享出去。,growth|communication,NTEXT,1
+JUPITER_H3,en,natal_house,Learning and contacts are your blessing,share what you know.,growth|communication,NTEXT,1
+JUPITER_H4,zh,natal_house,家庭給你支持，晚年較安穩,家也是你的後盾。,growth|family,NTEXT,1
+JUPITER_H4,en,natal_house,"Family supports you, more so later in life",home backs you up.,growth|family,NTEXT,1
+JUPITER_H5,zh,natal_house,創意與戀愛機會多，喜歡孩子,運氣之外也要計畫。,growth|love,NTEXT,1
+JUPITER_H5,en,natal_house,"Many creative and romantic chances, and a love of children",plan beyond luck.,growth|love,NTEXT,1
+JUPITER_H6,zh,natal_house,工作有貴人，能幫助別人,別接下超過負荷的事。,growth|health|career,NTEXT,1
+JUPITER_H6,en,natal_house,"Helpers at work, and you help others",don’t overload yourself.,growth|health|career,NTEXT,1
+JUPITER_H7,zh,natal_house,合作與婚姻帶來成長,選擇價值觀相近的人。,growth|love|social,NTEXT,1
+JUPITER_H7,en,natal_house,Partnership and marriage help you grow,choose shared values.,growth|love|social,NTEXT,1
+JUPITER_H8,zh,natal_house,容易得到他人的資源與信任,借貸要有分寸。,growth|money|inner,NTEXT,1
+JUPITER_H8,en,natal_house,Others share resources and trust with you,borrow with care.,growth|money|inner,NTEXT,1
+JUPITER_H9,zh,natal_house,適合進修、教學與出國,信念要能實踐。,growth,NTEXT,1
+JUPITER_H9,en,natal_house,"Suited to study, teaching and going abroad",live what you believe.,growth,NTEXT,1
+JUPITER_H10,zh,natal_house,事業有發展空間，名聲較好,成功時保持謙虛。,growth|career,NTEXT,1
+JUPITER_H10,en,natal_house,Room to rise and a good name,stay humble in success.,growth|career,NTEXT,1
+JUPITER_H11,zh,natal_house,朋友帶來機會，願望容易得到支持,慎選投入的團體。,growth|social,NTEXT,1
+JUPITER_H11,en,natal_house,Friends bring openings and support your wishes,choose groups with care.,growth|social,NTEXT,1
+JUPITER_H12,zh,natal_house,冥冥中有保護感，適合助人與靈修,幫忙要有界線。,growth|inner,NTEXT,1
+JUPITER_H12,en,natal_house,"You feel quietly protected, suited to helping and reflection",keep limits.,growth|inner,NTEXT,1
+SATURN_H1,zh,natal_house,早熟、責任感重,對自己溫柔一點，會越活越輕鬆。,life_lesson|personality,NTEXT,1
+SATURN_H1,en,natal_house,Mature early and dutiful,be gentler to yourself and life lightens with age.,life_lesson|personality,NTEXT,1
+SATURN_H2,zh,natal_house,對金錢較謹慎，財富靠時間累積,你值得擁有。,life_lesson|money,NTEXT,1
+SATURN_H2,en,natal_house,"Careful with money, wealth builds with time",you deserve to have.,life_lesson|money,NTEXT,1
+SATURN_H3,zh,natal_house,說話謹慎、學習扎實,慢慢說也有分量。,life_lesson|communication,NTEXT,1
+SATURN_H3,en,natal_house,Careful in speech and solid in study,slow words carry weight.,life_lesson|communication,NTEXT,1
+SATURN_H4,zh,natal_house,家庭責任較重,成年後可以建立自己想要的家。,life_lesson|family,NTEXT,1
+SATURN_H4,en,natal_house,Family duties weigh more,as an adult you can build the home you want.,life_lesson|family,NTEXT,1
+SATURN_H5,zh,natal_house,不容易放鬆玩樂,創作靠練習，也會開花。,life_lesson|love,NTEXT,1
+SATURN_H5,en,natal_house,Relaxing is hard,creativity blooms through practice.,life_lesson|love,NTEXT,1
+SATURN_H6,zh,natal_house,工作認真負責,健康要靠規律維持。,life_lesson|health|career,NTEXT,1
+SATURN_H6,en,natal_house,Diligent and responsible at work,health rests on routine.,life_lesson|health|career,NTEXT,1
+SATURN_H7,zh,natal_house,對關係慎重，可能較晚定下來,成熟的愛更穩固。,life_lesson|love|social,NTEXT,1
+SATURN_H7,en,natal_house,"Careful in love, perhaps settling later",mature love is stronger.,life_lesson|love|social,NTEXT,1
+SATURN_H8,zh,natal_house,對信任與共同財務較保留,慢慢學會分擔。,life_lesson|money|inner,NTEXT,1
+SATURN_H8,en,natal_house,Reserved about trust and shared money,learn to share the load bit by bit.,life_lesson|money|inner,NTEXT,1
+SATURN_H9,zh,natal_house,學習需要毅力，信念經過驗證才相信,適合鑽研學問。,life_lesson|growth,NTEXT,1
+SATURN_H9,en,natal_house,Study takes persistence and you believe what is proven,suited to scholarship.,life_lesson|growth,NTEXT,1
+SATURN_H10,zh,natal_house,事業靠實力爬升，越晚越穩,別把工作當成全部。,life_lesson|career,NTEXT,1
+SATURN_H10,en,natal_house,You rise by merit and steadier with time,work is not everything.,life_lesson|career,NTEXT,1
+SATURN_H11,zh,natal_house,朋友少而可靠,在團體裡常擔起責任。,life_lesson|social,NTEXT,1
+SATURN_H11,en,natal_house,Few but reliable friends,you often carry the group’s duties.,life_lesson|social,NTEXT,1
+SATURN_H12,zh,natal_house,習慣獨自承擔壓力,定期整理內心會輕鬆很多。,life_lesson|inner,NTEXT,1
+SATURN_H12,en,natal_house,You bear pressure alone,regular inner clearing lightens it.,life_lesson|inner,NTEXT,1
+URANUS_H1,zh,natal_house,獨特、不喜歡被定義,改變時先告訴身邊的人。,generation|personality,NTEXT,1
+URANUS_H1,en,natal_house,Unique and hard to label,tell people before you change course.,generation|personality,NTEXT,1
+URANUS_H2,zh,natal_house,收入方式較特別或有起伏,準備預備金。,generation|money,NTEXT,1
+URANUS_H2,en,natal_house,Income may be unusual or uneven,keep a reserve.,generation|money,NTEXT,1
+URANUS_H3,zh,natal_house,想法跳躍、有創見,把靈感整理成步驟。,generation|communication,NTEXT,1
+URANUS_H3,en,natal_house,Your ideas leap ahead,arrange inspiration into steps.,generation|communication,NTEXT,1
+URANUS_H4,zh,natal_house,成長環境可能常變動,你能創造自己的家的樣子。,generation|family,NTEXT,1
+URANUS_H4,en,natal_house,Your early home may have changed often,you can invent your own.,generation|family,NTEXT,1
+URANUS_H5,zh,natal_house,創意大膽，愛情不走尋常路,穩定也可以很有趣。,generation|love,NTEXT,1
+URANUS_H5,en,natal_house,Bold creativity and unusual romance,stability can be fun too.,generation|love,NTEXT,1
+URANUS_H6,zh,natal_house,不適合一成不變的工作,彈性安排效率最好。,generation|health|career,NTEXT,1
+URANUS_H6,en,natal_house,Fixed routine doesn’t suit you,you work best with flexibility.,generation|health|career,NTEXT,1
+URANUS_H7,zh,natal_house,需要自由的關係,先約定好彼此的空間。,generation|love|social,NTEXT,1
+URANUS_H7,en,natal_house,You need freedom in partnership,agree on space early.,generation|love|social,NTEXT,1
+URANUS_H8,zh,natal_house,人生會有突然的轉變,你比自己以為的更能適應。,generation|money|inner,NTEXT,1
+URANUS_H8,en,natal_house,Sudden turns happen,you adapt better than you think.,generation|money|inner,NTEXT,1
+URANUS_H9,zh,natal_house,信念前衛，喜歡不一樣的文化,保持開放，也要查證。,generation|growth,NTEXT,1
+URANUS_H9,en,natal_house,Progressive beliefs and a love of other cultures,"stay open, but verify.",generation|growth,NTEXT,1
+URANUS_H10,zh,natal_house,職涯可能轉彎，適合新興領域,每次轉向都留好後路。,generation|career,NTEXT,1
+URANUS_H10,en,natal_house,"Your career may turn, suited to new fields",keep a fallback each time.,generation|career,NTEXT,1
+URANUS_H11,zh,natal_house,朋友來自四面八方,你常是團體裡的創新者。,generation|social,NTEXT,1
+URANUS_H11,en,natal_house,Friends from everywhere,you are often the group’s innovator.,generation|social,NTEXT,1
+URANUS_H12,zh,natal_house,直覺來得突然,靜下來才分得清靈感與焦慮。,generation|inner,NTEXT,1
+URANUS_H12,en,natal_house,Intuition strikes suddenly,stillness separates insight from worry.,generation|inner,NTEXT,1
+NEPTUNE_H1,zh,natal_house,氣質柔和、讓人捉摸不定,說清楚自己是誰。,generation|personality,NTEXT,1
+NEPTUNE_H1,en,natal_house,Soft and hard to pin down,say clearly who you are.,generation|personality,NTEXT,1
+NEPTUNE_H2,zh,natal_house,對錢較不敏感,固定記帳，能守住你的才華收入。,generation|money,NTEXT,1
+NEPTUNE_H2,en,natal_house,Vague about money,steady bookkeeping protects what your talent earns.,generation|money,NTEXT,1
+NEPTUNE_H3,zh,natal_house,想像力豐富，適合文字與音樂,重要約定要寫下來。,generation|communication,NTEXT,1
+NEPTUNE_H3,en,natal_house,Rich imagination for words and music,write key agreements down.,generation|communication,NTEXT,1
+NEPTUNE_H4,zh,natal_house,對家有理想化的期待,看見家人真實的樣子。,generation|family,NTEXT,1
+NEPTUNE_H4,en,natal_house,You idealise home,see your family as they are.,generation|family,NTEXT,1
+NEPTUNE_H5,zh,natal_house,浪漫而有藝術天分,戀愛時多看事實。,generation|love,NTEXT,1
+NEPTUNE_H5,en,natal_house,Romantic and artistic,look at the facts in love.,generation|love,NTEXT,1
+NEPTUNE_H6,zh,natal_house,適合助人或創意工作，容易疲累,保留休息時間。,generation|health|career,NTEXT,1
+NEPTUNE_H6,en,natal_house,Suited to helping or creative work and easily tired,keep rest time.,generation|health|career,NTEXT,1
+NEPTUNE_H7,zh,natal_house,對伴侶有美好想像,看清楚再承諾。,generation|love|social,NTEXT,1
+NEPTUNE_H7,en,natal_house,You imagine partners beautifully,see clearly before committing.,generation|love|social,NTEXT,1
+NEPTUNE_H8,zh,natal_house,直覺敏銳，感情界線較模糊,財務請人一起看。,generation|money|inner,NTEXT,1
+NEPTUNE_H8,en,natal_house,"Sharp intuition, blurred limits",have someone review finances with you.,generation|money|inner,NTEXT,1
+NEPTUNE_H9,zh,natal_house,對靈性與遠方有嚮往,選擇可信的老師。,generation|growth,NTEXT,1
+NEPTUNE_H9,en,natal_house,Drawn to spirit and far places,choose teachers you can trust.,generation|growth,NTEXT,1
+NEPTUNE_H10,zh,natal_house,適合藝術、照護或公益事業,目標要具體。,generation|career,NTEXT,1
+NEPTUNE_H10,en,natal_house,"Suited to art, care or charity",make goals concrete.,generation|career,NTEXT,1
+NEPTUNE_H11,zh,natal_house,重視共同理想，朋友之間很有同理心,別照單全收。,generation|social,NTEXT,1
+NEPTUNE_H11,en,natal_house,You share ideals and feel with friends,don’t take everything on.,generation|social,NTEXT,1
+NEPTUNE_H12,zh,natal_house,夢境與靈感豐富，需要安靜,別用逃避代替休息。,generation|inner,NTEXT,1
+NEPTUNE_H12,en,natal_house,Rich dreams and inspiration need quiet,escape is not rest.,generation|inner,NTEXT,1
+PLUTO_H1,zh,natal_house,氣場強、意志堅定,柔軟也是一種力量。,generation|personality,NTEXT,1
+PLUTO_H1,en,natal_house,Strong presence and will,softness is power too.,generation|personality,NTEXT,1
+PLUTO_H2,zh,natal_house,對金錢與擁有感受強烈,真正的安全感來自能力。,generation|money,NTEXT,1
+PLUTO_H2,en,natal_house,Intense about money and possessions,real security is ability.,generation|money,NTEXT,1
+PLUTO_H3,zh,natal_house,看事情深入，說話有影響力,用來理解，不用來壓人。,generation|communication,NTEXT,1
+PLUTO_H3,en,natal_house,You see deep and your words have force,"use them to understand, not to push.",generation|communication,NTEXT,1
+PLUTO_H4,zh,natal_house,家庭經驗影響深遠,看懂過去就能改寫未來。,generation|family,NTEXT,1
+PLUTO_H4,en,natal_house,Family shaped you deeply,understanding the past rewrites the future.,generation|family,NTEXT,1
+PLUTO_H5,zh,natal_house,愛與創作都很投入,給對方也給自己空間。,generation|love,NTEXT,1
+PLUTO_H5,en,natal_house,You love and create intensely,give others and yourself space.,generation|love,NTEXT,1
+PLUTO_H6,zh,natal_house,工作起來全力以赴,學會在累之前停下來。,generation|health|career,NTEXT,1
+PLUTO_H6,en,natal_house,You work at full force,learn to stop before you tire.,generation|health|career,NTEXT,1
+PLUTO_H7,zh,natal_house,關係帶來深刻改變,把控制換成坦白。,generation|love|social,NTEXT,1
+PLUTO_H7,en,natal_house,Relationships change you deeply,trade control for honesty.,generation|love|social,NTEXT,1
+PLUTO_H8,zh,natal_house,天生能面對人生的深層問題,適合心理、研究或財務。,generation|money|inner,NTEXT,1
+PLUTO_H8,en,natal_house,You can face life’s deep questions,"suited to psychology, research or finance.",generation|money|inner,NTEXT,1
+PLUTO_H9,zh,natal_house,信念強烈，會徹底改變看世界的方式,保留對話空間。,generation|growth,NTEXT,1
+PLUTO_H9,en,natal_house,Strong beliefs that can remake your worldview,keep room for dialogue.,generation|growth,NTEXT,1
+PLUTO_H10,zh,natal_house,對成就有強烈企圖，能掌握影響力,用正當的方法。,generation|career,NTEXT,1
+PLUTO_H10,en,natal_house,Strong ambition and influence,use fair means.,generation|career,NTEXT,1
+PLUTO_H11,zh,natal_house,在團體中有深遠影響,離開消耗你的圈子。,generation|social,NTEXT,1
+PLUTO_H11,en,natal_house,You influence groups deeply,leave circles that drain you.,generation|social,NTEXT,1
+PLUTO_H12,zh,natal_house,內心力量強大但藏得深,獨處與諮商能幫你釋放。,generation|inner,NTEXT,1
+PLUTO_H12,en,natal_house,Great strength lies hidden,solitude or counselling helps release it.,generation|inner,NTEXT,1
+SUN_MOON_CONJUNCTION,zh,natal_aspect,內外一致，想要的和需要的是同一件事,也要聽聽不同的聲音。,personality|emotion|neutral,NTEXT,1
+SUN_MOON_CONJUNCTION,en,natal_aspect,What you want and need are one,hear other voices as well.,personality|emotion|neutral,NTEXT,1
+SUN_MOON_HARMONIOUS,zh,natal_aspect,意志與情感合作順利，容易自在做自己,可以把這份穩定分給別人。,personality|emotion|harmonious,NTEXT,1
+SUN_MOON_HARMONIOUS,en,natal_aspect,Will and feeling cooperate and you are at ease,share that steadiness.,personality|emotion|harmonious,NTEXT,1
+SUN_MOON_CHALLENGING,zh,natal_aspect,理性想要的和心裡需要的常拉扯,做決定前兩邊都問一次。,personality|emotion|challenging,NTEXT,1
+SUN_MOON_CHALLENGING,en,natal_aspect,What you aim for and what you need often pull apart,ask both before deciding.,personality|emotion|challenging,NTEXT,1
+SUN_MERCURY_CONJUNCTION,zh,natal_aspect,想法就是你的招牌，表達很有自我,留意別只聽見自己的觀點。,personality|communication|neutral,NTEXT,1
+SUN_MERCURY_CONJUNCTION,en,natal_aspect,Your ideas are your signature,take care to hear views beyond your own.,personality|communication|neutral,NTEXT,1
+SUN_VENUS_CONJUNCTION,zh,natal_aspect,有魅力、懂得享受，容易受歡迎,別為了討喜而改變自己。,personality|love|neutral,NTEXT,1
+SUN_VENUS_CONJUNCTION,en,natal_aspect,"Charming and fond of pleasure, you are well liked",don’t change to please.,personality|love|neutral,NTEXT,1
+SUN_MARS_CONJUNCTION,zh,natal_aspect,精力旺盛、敢做敢當,用運動消化衝動。,personality|neutral,NTEXT,1
+SUN_MARS_CONJUNCTION,en,natal_aspect,Full of energy and courage,let exercise absorb the impulse.,personality|neutral,NTEXT,1
+SUN_MARS_HARMONIOUS,zh,natal_aspect,行動與目標一致，做事有效率,適合帶頭。,personality|harmonious,NTEXT,1
+SUN_MARS_HARMONIOUS,en,natal_aspect,Action and aim align and you work well,suited to lead.,personality|harmonious,NTEXT,1
+SUN_MARS_CHALLENGING,zh,natal_aspect,容易急躁或和人硬碰硬,把競爭心放在進步上。,personality|challenging,NTEXT,1
+SUN_MARS_CHALLENGING,en,natal_aspect,Prone to haste and clashes,aim your rivalry at improving.,personality|challenging,NTEXT,1
+SUN_JUPITER_CONJUNCTION,zh,natal_aspect,樂觀大方，機會多,承諾要量力。,personality|growth|neutral,NTEXT,1
+SUN_JUPITER_CONJUNCTION,en,natal_aspect,Optimistic and generous with many openings,promise within reach.,personality|growth|neutral,NTEXT,1
+SUN_JUPITER_HARMONIOUS,zh,natal_aspect,自信自然流露，容易遇到貴人,好運要配上努力。,personality|growth|harmonious,NTEXT,1
+SUN_JUPITER_HARMONIOUS,en,natal_aspect,Natural confidence attracts helpers,match luck with effort.,personality|growth|harmonious,NTEXT,1
+SUN_JUPITER_CHALLENGING,zh,natal_aspect,容易高估自己或答應太多,先算再答應。,personality|growth|challenging,NTEXT,1
+SUN_JUPITER_CHALLENGING,en,natal_aspect,You may overrate or overpromise,calculate before you agree.,personality|growth|challenging,NTEXT,1
+SUN_SATURN_CONJUNCTION,zh,natal_aspect,責任感強、早熟穩重,別把自我價值綁在成績上。,personality|life_lesson|neutral,NTEXT,1
+SUN_SATURN_CONJUNCTION,en,natal_aspect,Responsible and mature early,don’t tie worth to results.,personality|life_lesson|neutral,NTEXT,1
+SUN_SATURN_HARMONIOUS,zh,natal_aspect,有紀律、可信賴，努力會累積,慢也沒關係。,personality|life_lesson|harmonious,NTEXT,1
+SUN_SATURN_HARMONIOUS,en,natal_aspect,"Disciplined and trustworthy, your effort adds up",slow is fine.,personality|life_lesson|harmonious,NTEXT,1
+SUN_SATURN_CHALLENGING,zh,natal_aspect,容易懷疑自己或感到壓力,把大目標拆小，會越來越有底氣。,personality|life_lesson|challenging,NTEXT,1
+SUN_SATURN_CHALLENGING,en,natal_aspect,Self-doubt and pressure come easily,small steps build your confidence.,personality|life_lesson|challenging,NTEXT,1
+SUN_URANUS_CONJUNCTION,zh,natal_aspect,特立獨行，充滿創意,自由之外也要守信。,personality|generation|neutral,NTEXT,1
+SUN_URANUS_CONJUNCTION,en,natal_aspect,Unconventional and inventive,keep your word along with your freedom.,personality|generation|neutral,NTEXT,1
+SUN_URANUS_HARMONIOUS,zh,natal_aspect,勇於創新，變化對你是助力,大膽嘗試新路。,personality|generation|harmonious,NTEXT,1
+SUN_URANUS_HARMONIOUS,en,natal_aspect,You innovate and change helps you,try new roads boldly.,personality|generation|harmonious,NTEXT,1
+SUN_URANUS_CHALLENGING,zh,natal_aspect,討厭被管，容易突然轉向,改變前先想好下一步。,personality|generation|challenging,NTEXT,1
+SUN_URANUS_CHALLENGING,en,natal_aspect,You resist control and turn suddenly,plan the next step first.,personality|generation|challenging,NTEXT,1
+SUN_NEPTUNE_CONJUNCTION,zh,natal_aspect,敏感有藝術感，容易投射理想,常問自己真正要什麼。,personality|generation|neutral,NTEXT,1
+SUN_NEPTUNE_CONJUNCTION,en,natal_aspect,"Sensitive, artistic and idealistic",keep asking what you truly want.,personality|generation|neutral,NTEXT,1
+SUN_NEPTUNE_HARMONIOUS,zh,natal_aspect,想像力與同理心是天賦,適合創作與助人。,personality|generation|harmonious,NTEXT,1
+SUN_NEPTUNE_HARMONIOUS,en,natal_aspect,Imagination and empathy are your gifts,suited to art and helping.,personality|generation|harmonious,NTEXT,1
+SUN_NEPTUNE_CHALLENGING,zh,natal_aspect,容易迷惘或看錯人,重要的事找可靠的人確認。,personality|generation|challenging,NTEXT,1
+SUN_NEPTUNE_CHALLENGING,en,natal_aspect,Easily confused or misled,check big matters with someone reliable.,personality|generation|challenging,NTEXT,1
+SUN_PLUTO_CONJUNCTION,zh,natal_aspect,意志強大，能徹底改變自己,力量要用得溫和。,personality|generation|neutral,NTEXT,1
+SUN_PLUTO_CONJUNCTION,en,natal_aspect,Powerful will that can remake you,use your strength gently.,personality|generation|neutral,NTEXT,1
+SUN_PLUTO_HARMONIOUS,zh,natal_aspect,有深度與影響力，能在困難中重生,善用你的韌性。,personality|generation|harmonious,NTEXT,1
+SUN_PLUTO_HARMONIOUS,en,natal_aspect,"Deep and influential, you recover from hardship",use your resilience.,personality|generation|harmonious,NTEXT,1
+SUN_PLUTO_CHALLENGING,zh,natal_aspect,容易陷入權力拉扯,放下非贏不可，關係會更輕鬆。,personality|generation|challenging,NTEXT,1
+SUN_PLUTO_CHALLENGING,en,natal_aspect,Power struggles find you,drop the need to win and bonds ease.,personality|generation|challenging,NTEXT,1
+MOON_MERCURY_CONJUNCTION,zh,natal_aspect,想法和情緒連在一起，很會說心事,決定前先讓心情平靜。,emotion|communication|neutral,NTEXT,1
+MOON_MERCURY_CONJUNCTION,en,natal_aspect,Thought and feeling are joined and you share well,calm down before deciding.,emotion|communication|neutral,NTEXT,1
+MOON_MERCURY_HARMONIOUS,zh,natal_aspect,懂得表達感受，也聽得懂別人,適合寫作與陪伴。,emotion|communication|harmonious,NTEXT,1
+MOON_MERCURY_HARMONIOUS,en,natal_aspect,You voice feelings and understand others,suited to writing and support.,emotion|communication|harmonious,NTEXT,1
+MOON_MERCURY_CHALLENGING,zh,natal_aspect,心裡想的和嘴上說的常不一樣,慢一點說會更準。,emotion|communication|challenging,NTEXT,1
+MOON_MERCURY_CHALLENGING,en,natal_aspect,What you feel and say often differ,slower words are truer.,emotion|communication|challenging,NTEXT,1
+MOON_VENUS_CONJUNCTION,zh,natal_aspect,溫柔體貼、有美感,也要讓別人照顧你。,emotion|love|neutral,NTEXT,1
+MOON_VENUS_CONJUNCTION,en,natal_aspect,Tender and tasteful,let others care for you too.,emotion|love|neutral,NTEXT,1
+MOON_VENUS_HARMONIOUS,zh,natal_aspect,情感和諧、人緣好，懂得營造舒服的氣氛,這是你的天賦。,emotion|love|harmonious,NTEXT,1
+MOON_VENUS_HARMONIOUS,en,natal_aspect,"Warm and well liked, you create comfort",it is your gift.,emotion|love|harmonious,NTEXT,1
+MOON_VENUS_CHALLENGING,zh,natal_aspect,想被愛又怕麻煩別人,需要什麼就直接說。,emotion|love|challenging,NTEXT,1
+MOON_VENUS_CHALLENGING,en,natal_aspect,You want love but fear being a burden,ask for what you need.,emotion|love|challenging,NTEXT,1
+MOON_MARS_CONJUNCTION,zh,natal_aspect,情緒直接、保護心強,生氣時先停十秒。,emotion|personality|neutral,NTEXT,1
+MOON_MARS_CONJUNCTION,en,natal_aspect,Direct feelings and protective instincts,wait ten seconds when angry.,emotion|personality|neutral,NTEXT,1
+MOON_MARS_HARMONIOUS,zh,natal_aspect,敢為感受行動，恢復得快,勇氣是你的資產。,emotion|personality|harmonious,NTEXT,1
+MOON_MARS_HARMONIOUS,en,natal_aspect,You act on feeling and recover fast,courage is your asset.,emotion|personality|harmonious,NTEXT,1
+MOON_MARS_CHALLENGING,zh,natal_aspect,容易一時火大、說重話,先離開現場再談。,emotion|personality|challenging,NTEXT,1
+MOON_MARS_CHALLENGING,en,natal_aspect,Quick to flare and speak harshly,"step away, then talk.",emotion|personality|challenging,NTEXT,1
+MOON_JUPITER_CONJUNCTION,zh,natal_aspect,心胸寬、愛照顧人,給予也要有限度。,emotion|growth|neutral,NTEXT,1
+MOON_JUPITER_CONJUNCTION,en,natal_aspect,Big-hearted and caring,give within limits.,emotion|growth|neutral,NTEXT,1
+MOON_JUPITER_HARMONIOUS,zh,natal_aspect,心情樂觀，容易得到幫助,把好運分享出去。,emotion|growth|harmonious,NTEXT,1
+MOON_JUPITER_HARMONIOUS,en,natal_aspect,Cheerful and easily helped,share your luck.,emotion|growth|harmonious,NTEXT,1
+MOON_JUPITER_CHALLENGING,zh,natal_aspect,情緒容易放大，吃喝購物會過量,先問自己是不是真的需要。,emotion|growth|challenging,NTEXT,1
+MOON_JUPITER_CHALLENGING,en,natal_aspect,Feelings swell into excess food or shopping,ask if you truly need it.,emotion|growth|challenging,NTEXT,1
+MOON_SATURN_CONJUNCTION,zh,natal_aspect,情感克制、很能承擔,允許自己軟弱。,emotion|life_lesson|neutral,NTEXT,1
+MOON_SATURN_CONJUNCTION,en,natal_aspect,Reserved and able to bear much,allow yourself to be soft.,emotion|life_lesson|neutral,NTEXT,1
+MOON_SATURN_HARMONIOUS,zh,natal_aspect,情緒穩定、可靠，懂得長久付出,別人信任你。,emotion|life_lesson|harmonious,NTEXT,1
+MOON_SATURN_HARMONIOUS,en,natal_aspect,Steady and dependable with lasting care,people trust you.,emotion|life_lesson|harmonious,NTEXT,1
+MOON_SATURN_CHALLENGING,zh,natal_aspect,容易覺得孤單或不被理解,主動說出需要，關係會變暖。,emotion|life_lesson|challenging,NTEXT,1
+MOON_SATURN_CHALLENGING,en,natal_aspect,You may feel alone or unseen,voicing needs warms your bonds.,emotion|life_lesson|challenging,NTEXT,1
+MOON_URANUS_CONJUNCTION,zh,natal_aspect,情緒變化快、需要自由,規律作息能幫你安定。,emotion|generation|neutral,NTEXT,1
+MOON_URANUS_CONJUNCTION,en,natal_aspect,Moods change fast and need freedom,a routine settles you.,emotion|generation|neutral,NTEXT,1
+MOON_URANUS_HARMONIOUS,zh,natal_aspect,直覺靈敏，接受新事物很快,你能在變動中自在。,emotion|generation|harmonious,NTEXT,1
+MOON_URANUS_HARMONIOUS,en,natal_aspect,Quick intuition and open to the new,you are at ease in change.,emotion|generation|harmonious,NTEXT,1
+MOON_URANUS_CHALLENGING,zh,natal_aspect,害怕被綁又害怕失去,先說清楚你需要的空間。,emotion|generation|challenging,NTEXT,1
+MOON_URANUS_CHALLENGING,en,natal_aspect,You fear both ties and loss,explain the space you need.,emotion|generation|challenging,NTEXT,1
+MOON_NEPTUNE_CONJUNCTION,zh,natal_aspect,極富同理心與想像力,分清楚哪些是別人的情緒。,emotion|generation|neutral,NTEXT,1
+MOON_NEPTUNE_CONJUNCTION,en,natal_aspect,Deep empathy and imagination,sort out which feelings are others’.,emotion|generation|neutral,NTEXT,1
+MOON_NEPTUNE_HARMONIOUS,zh,natal_aspect,溫柔、有療癒力，適合藝術與照護,記得充電。,emotion|generation|harmonious,NTEXT,1
+MOON_NEPTUNE_HARMONIOUS,en,natal_aspect,"Gentle and healing, suited to art and care",recharge.,emotion|generation|harmonious,NTEXT,1
+MOON_NEPTUNE_CHALLENGING,zh,natal_aspect,容易把人想得太好，或被情緒淹沒,寫下事實再判斷。,emotion|generation|challenging,NTEXT,1
+MOON_NEPTUNE_CHALLENGING,en,natal_aspect,You may idealise people or be flooded,write facts before judging.,emotion|generation|challenging,NTEXT,1
+MOON_PLUTO_CONJUNCTION,zh,natal_aspect,情感強烈、記憶深刻,信任能讓你放鬆。,emotion|generation|neutral,NTEXT,1
+MOON_PLUTO_CONJUNCTION,en,natal_aspect,Intense feelings and deep memory,trust lets you relax.,emotion|generation|neutral,NTEXT,1
+MOON_PLUTO_HARMONIOUS,zh,natal_aspect,能看穿人心，復原力強,你能陪人走過難關。,emotion|generation|harmonious,NTEXT,1
+MOON_PLUTO_HARMONIOUS,en,natal_aspect,You read hearts and recover well,you can guide people through trouble.,emotion|generation|harmonious,NTEXT,1
+MOON_PLUTO_CHALLENGING,zh,natal_aspect,容易執著或壓抑情緒,慢慢說出來，需要時找專業協助。,emotion|generation|challenging,NTEXT,1
+MOON_PLUTO_CHALLENGING,en,natal_aspect,You may cling or suppress,"talk it out slowly, with professional help if needed.",emotion|generation|challenging,NTEXT,1
+MERCURY_VENUS_CONJUNCTION,zh,natal_aspect,說話動聽、有美感,重要時也要說真話。,communication|love|neutral,NTEXT,1
+MERCURY_VENUS_CONJUNCTION,en,natal_aspect,"Graceful, pleasant speech",be frank when it counts.,communication|love|neutral,NTEXT,1
+MERCURY_VENUS_HARMONIOUS,zh,natal_aspect,擅長溝通與協調，適合寫作與設計,人緣來自你的表達。,communication|love|harmonious,NTEXT,1
+MERCURY_VENUS_HARMONIOUS,en,natal_aspect,"Good at talking and mediating, suited to writing and design",your words win friends.,communication|love|harmonious,NTEXT,1
+MERCURY_MARS_CONJUNCTION,zh,natal_aspect,反應快、辯才好,別用話傷人。,communication|personality|neutral,NTEXT,1
+MERCURY_MARS_CONJUNCTION,en,natal_aspect,Fast and a strong debater,don’t wound with words.,communication|personality|neutral,NTEXT,1
+MERCURY_MARS_HARMONIOUS,zh,natal_aspect,想到就能做到，決策明快,適合解決問題。,communication|personality|harmonious,NTEXT,1
+MERCURY_MARS_HARMONIOUS,en,natal_aspect,You turn thought into action and decide fast,a natural problem-solver.,communication|personality|harmonious,NTEXT,1
+MERCURY_MARS_CHALLENGING,zh,natal_aspect,說話容易太衝,送出訊息前再看一次。,communication|personality|challenging,NTEXT,1
+MERCURY_MARS_CHALLENGING,en,natal_aspect,Your words can be sharp,reread before sending.,communication|personality|challenging,NTEXT,1
+MERCURY_JUPITER_CONJUNCTION,zh,natal_aspect,想法開闊，愛學愛教,注意細節。,communication|growth|neutral,NTEXT,1
+MERCURY_JUPITER_CONJUNCTION,en,natal_aspect,Broad mind that loves to learn and teach,mind the details.,communication|growth|neutral,NTEXT,1
+MERCURY_JUPITER_HARMONIOUS,zh,natal_aspect,學習與表達都順利，適合出版、教學,把知識傳出去。,communication|growth|harmonious,NTEXT,1
+MERCURY_JUPITER_HARMONIOUS,en,natal_aspect,"Learning and expression flow, suited to publishing and teaching",pass it on.,communication|growth|harmonious,NTEXT,1
+MERCURY_JUPITER_CHALLENGING,zh,natal_aspect,容易說太多或太樂觀,先查證再下結論。,communication|growth|challenging,NTEXT,1
+MERCURY_JUPITER_CHALLENGING,en,natal_aspect,You may say too much or hope too high,verify first.,communication|growth|challenging,NTEXT,1
+MERCURY_SATURN_CONJUNCTION,zh,natal_aspect,思考嚴謹、記憶扎實,別太早否定自己。,communication|life_lesson|neutral,NTEXT,1
+MERCURY_SATURN_CONJUNCTION,en,natal_aspect,Rigorous thought and solid memory,don’t dismiss yourself early.,communication|life_lesson|neutral,NTEXT,1
+MERCURY_SATURN_HARMONIOUS,zh,natal_aspect,條理清楚，適合規劃與研究,你的話有份量。,communication|life_lesson|harmonious,NTEXT,1
+MERCURY_SATURN_HARMONIOUS,en,natal_aspect,"Clear and orderly, suited to planning and research",your words carry weight.,communication|life_lesson|harmonious,NTEXT,1
+MERCURY_SATURN_CHALLENGING,zh,natal_aspect,容易擔心說錯而不說,準備好就開口。,communication|life_lesson|challenging,NTEXT,1
+MERCURY_SATURN_CHALLENGING,en,natal_aspect,Fear of error keeps you silent,"prepare, then speak.",communication|life_lesson|challenging,NTEXT,1
+MERCURY_URANUS_CONJUNCTION,zh,natal_aspect,頭腦靈光、點子新奇,一次說一個重點。,communication|generation|neutral,NTEXT,1
+MERCURY_URANUS_CONJUNCTION,en,natal_aspect,Brilliant and inventive,make one point at a time.,communication|generation|neutral,NTEXT,1
+MERCURY_URANUS_HARMONIOUS,zh,natal_aspect,學新技術很快，想法領先,適合科技與創新。,communication|generation|harmonious,NTEXT,1
+MERCURY_URANUS_HARMONIOUS,en,natal_aspect,Quick with new tools and ahead in ideas,suited to technology and innovation.,communication|generation|harmonious,NTEXT,1
+MERCURY_URANUS_CHALLENGING,zh,natal_aspect,思緒跳得太快，容易分心,寫下來再排順序。,communication|generation|challenging,NTEXT,1
+MERCURY_URANUS_CHALLENGING,en,natal_aspect,Your thoughts jump and scatter,"write them down, then order them.",communication|generation|challenging,NTEXT,1
+MERCURY_NEPTUNE_CONJUNCTION,zh,natal_aspect,用圖像與感覺思考,事實與想像要分開。,communication|generation|neutral,NTEXT,1
+MERCURY_NEPTUNE_CONJUNCTION,en,natal_aspect,You think in images and feelings,keep fact apart from fancy.,communication|generation|neutral,NTEXT,1
+MERCURY_NEPTUNE_HARMONIOUS,zh,natal_aspect,富有詩意，適合寫作、音樂與影像,相信你的靈感。,communication|generation|harmonious,NTEXT,1
+MERCURY_NEPTUNE_HARMONIOUS,en,natal_aspect,"Poetic, suited to writing, music and film",trust your inspiration.,communication|generation|harmonious,NTEXT,1
+MERCURY_NEPTUNE_CHALLENGING,zh,natal_aspect,容易聽錯、記錯或被誤導,重要的事留下文字。,communication|generation|challenging,NTEXT,1
+MERCURY_NEPTUNE_CHALLENGING,en,natal_aspect,Easily misheard or misled,keep key matters in writing.,communication|generation|challenging,NTEXT,1
+MERCURY_PLUTO_CONJUNCTION,zh,natal_aspect,看問題能直達核心,留一點秘密給別人。,communication|generation|neutral,NTEXT,1
+MERCURY_PLUTO_CONJUNCTION,en,natal_aspect,You go straight to the core,allow others some secrets.,communication|generation|neutral,NTEXT,1
+MERCURY_PLUTO_HARMONIOUS,zh,natal_aspect,擅長研究與分析，說服力強,適合調查與策略。,communication|generation|harmonious,NTEXT,1
+MERCURY_PLUTO_HARMONIOUS,en,natal_aspect,Strong in research and persuasion,suited to investigation and strategy.,communication|generation|harmonious,NTEXT,1
+MERCURY_PLUTO_CHALLENGING,zh,natal_aspect,容易反覆猜疑或言語過重,先求證再說。,communication|generation|challenging,NTEXT,1
+MERCURY_PLUTO_CHALLENGING,en,natal_aspect,Prone to suspicion or heavy words,check before you speak.,communication|generation|challenging,NTEXT,1
+VENUS_MARS_CONJUNCTION,zh,natal_aspect,熱情有吸引力，敢愛敢追,熱度之外也要溝通。,love|personality|neutral,NTEXT,1
+VENUS_MARS_CONJUNCTION,en,natal_aspect,"Passionate and attractive, bold in love",talk as well as burn.,love|personality|neutral,NTEXT,1
+VENUS_MARS_HARMONIOUS,zh,natal_aspect,給與取平衡，感情與創作都順,你懂得主動又體貼。,love|personality|harmonious,NTEXT,1
+VENUS_MARS_HARMONIOUS,en,natal_aspect,Giving and taking balance in love and art,you are bold yet kind.,love|personality|harmonious,NTEXT,1
+VENUS_MARS_CHALLENGING,zh,natal_aspect,想靠近又起衝突,先分清楚是喜歡還是好勝。,love|personality|challenging,NTEXT,1
+VENUS_MARS_CHALLENGING,en,natal_aspect,You draw close and then clash,tell liking from winning.,love|personality|challenging,NTEXT,1
+VENUS_JUPITER_CONJUNCTION,zh,natal_aspect,大方、愛美、人緣好,花費要節制。,love|growth|neutral,NTEXT,1
+VENUS_JUPITER_CONJUNCTION,en,natal_aspect,"Generous, stylish and popular",spend with restraint.,love|growth|neutral,NTEXT,1
+VENUS_JUPITER_HARMONIOUS,zh,natal_aspect,感情與財運都較順，懂得分享快樂,珍惜身邊的人。,love|growth|harmonious,NTEXT,1
+VENUS_JUPITER_HARMONIOUS,en,natal_aspect,Love and money come easier and you share joy,cherish those near you.,love|growth|harmonious,NTEXT,1
+VENUS_JUPITER_CHALLENGING,zh,natal_aspect,容易花太多或期待太高,訂好上限會更自在。,love|growth|challenging,NTEXT,1
+VENUS_JUPITER_CHALLENGING,en,natal_aspect,You may overspend or expect too much,a limit sets you free.,love|growth|challenging,NTEXT,1
+VENUS_SATURN_CONJUNCTION,zh,natal_aspect,對愛認真、忠誠,別把距離當成保護。,love|life_lesson|neutral,NTEXT,1
+VENUS_SATURN_CONJUNCTION,en,natal_aspect,Serious and loyal in love,distance is not protection.,love|life_lesson|neutral,NTEXT,1
+VENUS_SATURN_HARMONIOUS,zh,natal_aspect,感情穩定持久，懂得理財,時間會證明你的選擇。,love|life_lesson|harmonious,NTEXT,1
+VENUS_SATURN_HARMONIOUS,en,natal_aspect,Lasting affection and sound money sense,time proves your choices.,love|life_lesson|harmonious,NTEXT,1
+VENUS_SATURN_CHALLENGING,zh,natal_aspect,容易覺得自己不夠好,先肯定自己，再選擇對象。,love|life_lesson|challenging,NTEXT,1
+VENUS_SATURN_CHALLENGING,en,natal_aspect,You may feel not good enough,value yourself before choosing.,love|life_lesson|challenging,NTEXT,1
+VENUS_URANUS_CONJUNCTION,zh,natal_aspect,喜歡獨特的人與關係,熱情來去快，慢慢認識。,love|generation|neutral,NTEXT,1
+VENUS_URANUS_CONJUNCTION,en,natal_aspect,You like unusual people and bonds,"sparks are quick, so take time.",love|generation|neutral,NTEXT,1
+VENUS_URANUS_HARMONIOUS,zh,natal_aspect,感情自由有趣，品味前衛,保持新鮮就能長久。,love|generation|harmonious,NTEXT,1
+VENUS_URANUS_HARMONIOUS,en,natal_aspect,"Free, playful love and modern taste",freshness makes it last.,love|generation|harmonious,NTEXT,1
+VENUS_URANUS_CHALLENGING,zh,natal_aspect,害怕被綁住，關係容易突然變化,先談好彼此的界線。,love|generation|challenging,NTEXT,1
+VENUS_URANUS_CHALLENGING,en,natal_aspect,Fear of ties brings sudden turns,agree on limits first.,love|generation|challenging,NTEXT,1
+VENUS_NEPTUNE_CONJUNCTION,zh,natal_aspect,浪漫、有藝術天分,愛的是人，不是想像。,love|generation|neutral,NTEXT,1
+VENUS_NEPTUNE_CONJUNCTION,en,natal_aspect,Romantic and artistic,"love the person, not the image.",love|generation|neutral,NTEXT,1
+VENUS_NEPTUNE_HARMONIOUS,zh,natal_aspect,溫柔有美感，能感動別人,適合藝術與公益。,love|generation|harmonious,NTEXT,1
+VENUS_NEPTUNE_HARMONIOUS,en,natal_aspect,"Gentle and aesthetic, you move people",suited to art and charity.,love|generation|harmonious,NTEXT,1
+VENUS_NEPTUNE_CHALLENGING,zh,natal_aspect,容易理想化或為愛犧牲,金錢與感情都要看清事實。,love|generation|challenging,NTEXT,1
+VENUS_NEPTUNE_CHALLENGING,en,natal_aspect,You may idealise or sacrifice,see facts in love and money.,love|generation|challenging,NTEXT,1
+VENUS_PLUTO_CONJUNCTION,zh,natal_aspect,愛得強烈而深刻,信任比掌控更重要。,love|generation|neutral,NTEXT,1
+VENUS_PLUTO_CONJUNCTION,en,natal_aspect,You love intensely and deeply,trust matters more than control.,love|generation|neutral,NTEXT,1
+VENUS_PLUTO_HARMONIOUS,zh,natal_aspect,魅力深厚，感情能帶來成長,你願意為愛改變。,love|generation|harmonious,NTEXT,1
+VENUS_PLUTO_HARMONIOUS,en,natal_aspect,Deep magnetism and love that grows you,you change for love.,love|generation|harmonious,NTEXT,1
+VENUS_PLUTO_CHALLENGING,zh,natal_aspect,容易嫉妒或糾纏,把不安說出來，不要試探。,love|generation|challenging,NTEXT,1
+VENUS_PLUTO_CHALLENGING,en,natal_aspect,Jealousy and entanglement tempt you,"voice the fear, don’t test.",love|generation|challenging,NTEXT,1
+MARS_JUPITER_CONJUNCTION,zh,natal_aspect,敢衝敢試，行動有好運,先看清風險。,personality|growth|neutral,NTEXT,1
+MARS_JUPITER_CONJUNCTION,en,natal_aspect,"Bold, and action brings luck",check the risk.,personality|growth|neutral,NTEXT,1
+MARS_JUPITER_HARMONIOUS,zh,natal_aspect,幹勁與機會配合得好，適合創業與運動,把目標放大。,personality|growth|harmonious,NTEXT,1
+MARS_JUPITER_HARMONIOUS,en,natal_aspect,"Drive meets opportunity, suited to ventures and sport",aim bigger.,personality|growth|harmonious,NTEXT,1
+MARS_JUPITER_CHALLENGING,zh,natal_aspect,容易衝過頭或賭一把,訂好停損再出手。,personality|growth|challenging,NTEXT,1
+MARS_JUPITER_CHALLENGING,en,natal_aspect,You may overshoot or gamble,set a stop before you move.,personality|growth|challenging,NTEXT,1
+MARS_SATURN_CONJUNCTION,zh,natal_aspect,能忍耐、有毅力,別把自己逼太緊。,personality|life_lesson|neutral,NTEXT,1
+MARS_SATURN_CONJUNCTION,en,natal_aspect,Enduring and persistent,don’t press yourself too hard.,personality|life_lesson|neutral,NTEXT,1
+MARS_SATURN_HARMONIOUS,zh,natal_aspect,行動有計畫，能完成困難的事,適合長期工程。,personality|life_lesson|harmonious,NTEXT,1
+MARS_SATURN_HARMONIOUS,en,natal_aspect,Planned action finishes hard things,suited to long projects.,personality|life_lesson|harmonious,NTEXT,1
+MARS_SATURN_CHALLENGING,zh,natal_aspect,像踩著煞車開車，容易挫折,一次只推一件事。,personality|life_lesson|challenging,NTEXT,1
+MARS_SATURN_CHALLENGING,en,natal_aspect,Like driving with the brake on,push one thing at a time.,personality|life_lesson|challenging,NTEXT,1
+MARS_URANUS_CONJUNCTION,zh,natal_aspect,反應快、敢突破,速度太快時要注意安全。,personality|generation|neutral,NTEXT,1
+MARS_URANUS_CONJUNCTION,en,natal_aspect,Fast and daring,mind your safety at speed.,personality|generation|neutral,NTEXT,1
+MARS_URANUS_HARMONIOUS,zh,natal_aspect,勇於創新，能快速應變,適合科技與新挑戰。,personality|generation|harmonious,NTEXT,1
+MARS_URANUS_HARMONIOUS,en,natal_aspect,You innovate and adapt fast,suited to technology and new challenges.,personality|generation|harmonious,NTEXT,1
+MARS_URANUS_CHALLENGING,zh,natal_aspect,容易衝動或突然翻臉,動作前先數到十。,personality|generation|challenging,NTEXT,1
+MARS_URANUS_CHALLENGING,en,natal_aspect,Impulse and sudden breaks tempt you,count to ten first.,personality|generation|challenging,NTEXT,1
+MARS_NEPTUNE_CONJUNCTION,zh,natal_aspect,為理想行動，適合藝術與助人,目標要清楚。,personality|generation|neutral,NTEXT,1
+MARS_NEPTUNE_CONJUNCTION,en,natal_aspect,"You act for ideals, good for art and service",keep aims clear.,personality|generation|neutral,NTEXT,1
+MARS_NEPTUNE_HARMONIOUS,zh,natal_aspect,靈感能化成行動，適合音樂、舞蹈與公益,順著感覺練習。,personality|generation|harmonious,NTEXT,1
+MARS_NEPTUNE_HARMONIOUS,en,natal_aspect,"Inspiration becomes action in music, dance or service",practise by feel.,personality|generation|harmonious,NTEXT,1
+MARS_NEPTUNE_CHALLENGING,zh,natal_aspect,力氣容易散掉或用錯地方,寫下目標再開始。,personality|generation|challenging,NTEXT,1
+MARS_NEPTUNE_CHALLENGING,en,natal_aspect,Energy leaks or misses its mark,write the goal first.,personality|generation|challenging,NTEXT,1
+MARS_PLUTO_CONJUNCTION,zh,natal_aspect,爆發力強，不輕易認輸,用力量保護，不用來壓制。,personality|generation|neutral,NTEXT,1
+MARS_PLUTO_CONJUNCTION,en,natal_aspect,Explosive power that won’t give up,"protect, don’t dominate.",personality|generation|neutral,NTEXT,1
+MARS_PLUTO_HARMONIOUS,zh,natal_aspect,意志堅定，能完成別人做不到的事,越難越有力。,personality|generation|harmonious,NTEXT,1
+MARS_PLUTO_HARMONIOUS,en,natal_aspect,Firm will achieves what others can’t,hardship strengthens you.,personality|generation|harmonious,NTEXT,1
+MARS_PLUTO_CHALLENGING,zh,natal_aspect,怒氣壓久會爆發,定期運動並把話說開。,personality|generation|challenging,NTEXT,1
+MARS_PLUTO_CHALLENGING,en,natal_aspect,Held anger erupts,exercise regularly and talk it out.,personality|generation|challenging,NTEXT,1
+JUPITER_SATURN_CONJUNCTION,zh,natal_aspect,理想與現實並重，適合長期建設,耐心會有回報。,growth|life_lesson|neutral,NTEXT,1
+JUPITER_SATURN_CONJUNCTION,en,natal_aspect,"Vision meets realism, suited to long building",patience pays.,growth|life_lesson|neutral,NTEXT,1
+JUPITER_SATURN_HARMONIOUS,zh,natal_aspect,懂得穩健擴張，做事有節奏,適合管理與經營。,growth|life_lesson|harmonious,NTEXT,1
+JUPITER_SATURN_HARMONIOUS,en,natal_aspect,You expand with care and good pacing,suited to management.,growth|life_lesson|harmonious,NTEXT,1
+JUPITER_SATURN_CHALLENGING,zh,natal_aspect,想衝又想守，容易猶豫,分階段做就不衝突。,growth|life_lesson|challenging,NTEXT,1
+JUPITER_SATURN_CHALLENGING,en,natal_aspect,Torn between growth and caution,work in stages.,growth|life_lesson|challenging,NTEXT,1
+JUPITER_URANUS_CONJUNCTION,zh,natal_aspect,機會常突然出現,保持彈性就接得住。,growth|generation|neutral,NTEXT,1
+JUPITER_URANUS_CONJUNCTION,en,natal_aspect,Chances appear suddenly,stay flexible to catch them.,growth|generation|neutral,NTEXT,1
+JUPITER_URANUS_HARMONIOUS,zh,natal_aspect,思想開放，新點子帶來好運,勇敢試新方法。,growth|generation|harmonious,NTEXT,1
+JUPITER_URANUS_HARMONIOUS,en,natal_aspect,Open mind and lucky new ideas,try new ways boldly.,growth|generation|harmonious,NTEXT,1
+JUPITER_URANUS_CHALLENGING,zh,natal_aspect,容易為自由冒過大的險,先留後路。,growth|generation|challenging,NTEXT,1
+JUPITER_URANUS_CHALLENGING,en,natal_aspect,You may risk too much for freedom,keep a way back.,growth|generation|challenging,NTEXT,1
+JUPITER_NEPTUNE_CONJUNCTION,zh,natal_aspect,富有理想與慈悲,相信之前先查證。,growth|generation|neutral,NTEXT,1
+JUPITER_NEPTUNE_CONJUNCTION,en,natal_aspect,Idealistic and compassionate,verify before you believe.,growth|generation|neutral,NTEXT,1
+JUPITER_NEPTUNE_HARMONIOUS,zh,natal_aspect,信念與想像力互相滋養，適合藝術與公益,善意會回來。,growth|generation|harmonious,NTEXT,1
+JUPITER_NEPTUNE_HARMONIOUS,en,natal_aspect,"Faith and imagination feed each other, suited to art and giving",kindness returns.,growth|generation|harmonious,NTEXT,1
+JUPITER_NEPTUNE_CHALLENGING,zh,natal_aspect,容易過度樂觀或輕信,金錢決定請人一起看。,growth|generation|challenging,NTEXT,1
+JUPITER_NEPTUNE_CHALLENGING,en,natal_aspect,Too hopeful or trusting at times,review money decisions with someone.,growth|generation|challenging,NTEXT,1
+JUPITER_PLUTO_CONJUNCTION,zh,natal_aspect,企圖心大，能成就大事,影響力要用在對的地方。,growth|generation|neutral,NTEXT,1
+JUPITER_PLUTO_CONJUNCTION,en,natal_aspect,Large ambition can do large things,use influence well.,growth|generation|neutral,NTEXT,1
+JUPITER_PLUTO_HARMONIOUS,zh,natal_aspect,能把資源放大，復原力強,適合經營與改革。,growth|generation|harmonious,NTEXT,1
+JUPITER_PLUTO_HARMONIOUS,en,natal_aspect,You multiply resources and bounce back,suited to business and reform.,growth|generation|harmonious,NTEXT,1
+JUPITER_PLUTO_CHALLENGING,zh,natal_aspect,容易想要更多、不肯停,先定義什麼叫足夠。,growth|generation|challenging,NTEXT,1
+JUPITER_PLUTO_CHALLENGING,en,natal_aspect,Wanting more without pause,define what is enough.,growth|generation|challenging,NTEXT,1
+SATURN_URANUS_CONJUNCTION,zh,natal_aspect,能把創新變成制度,新舊之間你是橋梁。,life_lesson|generation|neutral,NTEXT,1
+SATURN_URANUS_CONJUNCTION,en,natal_aspect,You turn innovation into structure,you bridge old and new.,life_lesson|generation|neutral,NTEXT,1
+SATURN_URANUS_HARMONIOUS,zh,natal_aspect,穩定中求變，改革做得長久,適合技術與管理。,life_lesson|generation|harmonious,NTEXT,1
+SATURN_URANUS_HARMONIOUS,en,natal_aspect,Steady change that lasts,suited to technology and management.,life_lesson|generation|harmonious,NTEXT,1
+SATURN_URANUS_CHALLENGING,zh,natal_aspect,想打破規則又需要安全,先改一小塊試試。,life_lesson|generation|challenging,NTEXT,1
+SATURN_URANUS_CHALLENGING,en,natal_aspect,You want to break rules yet need safety,change one small part first.,life_lesson|generation|challenging,NTEXT,1
+SATURN_NEPTUNE_CONJUNCTION,zh,natal_aspect,把夢想做成現實是你的課題,給理想一個期限。,life_lesson|generation|neutral,NTEXT,1
+SATURN_NEPTUNE_CONJUNCTION,en,natal_aspect,Making dreams real is your task,give the ideal a deadline.,life_lesson|generation|neutral,NTEXT,1
+SATURN_NEPTUNE_HARMONIOUS,zh,natal_aspect,理想務實兼具，適合藝術與公益的長期工作,一步一步完成。,life_lesson|generation|harmonious,NTEXT,1
+SATURN_NEPTUNE_HARMONIOUS,en,natal_aspect,"Ideal and practical together, suited to long work in art or service",go step by step.,life_lesson|generation|harmonious,NTEXT,1
+SATURN_NEPTUNE_CHALLENGING,zh,natal_aspect,容易在理想與現實間失望,調整期待，不必放棄。,life_lesson|generation|challenging,NTEXT,1
+SATURN_NEPTUNE_CHALLENGING,en,natal_aspect,Ideal and real may disappoint,adjust hopes without quitting.,life_lesson|generation|challenging,NTEXT,1
+SATURN_PLUTO_CONJUNCTION,zh,natal_aspect,耐力驚人，能承擔重任,也要學會放鬆。,life_lesson|generation|neutral,NTEXT,1
+SATURN_PLUTO_CONJUNCTION,en,natal_aspect,Remarkable endurance for heavy duty,learn to relax too.,life_lesson|generation|neutral,NTEXT,1
+SATURN_PLUTO_HARMONIOUS,zh,natal_aspect,紀律與深度兼備，能長期改造事物,越磨越強。,life_lesson|generation|harmonious,NTEXT,1
+SATURN_PLUTO_HARMONIOUS,en,natal_aspect,Discipline with depth reshapes things over time,you strengthen with use.,life_lesson|generation|harmonious,NTEXT,1
+SATURN_PLUTO_CHALLENGING,zh,natal_aspect,容易感到壓迫或過度控制,分出你能改變的部分。,life_lesson|generation|challenging,NTEXT,1
+SATURN_PLUTO_CHALLENGING,en,natal_aspect,Pressure and over-control weigh on you,find the part you can change.,life_lesson|generation|challenging,NTEXT,1
+URANUS_NEPTUNE_CONJUNCTION,zh,natal_aspect,這一代兼具創新與理想,用新方法實現善意。,generation|neutral,NTEXT,1
+URANUS_NEPTUNE_CONJUNCTION,en,natal_aspect,Your generation blends innovation and ideals,use new ways for good.,generation|neutral,NTEXT,1
+URANUS_NEPTUNE_HARMONIOUS,zh,natal_aspect,這一代的直覺與科技能合作,你容易接受新的精神觀。,generation|harmonious,NTEXT,1
+URANUS_NEPTUNE_HARMONIOUS,en,natal_aspect,Your generation joins intuition and technology,new outlooks come easily.,generation|harmonious,NTEXT,1
+URANUS_NEPTUNE_CHALLENGING,zh,natal_aspect,這一代在自由與理想間擺盪,先看清再改變。,generation|challenging,NTEXT,1
+URANUS_NEPTUNE_CHALLENGING,en,natal_aspect,Your generation swings between freedom and ideals,"see clearly, then change.",generation|challenging,NTEXT,1
+URANUS_PLUTO_CONJUNCTION,zh,natal_aspect,這一代帶著徹底改革的力量,把衝勁用在建設。,generation|neutral,NTEXT,1
+URANUS_PLUTO_CONJUNCTION,en,natal_aspect,Your generation carries radical reform,use the drive to build.,generation|neutral,NTEXT,1
+URANUS_PLUTO_HARMONIOUS,zh,natal_aspect,這一代能平順推動深層改變,你善於更新舊事物。,generation|harmonious,NTEXT,1
+URANUS_PLUTO_HARMONIOUS,en,natal_aspect,Your generation moves deep change smoothly,you renew old things well.,generation|harmonious,NTEXT,1
+URANUS_PLUTO_CHALLENGING,zh,natal_aspect,這一代身處劇烈變革,先守住自己的核心。,generation|challenging,NTEXT,1
+URANUS_PLUTO_CHALLENGING,en,natal_aspect,Your generation lives through upheaval,hold your own centre.,generation|challenging,NTEXT,1
+NEPTUNE_PLUTO_CONJUNCTION,zh,natal_aspect,這一代重寫信仰與文化,你能感受到深層的時代轉變。,generation|neutral,NTEXT,1
+NEPTUNE_PLUTO_CONJUNCTION,en,natal_aspect,Your generation rewrites faith and culture,you sense the deep shift of the times.,generation|neutral,NTEXT,1
+NEPTUNE_PLUTO_HARMONIOUS,zh,natal_aspect,這一代有把理想化成深刻改變的潛力,從小地方開始。,generation|harmonious,NTEXT,1
+NEPTUNE_PLUTO_HARMONIOUS,en,natal_aspect,Your generation can turn ideals into deep change,start small.,generation|harmonious,NTEXT,1
+NEPTUNE_PLUTO_CHALLENGING,zh,natal_aspect,這一代在理想與權力間尋找平衡,保持清醒與善意。,generation|challenging,NTEXT,1
+NEPTUNE_PLUTO_CHALLENGING,en,natal_aspect,Your generation balances ideals and power,stay clear and kind.,generation|challenging,NTEXT,1
+SUN_H1,zh,transit_house,存在感變強，適合表達想法、重新出發,別只顧自己。,personality,NTEXT,1
+SUN_H1,en,transit_house,You stand out,"share ideas and start fresh, but leave room for others.",personality,NTEXT,1
+SUN_H2,zh,transit_house,注意力放在收入與花費，適合盤點資源,別用花錢證明自己。,personality|money,NTEXT,1
+SUN_H2,en,transit_house,Focus shifts to income and spending,"take stock, and don't spend to prove yourself.",personality|money,NTEXT,1
+SUN_H3,zh,transit_house,訊息和往來變多，適合提案、學習,別急著下結論。,personality|communication,NTEXT,1
+SUN_H3,en,transit_house,More messages and errands,"pitch and learn, but don't rush to conclusions.",personality|communication,NTEXT,1
+SUN_H4,zh,transit_house,重心回到家裡，適合整理空間、陪家人,給自己充電時間。,personality|family,NTEXT,1
+SUN_H4,en,transit_house,Home comes first,"tidy up, be with family and recharge.",personality|family,NTEXT,1
+SUN_H5,zh,transit_house,想玩、想創作，適合約會與發表作品,別太在意掌聲。,personality|love,NTEXT,1
+SUN_H5,en,transit_house,You want to play and create,"date or show your work, without chasing applause.",personality|love,NTEXT,1
+SUN_H6,zh,transit_house,日常事務變重要，適合整理流程、調整作息,別什麼都自己扛。,personality|health|career,NTEXT,1
+SUN_H6,en,transit_house,Daily tasks matter,"fix routines and sleep, and don't carry everything alone.",personality|health|career,NTEXT,1
+SUN_H7,zh,transit_house,一對一關係受關注，適合談合作、把話說清楚,多聽對方。,personality|love|social,NTEXT,1
+SUN_H7,en,transit_house,One-to-one ties are in focus,"negotiate, speak clearly and listen.",personality|love|social,NTEXT,1
+SUN_H8,zh,transit_house,會碰到共有的錢與較深的情緒，適合處理保險、稅務,界線要清楚。,personality|money|inner,NTEXT,1
+SUN_H8,en,transit_house,Shared money and deeper feelings surface,"handle insurance or tax, and keep boundaries clear.",personality|money|inner,NTEXT,1
+SUN_H9,zh,transit_house,視野打開，適合進修、旅行與規劃方向,計畫要落到日期。,personality|growth,NTEXT,1
+SUN_H9,en,transit_house,Your view widens,"study, travel, plan, and put dates on it.",personality|growth,NTEXT,1
+SUN_H10,zh,transit_house,工作表現容易被看見，適合報告成果、爭取機會,言行要一致。,personality|career,NTEXT,1
+SUN_H10,en,transit_house,Your work is visible,"present results, seek chances and stay consistent.",personality|career,NTEXT,1
+SUN_H11,zh,transit_house,朋友與團體帶來動力，適合參加活動、談願景,別為了合群勉強自己。,personality|social,NTEXT,1
+SUN_H11,en,transit_house,Friends and groups energize you,"join in, without forcing yourself to fit.",personality|social,NTEXT,1
+SUN_H12,zh,transit_house,需要安靜，適合收尾、休息、整理心情,重要的事先不急著公開。,personality|inner,NTEXT,1
+SUN_H12,en,transit_house,You need quiet,"wrap up, rest and reflect before going public.",personality|inner,NTEXT,1
+VENUS_H1,zh,transit_house,魅力提升，適合打理形象、認識新朋友,別只求討喜。,love|personality,NTEXT,1
+VENUS_H1,en,transit_house,Your charm rises,"refresh your look and meet people, without only pleasing.",love|personality,NTEXT,1
+VENUS_H2,zh,transit_house,對錢與美的感受變好，適合買需要的好東西,先訂上限。,love|money,NTEXT,1
+VENUS_H2,en,transit_house,You enjoy money and beauty,"buy something useful, with a limit set first.",love|money,NTEXT,1
+VENUS_H3,zh,transit_house,說話更圓融，適合道謝、和解與短程出遊,別把話說得太滿。,love|communication,NTEXT,1
+VENUS_H3,en,transit_house,Your words soften,"thank, reconcile or take a short trip, but don't overpromise.",love|communication,NTEXT,1
+VENUS_H4,zh,transit_house,家裡氣氛較和諧，適合布置空間、請客,舊事點到為止。,love|family,NTEXT,1
+VENUS_H4,en,transit_house,Home feels warmer,"decorate or host, and go easy on old issues.",love|family,NTEXT,1
+VENUS_H5,zh,transit_house,戀愛與創作運較好，適合約會、看展,享受之餘留意花費。,love,NTEXT,1
+VENUS_H5,en,transit_house,Romance and creativity flow,"date or see art, and watch the cost.",love,NTEXT,1
+VENUS_H6,zh,transit_house,同事較好相處，適合美化工作環境、放慢步調,別拖延該做的事。,love|health|career,NTEXT,1
+VENUS_H6,en,transit_house,Coworkers are easier,"brighten your workspace, without putting things off.",love|health|career,NTEXT,1
+VENUS_H7,zh,transit_house,伴侶與合作關係較順，適合約定、和好,自己的需要也要說。,love|social,NTEXT,1
+VENUS_H7,en,transit_house,Partnerships smooth out,"make agreements or make up, and voice your needs too.",love|social,NTEXT,1
+VENUS_H8,zh,transit_house,親密感加深，適合談共同財務與信任,別用錢換安全感。,love|money|inner,NTEXT,1
+VENUS_H8,en,transit_house,Closeness deepens,"talk trust and shared money, and don't buy security.",love|money|inner,NTEXT,1
+VENUS_H9,zh,transit_house,喜歡新鮮的人與文化，適合旅行、學語言,別只看美好的一面。,love|growth,NTEXT,1
+VENUS_H9,en,transit_house,New people and cultures appeal,"travel or learn a language, with eyes open.",love|growth,NTEXT,1
+VENUS_H10,zh,transit_house,人緣有助工作，適合拜訪、公關與提案,實力也要拿得出來。,love|career,NTEXT,1
+VENUS_H10,en,transit_house,Goodwill helps your career,"network and pitch, backed by substance.",love|career,NTEXT,1
+VENUS_H11,zh,transit_house,朋友聚會多，適合結識同好、互相介紹,聚會預算先抓好。,love|social,NTEXT,1
+VENUS_H11,en,transit_house,More gatherings,"meet like-minded people, and set a budget.",love|social,NTEXT,1
+VENUS_H12,zh,transit_house,享受獨處，適合藝術、靜心,曖昧不明的關係先看清楚。,love|inner,NTEXT,1
+VENUS_H12,en,transit_house,Solitude feels good,"enjoy art and calm, and see unclear ties clearly.",love|inner,NTEXT,1
+MERCURY_H1,zh,transit_house,腦筋轉得快，適合自我介紹、寫作,說之前先想一下。,communication|personality,NTEXT,1
+MERCURY_H1,en,transit_house,Your mind is quick,"write and introduce yourself, and pause before speaking.",communication|personality,NTEXT,1
+MERCURY_H2,zh,transit_house,適合比價、記帳、談價格,簽字前再看一次數字。,communication|money,NTEXT,1
+MERCURY_H2,en,transit_house,"Compare prices, budget and negotiate",recheck numbers before signing.,communication|money,NTEXT,1
+MERCURY_H3,zh,transit_house,溝通與學習效率高，適合寫信、考試、開會,一次處理一件。,communication,NTEXT,1
+MERCURY_H3,en,transit_house,Communication and study go well,"write, test and meet, one thing at a time.",communication,NTEXT,1
+MERCURY_H4,zh,transit_house,家人對話變多，適合討論房屋與家務分工,語氣放軟。,communication|family,NTEXT,1
+MERCURY_H4,en,transit_house,More family talk,discuss housing and chores in a gentle tone.,communication|family,NTEXT,1
+MERCURY_H5,zh,transit_house,靈感多，適合寫作、教學、陪孩子,玩笑話留意分寸。,communication|love,NTEXT,1
+MERCURY_H5,en,transit_house,Ideas flow,"write, teach and play, and mind your jokes.",communication|love,NTEXT,1
+MERCURY_H6,zh,transit_house,適合整理清單、改善流程,別被小細節困住。,communication|health|career,NTEXT,1
+MERCURY_H6,en,transit_house,Sort lists and improve workflow,don't get stuck in details.,communication|health|career,NTEXT,1
+MERCURY_H7,zh,transit_house,適合談條件、協商與諮詢,聽完再回答。,communication|love|social,NTEXT,1
+MERCURY_H7,en,transit_house,"Good for terms, talks and advice",listen fully before you reply.,communication|love|social,NTEXT,1
+MERCURY_H8,zh,transit_house,適合研究、查證合約與帳目,猜測的事先求證。,communication|money|inner,NTEXT,1
+MERCURY_H8,en,transit_house,"Research, and check contracts and accounts",verify what you only suspect.,communication|money|inner,NTEXT,1
+MERCURY_H9,zh,transit_house,適合申請、進修、規劃行程,文件多留備份。,communication|growth,NTEXT,1
+MERCURY_H9,en,transit_house,"Apply, study and plan trips",keep backup copies.,communication|growth,NTEXT,1
+MERCURY_H10,zh,transit_house,適合簡報、寫企劃、和主管溝通,重點先講。,communication|career,NTEXT,1
+MERCURY_H10,en,transit_house,"Present, plan and talk to your boss",lead with the key point.,communication|career,NTEXT,1
+MERCURY_H11,zh,transit_house,團體討論熱絡，適合腦力激盪,群組訊息別照單全收。,communication|social,NTEXT,1
+MERCURY_H11,en,transit_house,Group talk is lively,"brainstorm, but don't believe every message.",communication|social,NTEXT,1
+MERCURY_H12,zh,transit_house,想得多說得少，適合寫日記、整理資料,睡前少滑手機。,communication|inner,NTEXT,1
+MERCURY_H12,en,transit_house,You think more than you say,"journal, sort files and put the phone down at night.",communication|inner,NTEXT,1
+MARS_H1,zh,transit_house,行動力強，適合開始新事與運動,說話別太衝。,personality,NTEXT,1
+MARS_H1,en,transit_house,High drive,"start something and exercise, but soften your tone.",personality,NTEXT,1
+MARS_H2,zh,transit_house,賺錢動力強，適合爭取報酬,避免衝動購物。,personality|money,NTEXT,1
+MARS_H2,en,transit_house,Strong urge to earn,ask for fair pay and avoid impulse buys.,personality|money,NTEXT,1
+MARS_H3,zh,transit_house,說話直接，適合解決拖延的溝通,開車與回訊息都慢一點。,personality|communication,NTEXT,1
+MARS_H3,en,transit_house,You speak directly,"settle delayed talks, and slow down on the road and in replies.",personality|communication,NTEXT,1
+MARS_H4,zh,transit_house,家中事務多，適合修繕、搬動,火氣別帶回家。,personality|family,NTEXT,1
+MARS_H4,en,transit_house,Busy at home,"repair and rearrange, and leave your temper outside.",personality|family,NTEXT,1
+MARS_H5,zh,transit_house,熱情與競爭心上升，適合運動、創作,感情別操之過急。,personality|love,NTEXT,1
+MARS_H5,en,transit_house,Passion and rivalry rise,"play sports or create, and don't rush love.",personality|love,NTEXT,1
+MARS_H6,zh,transit_house,工作量增加，適合一口氣清掉積壓,留意休息，避免過勞。,personality|health|career,NTEXT,1
+MARS_H6,en,transit_house,Workload grows,clear the backlog and rest enough.,personality|health|career,NTEXT,1
+MARS_H7,zh,transit_house,關係中容易有火花或爭執，適合把問題談開,先降溫再談。,personality|love|social,NTEXT,1
+MARS_H7,en,transit_house,Sparks or friction in partnerships,talk it out after cooling down.,personality|love|social,NTEXT,1
+MARS_H8,zh,transit_house,情緒強烈，適合處理債務與難題,別冒不必要的風險。,personality|money|inner,NTEXT,1
+MARS_H8,en,transit_house,Intense feelings,"tackle debts and hard issues, without needless risk.",personality|money|inner,NTEXT,1
+MARS_H9,zh,transit_house,想衝出去，適合旅行、挑戰新課題,意見不同不必爭輸贏。,personality|growth,NTEXT,1
+MARS_H9,en,transit_house,You want adventure,"travel or take on a new topic, and skip the need to win.",personality|growth,NTEXT,1
+MARS_H10,zh,transit_house,事業企圖心強，適合主動出擊,和主管相處留點餘地。,personality|career,NTEXT,1
+MARS_H10,en,transit_house,Career ambition peaks,"take initiative, and leave room with your boss.",personality|career,NTEXT,1
+MARS_H11,zh,transit_house,適合帶頭做事、推動團體計畫,尊重不同步調。,personality|social,NTEXT,1
+MARS_H11,en,transit_house,Lead a group project,respect other people's pace.,personality|social,NTEXT,1
+MARS_H12,zh,transit_house,力氣容易悶在心裡，適合獨自運動、默默準備,別壓抑怒氣。,personality|inner,NTEXT,1
+MARS_H12,en,transit_house,Energy turns inward,"exercise alone, prepare quietly and don't bottle up anger.",personality|inner,NTEXT,1
+JUPITER_H1,zh,transit_house,自信與機會增加，適合拓展新方向,承諾量力而為。,growth|personality,NTEXT,1
+JUPITER_H1,en,transit_house,Confidence and chances grow,"branch out, and promise only what you can do.",growth|personality,NTEXT,1
+JUPITER_H2,zh,transit_house,財務上較有成長機會，適合增加技能與收入來源,花費別跟著放大。,growth|money,NTEXT,1
+JUPITER_H2,en,transit_house,Room to grow financially,"build skills and income, and keep spending in check.",growth|money,NTEXT,1
+JUPITER_H3,zh,transit_house,學習與人脈擴大，適合進修、寫作,資訊要篩選。,growth|communication,NTEXT,1
+JUPITER_H3,en,transit_house,Learning and contacts expand,"study and write, and filter information.",growth|communication,NTEXT,1
+JUPITER_H4,zh,transit_house,家庭帶來支持，適合改善居住、團聚,大筆支出先算清楚。,growth|family,NTEXT,1
+JUPITER_H4,en,transit_house,Family supports you,"improve your home, and calculate big costs first.",growth|family,NTEXT,1
+JUPITER_H5,zh,transit_house,創作與戀愛機會多，適合發展興趣,別靠運氣做決定。,growth|love,NTEXT,1
+JUPITER_H5,en,transit_house,More creative and romantic chances,"grow a hobby, and don't decide by luck.",growth|love,NTEXT,1
+JUPITER_H6,zh,transit_house,工作機會增加，適合改善健康習慣,別接太多。,growth|health|career,NTEXT,1
+JUPITER_H6,en,transit_house,More work chances,"build healthy habits, and don't take on too much.",growth|health|career,NTEXT,1
+JUPITER_H7,zh,transit_house,容易遇到貴人與合作，適合結盟,條件仍要寫清楚。,growth|love|social,NTEXT,1
+JUPITER_H7,en,transit_house,Helpful partners appear,"team up, and still write the terms down.",growth|love|social,NTEXT,1
+JUPITER_H8,zh,transit_house,較容易得到他人資源，適合談共同財務,借貸要謹慎。,growth|money|inner,NTEXT,1
+JUPITER_H8,en,transit_house,Others' resources open up,discuss shared finances and be careful with loans.,growth|money|inner,NTEXT,1
+JUPITER_H9,zh,transit_house,適合進修、出國、拓展信念,目標要能執行。,growth,NTEXT,1
+JUPITER_H9,en,transit_house,"Great for study, travel and beliefs",keep goals doable.,growth,NTEXT,1
+JUPITER_H10,zh,transit_house,事業擴展、名聲提升，適合爭取更大舞台,根基要跟上。,growth|career,NTEXT,1
+JUPITER_H10,en,transit_house,Career and reputation grow,aim higher and strengthen the base.,growth|career,NTEXT,1
+JUPITER_H11,zh,transit_house,朋友圈擴大，適合加入社團、實現願望,慎選投入的時間。,growth|social,NTEXT,1
+JUPITER_H11,en,transit_house,Your circle widens,"join groups, and choose where your time goes.",growth|social,NTEXT,1
+JUPITER_H12,zh,transit_house,內在成長，適合靜心、助人,幫忙也要有界線。,growth|inner,NTEXT,1
+JUPITER_H12,en,transit_house,Inner growth,"meditate and help others, with boundaries.",growth|inner,NTEXT,1
+SATURN_H1,zh,transit_house,責任感加重，適合重新整理自己的目標,別對自己太苛刻。,life_lesson|personality,NTEXT,1
+SATURN_H1,en,transit_house,More responsibility,"restructure your goals, and be kind to yourself.",life_lesson|personality,NTEXT,1
+SATURN_H2,zh,transit_house,財務要務實，適合存錢、減少負擔,慢慢來會更穩。,life_lesson|money,NTEXT,1
+SATURN_H2,en,transit_house,Be practical with money,"save and cut burdens, slow and steady.",life_lesson|money,NTEXT,1
+SATURN_H3,zh,transit_house,思考變得嚴謹，適合扎實學習、寫正式文件,多給彼此時間。,life_lesson|communication,NTEXT,1
+SATURN_H3,en,transit_house,Thinking gets rigorous,"study deeply, write formal papers and allow time.",life_lesson|communication,NTEXT,1
+SATURN_H4,zh,transit_house,家庭責任增加，適合處理房屋與長輩事務,情緒要有出口。,life_lesson|family,NTEXT,1
+SATURN_H4,en,transit_house,Family duties grow,"handle property and elders, and find an outlet.",life_lesson|family,NTEXT,1
+SATURN_H5,zh,transit_house,玩樂變少，適合把興趣練成專長,別忘了放鬆。,life_lesson|love,NTEXT,1
+SATURN_H5,en,transit_house,Less play,"turn a hobby into a skill, and remember to relax.",life_lesson|love,NTEXT,1
+SATURN_H6,zh,transit_house,工作要求變高，適合建立規律與流程,身體不適就去檢查。,life_lesson|health|career,NTEXT,1
+SATURN_H6,en,transit_house,Work demands more,"build routines, and see a doctor if unwell.",life_lesson|health|career,NTEXT,1
+SATURN_H7,zh,transit_house,關係接受考驗，適合談長期承諾與分工,問題別拖。,life_lesson|love|social,NTEXT,1
+SATURN_H7,en,transit_house,Ties are tested,"discuss commitment and roles, and don't delay issues.",life_lesson|love|social,NTEXT,1
+SATURN_H8,zh,transit_house,適合清理債務、釐清共同責任,別獨自承受壓力。,life_lesson|money|inner,NTEXT,1
+SATURN_H8,en,transit_house,Clear debts and shared duties,don't carry the pressure alone.,life_lesson|money|inner,NTEXT,1
+SATURN_H9,zh,transit_house,學習要下苦功，適合考證照、完成論文,一步一步來。,life_lesson|growth,NTEXT,1
+SATURN_H9,en,transit_house,Study takes effort,"earn a certificate or finish a paper, step by step.",life_lesson|growth,NTEXT,1
+SATURN_H10,zh,transit_house,事業責任重，努力會被檢驗，適合累積長期成果。,,life_lesson|career,NTEXT,1
+SATURN_H10,en,transit_house,Heavy career duty,"effort is examined, so build lasting results.",life_lesson|career,NTEXT,1
+SATURN_H11,zh,transit_house,朋友變少但更可靠，適合承擔團體職務,選擇重質不重量。,life_lesson|social,NTEXT,1
+SATURN_H11,en,transit_house,Fewer but truer friends,take a role in a group and choose quality.,life_lesson|social,NTEXT,1
+SATURN_H12,zh,transit_house,適合結束舊事、整理內心負擔,安排固定的獨處時間。,life_lesson|inner,NTEXT,1
+SATURN_H12,en,transit_house,Close old matters and lighten inner loads,schedule time alone.,life_lesson|inner,NTEXT,1
+URANUS_H1,zh,transit_house,想改變自己，適合嘗試新風格,大決定多想幾天。,generation|personality,NTEXT,1
+URANUS_H1,en,transit_house,You want change,"try a new style, and sleep on big decisions.",generation|personality,NTEXT,1
+URANUS_H2,zh,transit_house,收入或花費容易變動，適合準備預備金,避免冒進。,generation|money,NTEXT,1
+URANUS_H2,en,transit_house,Money may fluctuate,build a cushion and avoid rash moves.,generation|money,NTEXT,1
+URANUS_H3,zh,transit_house,想法新穎，適合學新工具,行程與設備留備案。,generation|communication,NTEXT,1
+URANUS_H3,en,transit_house,Fresh ideas,"learn new tools, and have a backup for plans and devices.",generation|communication,NTEXT,1
+URANUS_H4,zh,transit_house,居家或家人情況容易有變，適合彈性安排,先穩住作息。,generation|family,NTEXT,1
+URANUS_H4,en,transit_house,Home may shift,stay flexible and keep routines steady.,generation|family,NTEXT,1
+URANUS_H5,zh,transit_house,創意大膽，感情有驚喜，適合做實驗,別為刺激而冒險。,generation|love,NTEXT,1
+URANUS_H5,en,transit_house,Bold ideas and romantic surprises,"experiment, not just for thrills.",generation|love,NTEXT,1
+URANUS_H6,zh,transit_house,工作方式改變，適合導入新方法,給身體適應時間。,generation|health|career,NTEXT,1
+URANUS_H6,en,transit_house,Work methods change,adopt new ones and let your body adjust.,generation|health|career,NTEXT,1
+URANUS_H7,zh,transit_house,關係需要更多自由，適合重新約定相處方式,別突然切斷。,generation|love|social,NTEXT,1
+URANUS_H7,en,transit_house,Relationships need space,"renegotiate, and don't cut ties suddenly.",generation|love|social,NTEXT,1
+URANUS_H8,zh,transit_house,共同財務可能有意外，適合檢查保障,保持冷靜。,generation|money|inner,NTEXT,1
+URANUS_H8,en,transit_house,Shared finances may surprise you,review coverage and stay calm.,generation|money|inner,NTEXT,1
+URANUS_H9,zh,transit_house,觀念被打開，適合接觸不同文化,旅行保留彈性。,generation|growth,NTEXT,1
+URANUS_H9,en,transit_house,Your views open,explore other cultures and keep travel flexible.,generation|growth,NTEXT,1
+URANUS_H10,zh,transit_house,職涯可能轉向，適合嘗試新角色,離開前先想好下一步。,generation|career,NTEXT,1
+URANUS_H10,en,transit_house,Career may turn,"try a new role, and plan before you leave.",generation|career,NTEXT,1
+URANUS_H11,zh,transit_house,認識不同圈子的人，適合創新合作,保留自己的判斷。,generation|social,NTEXT,1
+URANUS_H11,en,transit_house,You meet new circles,"co-create, and keep your own judgment.",generation|social,NTEXT,1
+URANUS_H12,zh,transit_house,直覺突然變清楚，適合放下舊習慣,睡眠要顧好。,generation|inner,NTEXT,1
+URANUS_H12,en,transit_house,Sudden insights,drop old habits and protect your sleep.,generation|inner,NTEXT,1
+NEPTUNE_H1,zh,transit_house,變得敏感、有想像力，適合創作,別失去自己的界線。,generation|personality,NTEXT,1
+NEPTUNE_H1,en,transit_house,Sensitive and imaginative,"create, and keep your boundaries.",generation|personality,NTEXT,1
+NEPTUNE_H2,zh,transit_house,金錢觀較模糊，適合重新想清楚什麼有價值,帳目要記清楚。,generation|money,NTEXT,1
+NEPTUNE_H2,en,transit_house,Money feels vague,rethink what matters and keep clear records.,generation|money,NTEXT,1
+NEPTUNE_H3,zh,transit_house,適合寫詩、音樂與傾聽,重要訊息再確認。,generation|communication,NTEXT,1
+NEPTUNE_H3,en,transit_house,"Good for poetry, music and listening",confirm key messages.,generation|communication,NTEXT,1
+NEPTUNE_H4,zh,transit_house,渴望安穩的歸屬，適合療癒家庭關係,別美化過去。,generation|family,NTEXT,1
+NEPTUNE_H4,en,transit_house,You long to belong,"heal family ties, without idealizing the past.",generation|family,NTEXT,1
+NEPTUNE_H5,zh,transit_house,浪漫而有靈感，適合藝術,感情要看清事實。,generation|love,NTEXT,1
+NEPTUNE_H5,en,transit_house,Romantic and inspired,"make art, and see love as it is.",generation|love,NTEXT,1
+NEPTUNE_H6,zh,transit_house,容易疲累，適合溫和的作息,工作範圍要說清楚。,generation|health|career,NTEXT,1
+NEPTUNE_H6,en,transit_house,You tire easily,keep gentle routines and define your tasks.,generation|health|career,NTEXT,1
+NEPTUNE_H7,zh,transit_house,對伴侶有很多期待，適合體諒,別把對方理想化。,generation|love|social,NTEXT,1
+NEPTUNE_H7,en,transit_house,High hopes for a partner,"be kind, and don't idealize.",generation|love|social,NTEXT,1
+NEPTUNE_H8,zh,transit_house,情感界線模糊，適合心靈探索,財務合約請專業人士看。,generation|money|inner,NTEXT,1
+NEPTUNE_H8,en,transit_house,Blurry emotional lines,"explore inwardly, and have a professional read contracts.",generation|money|inner,NTEXT,1
+NEPTUNE_H9,zh,transit_house,對信仰與遠方有嚮往，適合靈性旅行,資訊要查證。,generation|growth,NTEXT,1
+NEPTUNE_H9,en,transit_house,Faith and far places call,"travel with meaning, and check facts.",generation|growth,NTEXT,1
+NEPTUNE_H10,zh,transit_house,理想影響職涯，適合做有意義的工作,目標要具體。,generation|career,NTEXT,1
+NEPTUNE_H10,en,transit_house,Ideals shape your career,choose meaningful work with concrete goals.,generation|career,NTEXT,1
+NEPTUNE_H11,zh,transit_house,重視共同理想，適合公益,別被團體情緒帶走。,generation|social,NTEXT,1
+NEPTUNE_H11,en,transit_house,Shared ideals matter,"volunteer, without being swept away.",generation|social,NTEXT,1
+NEPTUNE_H12,zh,transit_house,直覺與夢境較多，適合靜心、寫夢,別逃避現實的事。,generation|inner,NTEXT,1
+NEPTUNE_H12,en,transit_house,Dreams and intuition grow,"meditate and record them, and face real tasks.",generation|inner,NTEXT,1
+PLUTO_H1,zh,transit_house,正在深度改變自己，適合放下舊形象,別用強硬保護自己。,generation|personality,NTEXT,1
+PLUTO_H1,en,transit_house,Deep self-change,"let go of an old image, without turning hard.",generation|personality,NTEXT,1
+PLUTO_H2,zh,transit_house,和金錢的關係在改變，適合找出真正的安全感,別過度掌控。,generation|money,NTEXT,1
+PLUTO_H2,en,transit_house,Your tie to money is changing,"find real security, without over-control.",generation|money,NTEXT,1
+PLUTO_H3,zh,transit_house,看事情更深入，適合研究與深談,別用言語壓人。,generation|communication,NTEXT,1
+PLUTO_H3,en,transit_house,You see deeper,"research and talk honestly, without overpowering others.",generation|communication,NTEXT,1
+PLUTO_H4,zh,transit_house,家庭舊模式浮現，適合面對根源問題,慢慢來。,generation|family,NTEXT,1
+PLUTO_H4,en,transit_house,Old family patterns surface,"face the roots, slowly.",generation|family,NTEXT,1
+PLUTO_H5,zh,transit_house,創作與感情都很強烈，適合全心投入,留意占有慾。,generation|love,NTEXT,1
+PLUTO_H5,en,transit_house,Intense creativity and love,"commit fully, and watch possessiveness.",generation|love,NTEXT,1
+PLUTO_H6,zh,transit_house,工作與生活習慣需要大整理，適合戒掉壞習慣,別逼太緊。,generation|health|career,NTEXT,1
+PLUTO_H6,en,transit_house,Habits need an overhaul,"quit a bad one, without pushing too hard.",generation|health|career,NTEXT,1
+PLUTO_H7,zh,transit_house,關係中的權力會浮現，適合重建平等,別勉強留住。,generation|love|social,NTEXT,1
+PLUTO_H7,en,transit_house,Power issues surface,"rebuild equality, and don't force it to last.",generation|love|social,NTEXT,1
+PLUTO_H8,zh,transit_house,深層轉化的時期，適合處理心結與共同資產,需要時找人協助。,generation|money|inner,NTEXT,1
+PLUTO_H8,en,transit_house,A time of deep change,"work through old wounds and shared assets, with help if needed.",generation|money|inner,NTEXT,1
+PLUTO_H9,zh,transit_house,信念正在改寫，適合深入研究,尊重不同觀點。,generation|growth,NTEXT,1
+PLUTO_H9,en,transit_house,Beliefs are being rewritten,study deeply and respect other views.,generation|growth,NTEXT,1
+PLUTO_H10,zh,transit_house,事業方向徹底調整，適合掌握長期影響力,手段要正當。,generation|career,NTEXT,1
+PLUTO_H10,en,transit_house,Career direction transforms,"build lasting influence, fairly.",generation|career,NTEXT,1
+PLUTO_H11,zh,transit_house,人際圈重新洗牌，適合離開消耗你的關係,慢慢建立信任。,generation|social,NTEXT,1
+PLUTO_H11,en,transit_house,Your circle reshuffles,leave draining ties and build trust slowly.,generation|social,NTEXT,1
+PLUTO_H12,zh,transit_house,潛意識在清理，適合心理諮商與獨處,別獨自鑽牛角尖。,generation|inner,NTEXT,1
+PLUTO_H12,en,transit_house,The subconscious clears out,"counseling and solitude help, so don't spiral alone.",generation|inner,NTEXT,1
+MOON_H1,zh,transit_house,情緒直接寫在臉上，適合照顧自己。,,emotion|personality,NTEXT,1
+MOON_H1,en,transit_house,Feelings show on your face,take care of yourself.,emotion|personality,NTEXT,1
+MOON_H2,zh,transit_house,在意安全感，適合買日用品、記帳。,,emotion|money,NTEXT,1
+MOON_H2,en,transit_house,You want security,buy basics and log spending.,emotion|money,NTEXT,1
+MOON_H3,zh,transit_house,想找人說話，適合聯絡朋友、散步。,,emotion|communication,NTEXT,1
+MOON_H3,en,transit_house,You want to talk,call a friend or take a walk.,emotion|communication,NTEXT,1
+MOON_H4,zh,transit_house,想待在家，適合下廚、早點休息。,,emotion|family,NTEXT,1
+MOON_H4,en,transit_house,You want to stay in,cook and rest early.,emotion|family,NTEXT,1
+MOON_H5,zh,transit_house,心情較輕鬆，適合玩樂、陪孩子。,,emotion|love,NTEXT,1
+MOON_H5,en,transit_house,Your mood lightens,play and spend time with kids.,emotion|love,NTEXT,1
+MOON_H6,zh,transit_house,適合整理環境、清掉小事。,,emotion|health|career,NTEXT,1
+MOON_H6,en,transit_house,Tidy up and clear small tasks.,,emotion|health|career,NTEXT,1
+MOON_H7,zh,transit_house,在意別人的感受，適合好好相處。,,emotion|love|social,NTEXT,1
+MOON_H7,en,transit_house,You sense others' feelings,enjoy company.,emotion|love|social,NTEXT,1
+MOON_H8,zh,transit_house,情緒較深，適合獨處或和信任的人談。,,emotion|money|inner,NTEXT,1
+MOON_H8,en,transit_house,Feelings run deep,be alone or talk with someone you trust.,emotion|money|inner,NTEXT,1
+MOON_H9,zh,transit_house,想出去透氣，適合看書、規劃旅行。,,emotion|growth,NTEXT,1
+MOON_H9,en,transit_house,You want air,read or plan a trip.,emotion|growth,NTEXT,1
+MOON_H10,zh,transit_house,工作情緒容易被看見，適合專心做好一件事。,,emotion|career,NTEXT,1
+MOON_H10,en,transit_house,Your mood shows at work,do one thing well.,emotion|career,NTEXT,1
+MOON_H11,zh,transit_house,想和朋友在一起，適合聚會。,,emotion|social,NTEXT,1
+MOON_H11,en,transit_house,You want your friends,get together.,emotion|social,NTEXT,1
+MOON_H12,zh,transit_house,需要安靜，適合睡飽、少安排行程。,,emotion|inner,NTEXT,1
+MOON_H12,en,transit_house,You need quiet,sleep well and keep the day light.,emotion|inner,NTEXT,1

@@ -60,6 +60,22 @@ ok('每張表都有欄位定義', cols <= {t for t, in q('select tbl from data_d
 ok('來源欄位完整', not q("select 1 from source where coalesce(org,'')='' or coalesce(url,'')='' or coalesce(version,'')='' or coalesce(retrieved,'')=''"), f"{q('select count(*) from source')[0][0]} 個來源")
 zh = {(t[:-3], p) for t, p in q("select tbl,path from text_item where tbl like '%ZH'")}; en = {(t[:-3], p) for t, p in q("select tbl,path from text_item where tbl like '%EN'")}
 ok('中英文逐項對應', zh == en, f'{len(zh)} 對')
+# 本命解讀：組合要齊（天文上不會出現的相位除外）、每筆有標籤、屬性符合循環規則
+it = q('select combo_key,lang,content_type,summary,tags from interpretation')
+kz, ke = ({(k, t) for k, l, t, _, _ in it if l == g} for g in ('zh', 'en'))
+BC = [c for c, in q("select code from celestial_body where body_id<=10 order by body_id")]; SC = [c for c, in q('select code from zodiac_sign order by sign_id')]
+need = {(f'{b}_{s}', 'natal_sign') for b in BC + ['ASC'] for s in SC} | {(f'{b}_H{h}', t) for b in BC for h in range(1, 13) for t in ('natal_house', 'transit_house')}
+LON = {b: dict(q(f"select utc,lon from natal_position where body='{b.capitalize()}'")) for b in BC}
+for i, a in enumerate(BC):
+    for b in BC[i + 1:]:
+        g = [abs((LON[a][u] - LON[b][u] + 180) % 360 - 180) for u in LON[a].keys() & LON[b].keys()]
+        for k, A in (('CONJUNCTION', [0]), ('HARMONIOUS', [60, 120]), ('CHALLENGING', [90, 180])):
+            if any(abs(x - y) <= 6 for x in g for y in A): need.add((f'{a}_{b}_{k}', 'natal_aspect'))
+extra = {k for k in kz - need}
+ok('解讀組合齊全', not need - kz and kz == ke, f'應有 {len(need)}，中文 {len(kz)}、英文 {len(ke)}；多備的（1920–2027 未出現）：{sorted(k for k, _ in extra)}')
+tg = {c for c, in q('select code from tag')}
+ok('解讀文字與標籤', all(s and t and set(t.split('|')) <= tg for *_, s, t in it), f'{len(it)} 筆')
+ok('星座宮位屬性', all((e, m) == (['fire', 'earth', 'air', 'water'][i % 4], ['cardinal', 'fixed', 'mutable'][i % 3]) for i, e, m in q('select sign_id,element,modality from zodiac_sign')) and q('select count(*) from aspect')[0][0] == 9, '12 星座、12 宮、9 種相位')
 print('缺口：沒有中文名的城市', q("select count(*) from city where name_zh=''")[0][0], '個（GeoNames 沒有漢字別名；其中台灣：', [r[0] for r in q("select name from city where name_zh='' and country='TW'")], '）')
 print('順逆行轉換', q("select date_taipei,body,case value when 0 then '逆行' else '順行' end from sky_event where kind='station'"))
 sys.exit(bool(fail))

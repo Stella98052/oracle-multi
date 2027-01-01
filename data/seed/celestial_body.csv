@@ -1,0 +1,14 @@
+﻿body_id,code,name_zh,name_en,category,web_index
+1,SUN,太陽,Sun,personal,0
+2,MOON,月亮,Moon,personal,9
+3,MERCURY,水星,Mercury,personal,2
+4,VENUS,金星,Venus,personal,1
+5,MARS,火星,Mars,personal,3
+6,JUPITER,木星,Jupiter,social,4
+7,SATURN,土星,Saturn,social,5
+8,URANUS,天王星,Uranus,generational,6
+9,NEPTUNE,海王星,Neptune,generational,7
+10,PLUTO,冥王星,Pluto,generational,8
+11,CHIRON,凱龍星,Chiron,minor,10
+12,NODE,北交點,North Node,point,11
+13,ASC,上升,Rising,angle,12

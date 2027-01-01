@@ -1,0 +1,17 @@
+﻿code,name_zh,name_en,kind
+personality,性格,Personality,topic
+emotion,情緒,Emotion,topic
+communication,溝通,Communication,topic
+love,感情,Love,topic
+career,事業,Career,topic
+money,財務,Money,topic
+family,家庭,Family,topic
+health,健康,Health,topic
+growth,成長,Growth,topic
+life_lesson,人生課題,Life lesson,topic
+generation,世代,Generation,topic
+social,人際,Social,topic
+inner,內心,Inner,topic
+harmonious,順暢,Harmonious,polarity
+challenging,挑戰,Challenging,polarity
+neutral,融合,Neutral,polarity

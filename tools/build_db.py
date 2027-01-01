@@ -52,6 +52,40 @@ def is_big5(s):
         return False
 
 
+def seed(name):
+    return list(csv.DictReader(open(os.path.join(OUT, 'seed', name + '.csv'), encoding='utf-8-sig')))
+
+
+def chart_tables(db, text):
+    """星體、星座、宮位、相位、標籤、設定、文案入庫；回傳 chart.json，並把行星 × 宮位（經過）文字補回 text。"""
+    put = lambda t, rows: db.executemany(f"INSERT INTO {t} VALUES({','.join('?' * len(rows[0]))})", rows)
+    signs, aspects, setting, items = seed('zodiac_sign'), seed('aspect'), seed('setting'), seed('interpretation')
+    bodies = seed('celestial_body')
+    put('celestial_body', [tuple(r.values()) for r in bodies])
+    put('zodiac_sign', [(*r.values(), text['SIGNS_ZH'][i], text['SIGNS_EN'][i]) for i, r in enumerate(signs)])
+    put('house', [(*r.values(), *(f"{text['AREAS_' + g][i]}｜{text['YR_SHORT_' + g][i]}" for g in ('ZH', 'EN'))) for i, r in enumerate(seed('house'))])
+    put('aspect', [tuple(v if v != '' else None for v in r.values()) for r in aspects])
+    put('tag', [tuple(r.values()) for r in seed('tag')])
+    put('setting', [tuple(r.values()) for r in setting])
+    put('interpretation', [tuple(r.values()) for r in items])
+    web = {b['code']: int(b['web_index']) for b in bodies}
+    say = lambda r: r['summary'] + (('；' if r['lang'] == 'zh' else '; ') + r['advice'] if r['advice'] else '')
+    for g in ('ZH', 'EN'):
+        text['HOUSE_FX_' + g] = [[None] * 12 for _ in range(10)]
+    chart = {'orb': float(next(r['value'] for r in setting if r['key'] == 'natal_orb')), 'code': [c for c, _ in sorted(web.items(), key=lambda x: x[1])],
+             'sign': [[['fire', 'earth', 'air', 'water'].index(r['element']), web[r['ruler_traditional']], web[r['ruler_modern']]] for r in signs],
+             'signCode': [r['code'] for r in signs], 'zh': {}, 'en': {}}
+    for r in items:
+        if r['content_type'] == 'transit_house':
+            b, h = r['combo_key'].split('_H')
+            text['HOUSE_FX_' + r['lang'].upper()][web[b]][int(h) - 1] = say(r)
+        else:
+            chart[r['lang']][r['combo_key']] = say(r)
+    if any(x is None for g in ('ZH', 'EN') for row in text['HOUSE_FX_' + g] for x in row):
+        raise ValueError('行星 × 宮位（經過）文字有缺')
+    return chart
+
+
 def wrap(x):
     return (x + 180) % 360 - 180
 
@@ -174,6 +208,13 @@ def main():
     CREATE TABLE eclipse(kind TEXT, type TEXT, official_date TEXT, utc TEXT, sign INT, source_id TEXT, PRIMARY KEY(kind, official_date));
     CREATE TABLE schema_change(version INT PRIMARY KEY, date TEXT, change TEXT);
     CREATE TABLE city(city_id INT PRIMARY KEY, name TEXT, name_zh TEXT, country TEXT, lat REAL, lon REAL, tzid TEXT, population INT);
+    CREATE TABLE celestial_body(body_id INT PRIMARY KEY, code TEXT UNIQUE, name_zh TEXT, name_en TEXT, category TEXT, web_index INT);
+    CREATE TABLE zodiac_sign(sign_id INT PRIMARY KEY, code TEXT UNIQUE, element TEXT, modality TEXT, polarity TEXT, ruler_traditional TEXT, ruler_modern TEXT, name_zh TEXT, name_en TEXT);
+    CREATE TABLE house(house INT PRIMARY KEY, natural_sign TEXT, house_class TEXT, keywords_zh TEXT, keywords_en TEXT);
+    CREATE TABLE aspect(angle INT PRIMARY KEY, code TEXT UNIQUE, name_zh TEXT, name_en TEXT, level TEXT, nature TEXT, orb REAL, shown INT);
+    CREATE TABLE tag(code TEXT PRIMARY KEY, name_zh TEXT, name_en TEXT, kind TEXT);
+    CREATE TABLE setting(key TEXT PRIMARY KEY, value TEXT, note TEXT);
+    CREATE TABLE interpretation(combo_key TEXT, lang TEXT, content_type TEXT, summary TEXT, advice TEXT, tags TEXT, source_id TEXT, version INT, PRIMARY KEY(combo_key, lang, content_type));
     CREATE TABLE text_item(tbl TEXT, path TEXT, value TEXT, PRIMARY KEY(tbl, path));
     ''')
     head = open(os.path.join(RAW, 'jpl/Sun.txt'), encoding='utf-8').read(3000)
@@ -188,7 +229,9 @@ def main():
         ('USNO', '美國海軍天文台', 'https://aa.usno.navy.mil/data/api', 'API ' + phases['apiversion'], '2027-01-01', 'data/raw/usno/', '只用來核對，不進網頁'),
         ('GSFC', 'NASA GSFC 月食清單', 'https://eclipse.gsfc.nasa.gov/LEdecade/LEdecade2021.html', '2021–2030 清單', '2027-01-01', 'data/raw/eclipse/', '月食日期與類型'),
         ('RULE', 'oracle-multi 自訂規則', 'https://github.com/Stella98052/oracle-multi', '2027', '2027-01-01', 'data/seed/score_rule.csv', '不是官方資料'),
-        ('TEXT', 'oracle-multi 解讀文字', 'https://github.com/Stella98052/oracle-multi', '2027', '2027-01-01', 'data/seed/text_item.csv', '原 index.html 文字，加上每日天象文字')])
+        ('TEXT', 'oracle-multi 解讀文字', 'https://github.com/Stella98052/oracle-multi', '2027', '2027-01-01', 'data/seed/text_item.csv', '原 index.html 文字，加上每日天象文字'),
+        ('NTEXT', 'oracle-multi 解讀文字（行星 × 星座／宮位／相位）', 'https://github.com/Stella98052/oracle-multi', '1', '2027-01-02', 'data/seed/interpretation.csv', '本案自寫的占星解讀，不是官方資料'),
+        ('REF', 'Wikipedia（占星慣例參考）', 'https://en.wikipedia.org/wiki/Astrological_sign', 'revid 1368239448、1392965519、1386430854、1361119177', '2027-01-02', 'data/raw/reference/', '星座、相位、宮位、守護星四頁；CC BY-SA；只用來核對屬性')])
     db.executemany('INSERT INTO data_dictionary VALUES(?,?,?,?,?,?)', [
         tuple(r.values()) for r in csv.DictReader(open(os.path.join(OUT, 'seed/data_dictionary.csv'), encoding='utf-8-sig'))])
     db.executemany('INSERT INTO official_check VALUES(?,?,?)', [
@@ -320,14 +363,15 @@ def main():
         if len(node) != idx[-1]:
             raise ValueError(f"文字表順序不連續：{r['table']} {r['path']}")
         node.append(r['value'])
+    chart = chart_tables(db, text)
     db.commit()
     if db.execute('PRAGMA integrity_check').fetchone()[0] != 'ok':
         raise RuntimeError('資料庫檢查不通過')
     counts = {t: db.execute(f'SELECT COUNT(*) FROM {t}').fetchone()[0] for t in
-              ('source', 'data_dictionary', 'official_check', 'position', 'ingress', 'week_sign', 'moon_day', 'sky_event', 'week_score', 'natal_position', 'sky_period', 'eclipse', 'city', 'text_item')}
+              ('source', 'data_dictionary', 'official_check', 'position', 'ingress', 'week_sign', 'moon_day', 'sky_event', 'week_score', 'natal_position', 'sky_period', 'eclipse', 'city', 'text_item', 'interpretation')}
     db.close()
     os.replace(tmp, path)
-    for name, obj in (('weeks', weeks), ('cities', [c[1:7] for c in cities]), ('text', text), ('year', year)):
+    for name, obj in (('weeks', weeks), ('cities', [c[1:7] for c in cities]), ('text', text), ('year', year), ('chart', chart)):
         with open(os.path.join(OUT, name + '.json'), 'w', encoding='utf-8') as f:
             json.dump(obj, f, ensure_ascii=False, separators=(',', ':'))
     print(counts, '週', len(weeks), min(weeks), max(weeks))

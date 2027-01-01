@@ -26,3 +26,10 @@ sky_period,kind,retro 逆行期間／sign 停留在同一星座的期間,,JPL,�
 eclipse,type,日食或月食與類型,,USNO／GSFC,日期採官方清單；時刻採本案算出的朔望時刻
 eclipse,sign,發生時日食看太陽、月食看月亮所在星座,0–11,JPL,floor(黃經 / 30)
 schema_change,version,資料庫版本與變更紀錄,,RULE,見 data/seed/changelog.csv
+celestial_body,category,星體類別：personal／social／generational／minor／point／angle,,REF,占星慣例分類；web_index＝網頁 planetIndex
+zodiac_sign,element,四象、三態、陰陽與守護星（古典、現代分開）,,REF,與 data/raw/reference 的參考頁核對
+house,house_class,始宮／續宮／果宮與自然星座,,REF,keywords 由 text_item 的 AREAS 與 YR_SHORT 帶入
+aspect,orb,相位角度與名稱；orb 空白＝尚未使用（shown=0）,度,REF,容許度為本案自訂，不是官方值
+tag,code,文案標籤代碼,,RULE,topic＝主題；polarity＝順暢／挑戰／融合
+setting,value,全站計算設定,,RULE,見 note
+interpretation,summary,解讀文字（summary；advice），每組合每語言一筆,,NTEXT,combo_key＝星體_星座／星體_H宮／星體_星體_相位性質；兩星依 body_id 由小到大

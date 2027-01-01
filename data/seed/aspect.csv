@@ -1,0 +1,10 @@
+﻿angle,code,name_zh,name_en,level,nature,orb,shown
+0,CONJUNCTION,合相,Conjunction,major,neutral,6,1
+30,SEMISEXTILE,十二分相,Semi-sextile,minor,neutral,,0
+45,SEMISQUARE,八分相,Semi-square,minor,challenging,,0
+60,SEXTILE,六分相,Sextile,major,harmonious,6,1
+90,SQUARE,四分相,Square,major,challenging,6,1
+120,TRINE,三分相,Trine,major,harmonious,6,1
+135,SESQUIQUADRATE,補八分相,Sesquiquadrate,minor,challenging,,0
+150,QUINCUNX,梅花相,Quincunx,minor,challenging,,0
+180,OPPOSITION,對分相,Opposition,major,challenging,6,1

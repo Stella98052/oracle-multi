@@ -1,0 +1,13 @@
+﻿sign_id,code,element,modality,polarity,ruler_traditional,ruler_modern
+0,ARIES,fire,cardinal,positive,MARS,MARS
+1,TAURUS,earth,fixed,negative,VENUS,VENUS
+2,GEMINI,air,mutable,positive,MERCURY,MERCURY
+3,CANCER,water,cardinal,negative,MOON,MOON
+4,LEO,fire,fixed,positive,SUN,SUN
+5,VIRGO,earth,mutable,negative,MERCURY,MERCURY
+6,LIBRA,air,cardinal,positive,VENUS,VENUS
+7,SCORPIO,water,fixed,negative,MARS,PLUTO
+8,SAGITTARIUS,fire,mutable,positive,JUPITER,JUPITER
+9,CAPRICORN,earth,cardinal,negative,SATURN,SATURN
+10,AQUARIUS,air,fixed,positive,SATURN,URANUS
+11,PISCES,water,mutable,negative,JUPITER,NEPTUNE
