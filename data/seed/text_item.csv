@@ -593,3 +593,57 @@ NT_ELEM_EN,2.0,Air
 NT_ELEM_EN,2.1,thinking and exchange
 NT_ELEM_EN,3.0,Water
 NT_ELEM_EN,3.1,feeling and empathy
+TN_MEET_ZH,0,「{x}」受到注意；適合主動表達，也聽聽別人的看法。
+TN_MEET_ZH,1,「{x}」多了一份親和；適合見人、談合作。
+TN_MEET_ZH,2,「{x}」想得多也說得多；適合寫下來、談清楚。
+TN_MEET_ZH,3,「{x}」動力變強；適合開始行動，語氣放軟。
+TN_MEET_ZH,4,「{x}」有放大的機會；適合學習與拓展，別一次答應太多。
+TN_MEET_ZH,5,「{x}」進入認真檢視的階段；適合訂下長期做法，休息也排進去。
+TN_MEET_ZH,6,「{x}」想要改變；適合嘗試新做法，先留退路。
+TN_MEET_ZH,7,「{x}」變得敏感、界線模糊；適合創作與靜心，重要決定找人確認。
+TN_MEET_ZH,8,「{x}」會有較深的轉變；適合放下不再適合的，慢慢來。
+TN_MEET_EN,0,"Your {x}: more visible now; speak up, and listen too."
+TN_MEET_EN,1,Your {x}: warmer and more appealing; good for meeting people and making deals.
+TN_MEET_EN,2,Your {x}: busy with thoughts and words; write it down and talk it through.
+TN_MEET_EN,3,"Your {x}: a surge of energy; start something, but soften your tone."
+TN_MEET_EN,4,"Your {x}: room to grow; learn and expand, without promising too much."
+TN_MEET_EN,5,Your {x}: a time for honest review; set long-term habits and plan rest.
+TN_MEET_EN,6,Your {x}: an urge to change; try new ways and keep a fallback.
+TN_MEET_EN,7,"Your {x}: sensitive, with blurred limits; create or rest, and check big decisions with someone."
+TN_MEET_EN,8,"Your {x}: a deeper shift; let go of what no longer fits, and take your time."
+TN_GOOD_ZH,0,「{x}」表現順手；適合讓別人看見成果。
+TN_GOOD_ZH,1,「{x}」順暢愉快；適合聚會與協調。
+TN_GOOD_ZH,2,「{x}」容易說清楚；適合溝通與安排。
+TN_GOOD_ZH,3,「{x}」有力氣推進；適合把拖著的事做完。
+TN_GOOD_ZH,4,「{x}」有助力；適合申請、學習或擴大。
+TN_GOOD_ZH,5,「{x}」站得穩；適合打基礎、定規則。
+TN_GOOD_ZH,6,「{x}」有新的可能；適合試試新方法。
+TN_GOOD_ZH,7,「{x}」多了想像力；適合創作與助人。
+TN_GOOD_ZH,8,「{x}」更有深度；適合整理之後重新開始。
+TN_GOOD_EN,0,Your {x}: flowing well; let people see your results.
+TN_GOOD_EN,1,Your {x}: easy and pleasant; good for gatherings and compromise.
+TN_GOOD_EN,2,Your {x}: easy to put into words; good for talks and planning.
+TN_GOOD_EN,3,Your {x}: strength to push ahead; finish what has been waiting.
+TN_GOOD_EN,4,"Your {x}: well supported; apply, study or expand."
+TN_GOOD_EN,5,Your {x}: on firm ground; build foundations and set rules.
+TN_GOOD_EN,6,Your {x}: fresh options; try a new method.
+TN_GOOD_EN,7,Your {x}: richer imagination; good for creating and helping.
+TN_GOOD_EN,8,"Your {x}: more depth; clear out, then begin again."
+TN_HARD_ZH,0,「{x}」容易和別人步調不同；先聽再說。
+TN_HARD_ZH,1,「{x}」容易為了討好而勉強；花費先設上限。
+TN_HARD_ZH,2,「{x}」容易說錯或誤會；重要內容再看一次。
+TN_HARD_ZH,3,「{x}」容易急躁；先停一下再回應。
+TN_HARD_ZH,4,「{x}」容易過度樂觀；先確認時間與預算。
+TN_HARD_ZH,5,「{x}」會感到壓力與限制；一次做一件，必要時請人幫忙。
+TN_HARD_ZH,6,「{x}」可能突然有變；保留彈性，別衝動決定。
+TN_HARD_ZH,7,「{x}」容易混淆或理想化；合約與承諾先查證。
+TN_HARD_ZH,8,「{x}」容易有拉鋸；不硬碰硬，守住界線。
+TN_HARD_EN,0,Your {x}: out of step with others; listen before you speak.
+TN_HARD_EN,1,Your {x}: a pull to please; set a spending limit first.
+TN_HARD_EN,2,Your {x}: slips and misunderstandings; reread anything important.
+TN_HARD_EN,3,Your {x}: short on patience; pause before you reply.
+TN_HARD_EN,4,Your {x}: too optimistic; check time and budget first.
+TN_HARD_EN,5,Your {x}: pressure and limits; do one thing at a time and ask for help.
+TN_HARD_EN,6,Your {x}: sudden changes; stay flexible and avoid snap decisions.
+TN_HARD_EN,7,Your {x}: confusion or idealizing; verify contracts and promises.
+TN_HARD_EN,8,"Your {x}: a tug of war; don’t force it, and keep your limits."

@@ -72,9 +72,10 @@ def chart_tables(db, text):
     say = lambda r: r['summary'] + (('；' if r['lang'] == 'zh' else '; ') + r['advice'] if r['advice'] else '')
     for g in ('ZH', 'EN'):
         text['HOUSE_FX_' + g] = [[None] * 12 for _ in range(10)]
-    chart = {'orb': float(next(r['value'] for r in setting if r['key'] == 'natal_orb')), 'code': [c for c, _ in sorted(web.items(), key=lambda x: x[1])],
+    chart = {'orb': float(next(r['value'] for r in setting if r['key'] == 'natal_orb')), 'torb': float(next(r['value'] for r in setting if r['key'] == 'transit_orb')), 'code': [c for c, _ in sorted(web.items(), key=lambda x: x[1])],
              'sign': [[['fire', 'earth', 'air', 'water'].index(r['element']), web[r['ruler_traditional']], web[r['ruler_modern']]] for r in signs],
-             'signCode': [r['code'] for r in signs], 'zh': {}, 'en': {}}
+             'signCode': [r['code'] for r in signs],
+             'rule': [[BODIES.index(r['planet']), r['aspect'], float(r['points'])] for r in seed('score_rule')], 'zh': {}, 'en': {}}
     for r in items:
         if r['content_type'] == 'transit_house':
             b, h = r['combo_key'].split('_H')
