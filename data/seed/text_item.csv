@@ -675,3 +675,99 @@ SKY_EV_EN,6.0,Adjust your pace
 SKY_EV_EN,6.1,Forcing old habits
 SKY_EV_EN,7.0,Keep your pace
 SKY_EV_EN,7.1,Making busywork
+YR_SHORT_ZH,0,自己的狀態
+YR_SHORT_ZH,1,收入與花費
+YR_SHORT_ZH,2,學習與溝通
+YR_SHORT_ZH,3,家庭
+YR_SHORT_ZH,4,創作與感情
+YR_SHORT_ZH,5,工作與健康
+YR_SHORT_ZH,6,伴侶與合作
+YR_SHORT_ZH,7,共同財務
+YR_SHORT_ZH,8,進修與遠行
+YR_SHORT_ZH,9,事業
+YR_SHORT_ZH,10,朋友與社群
+YR_SHORT_ZH,11,內心與休息
+YR_SHORT_EN,0,your personal life
+YR_SHORT_EN,1,income and spending
+YR_SHORT_EN,2,learning and communication
+YR_SHORT_EN,3,home and family
+YR_SHORT_EN,4,creativity and romance
+YR_SHORT_EN,5,work and health
+YR_SHORT_EN,6,partnerships
+YR_SHORT_EN,7,shared money
+YR_SHORT_EN,8,study and travel
+YR_SHORT_EN,9,career
+YR_SHORT_EN,10,friends and groups
+YR_SHORT_EN,11,inner life and rest
+YR_BASE_ZH,0,把「想成為什麼樣的人」寫成具體目標，一次只練一個習慣；方向模糊時先休息，不急著下定論。
+YR_BASE_ZH,1,先弄清楚什麼值得花錢，再訂存錢計畫；帳目逐筆記，不憑感覺決定。
+YR_BASE_ZH,2,把想學、想寫的題目排成固定進度；重要約定留下文字，避免誤會。
+YR_BASE_ZH,3,先把房屋與家人的責任分清楚，再談理想的家；不必一個人扛全部。
+YR_BASE_ZH,4,把興趣變成固定練習，作品會慢慢成形；感情看對方的行動，不只看感覺。
+YR_BASE_ZH,5,訂出做得到的作息與工作範圍；累了就先減量，不舒服就去檢查。
+YR_BASE_ZH,6,把對伴侶或合作對象的期待說出來，寫成雙方都同意的分工。
+YR_BASE_ZH,7,把共同的錢、債務和保險列成清單；看不懂的合約，請專業人士看過再簽。
+YR_BASE_ZH,8,把遠大的學習或旅行目標拆成每月一步；報名與申請前先查證資料。
+YR_BASE_ZH,9,把有意義的工作做成看得到的成果；責任變重時，先確認目標再答應。
+YR_BASE_ZH,10,選少數真正認同的團體長期投入；答應職務前先問清楚要做多少。
+YR_BASE_ZH,11,固定留一段安靜時間，把舊事慢慢收尾；幫助別人也要留力氣給自己。
+YR_BASE_EN,0,"Turn “who I want to be” into concrete goals, one habit at a time; when the direction blurs, rest before deciding."
+YR_BASE_EN,1,"Decide what is truly worth paying for, then set a savings plan; track every item instead of going by feel."
+YR_BASE_EN,2,Put what you want to learn or write on a fixed schedule; keep key agreements in writing.
+YR_BASE_EN,3,"Sort out house and family duties first, then build the home you dream of; you need not carry it all."
+YR_BASE_EN,4,"Turn a hobby into regular practice and the work takes shape; in love, watch actions, not just feelings."
+YR_BASE_EN,5,Set a routine and workload you can keep; cut back when tired and see a doctor if unwell.
+YR_BASE_EN,6,"Say what you expect from a partner, then write down a split you both agree on."
+YR_BASE_EN,7,"List shared money, debts and insurance; have a professional read any contract you don’t follow."
+YR_BASE_EN,8,Break a big study or travel goal into monthly steps; check the facts before you apply.
+YR_BASE_EN,9,"Turn meaningful work into visible results; when duties grow, confirm the goal before saying yes."
+YR_BASE_EN,10,Commit to a few groups you believe in; ask how much work a role takes before accepting.
+YR_BASE_EN,11,"Keep regular quiet time and slowly close old matters; help others, but save energy for yourself."
+YR_GROW_ZH,0,7 月底前讓別人認識你、開拓新方向；之後把名聲換成收入與技能。
+YR_GROW_ZH,1,7 月底前增加收入來源與技能；之後寫出來、講出去，擴大人脈。
+YR_GROW_ZH,2,7 月底前多學習、多交流；之後把成果帶回家，改善居住與家人關係。
+YR_GROW_ZH,3,7 月底前先把家安頓好；之後有餘裕發展興趣、創作與感情。
+YR_GROW_ZH,4,7 月底前放手創作、享受感情；之後把熱情放進日常工作，也調整健康習慣。
+YR_GROW_ZH,5,7 月底前把工作流程與身體顧好；之後更適合找夥伴、談合作。
+YR_GROW_ZH,6,7 月底前多認識合作對象；之後再談共同財務與資源，條件寫清楚。
+YR_GROW_ZH,7,7 月底前整合他人的資源與資金；之後用在進修、出國或拓展視野。
+YR_GROW_ZH,8,7 月底前進修、開拓眼界；之後把所學用在事業，爭取更大的舞台。
+YR_GROW_ZH,9,7 月底前爭取事業上的表現；之後靠人脈與社群把成果放大。
+YR_GROW_ZH,10,7 月底前多參加社群、結識同好；之後放慢腳步，把收穫沉澱下來。
+YR_GROW_ZH,11,7 月底前先休息、整理內心；之後重新出發，讓別人看見新的你。
+YR_GROW_EN,0,"Until late July, get known and try new directions; after that, turn your name into income and skills."
+YR_GROW_EN,1,"Until late July, add income sources and skills; after that, write and talk about them to widen your network."
+YR_GROW_EN,2,"Until late July, study and exchange ideas; after that, bring the results home and improve family life."
+YR_GROW_EN,3,"Until late July, settle your home first; after that, you have room for hobbies, creating and romance."
+YR_GROW_EN,4,"Until late July, create freely and enjoy love; after that, bring that energy into daily work and healthier habits."
+YR_GROW_EN,5,"Until late July, tend to your workflow and body; after that, look for partners and make deals."
+YR_GROW_EN,6,"Until late July, meet possible partners; after that, discuss shared money with clear terms."
+YR_GROW_EN,7,"Until late July, pool other people’s resources and funds; after that, use them for study, travel or new horizons."
+YR_GROW_EN,8,"Until late July, study and widen your view; after that, apply it to your career and aim for a bigger stage."
+YR_GROW_EN,9,"Until late July, go for results at work; after that, let contacts and communities spread them."
+YR_GROW_EN,10,"Until late July, join groups and meet like minds; after that, slow down and let it settle."
+YR_GROW_EN,11,"Until late July, rest and sort out your inner life; after that, start again and let people see the new you."
+YR_DEEP_ZH,0,舊的自我形象該更新了；2 月與 8 月容易看清自己要什麼，一次放下一個舊包袱。
+YR_DEEP_ZH,1,重新定義什麼叫安全感；2 月與 8 月檢查收支，停掉不再需要的花費。
+YR_DEEP_ZH,2,說話與思考的方式正在改變；2 月與 8 月適合把重要的話說清楚，不用言語壓人。
+YR_DEEP_ZH,3,家裡的舊模式會浮現；2 月與 8 月適合好好談一次，慢慢改。
+YR_DEEP_ZH,4,對創作與感情投入很深；2 月與 8 月看清什麼值得繼續、什麼該放手。
+YR_DEEP_ZH,5,工作與生活習慣要大整理；2 月與 8 月各戒掉一個耗損你的習慣。
+YR_DEEP_ZH,6,關係裡誰說了算，會攤開來談；2 月與 8 月適合重新約定，不勉強留住。
+YR_DEEP_ZH,7,和共同財務、信任有關的心結會浮現；2 月與 8 月適合處理，需要時找專業協助。
+YR_DEEP_ZH,8,相信的事正在改寫；2 月與 8 月適合重新決定要學什麼、往哪裡去。
+YR_DEEP_ZH,9,事業方向在深層調整；2 月與 8 月適合決定要留下哪些責任。
+YR_DEEP_ZH,10,朋友圈會重新洗牌；2 月與 8 月適合離開消耗你的團體，留下信得過的人。
+YR_DEEP_ZH,11,累積已久的情緒在清理；2 月與 8 月多留獨處時間，需要時找人談。
+YR_DEEP_EN,0,An old self-image needs updating; February and August show what you want. Drop one old burden at a time.
+YR_DEEP_EN,1,You are redefining security; review your budget in February and August and stop spending you no longer need.
+YR_DEEP_EN,2,"How you think and speak is changing; February and August suit clear talks, without using words to push people."
+YR_DEEP_EN,3,"Old family patterns surface; February and August suit one honest talk, then slow change."
+YR_DEEP_EN,4,You invest deeply in creating and love; February and August show what to continue and what to release.
+YR_DEEP_EN,5,Work and daily habits need a big clean-up; drop one draining habit in February and one in August.
+YR_DEEP_EN,6,"Who holds the power in a relationship comes into the open; renegotiate in February and August, and don’t force it to last."
+YR_DEEP_EN,7,"Knots around shared money and trust surface; work on them in February and August, with professional help if needed."
+YR_DEEP_EN,8,Your beliefs are being rewritten; use February and August to decide what to study and where to go.
+YR_DEEP_EN,9,Your career direction is shifting deep down; use February and August to decide which duties to keep.
+YR_DEEP_EN,10,Your circle reshuffles; use February and August to leave draining groups and keep the people you trust.
+YR_DEEP_EN,11,"Long-held feelings are clearing; keep time alone in February and August, and talk to someone if you need to."

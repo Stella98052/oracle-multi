@@ -18,7 +18,7 @@ canvas#bg{position:fixed;inset:0;z-index:0;pointer-events:none}
 .gl{font-size:2rem;display:block;animation:glow 3s ease-in-out infinite}
 @keyframes glow{0%,100%{text-shadow:0 0 10px rgba(201,168,76,.3)}50%{text-shadow:0 0 28px rgba(201,168,76,.85)}}
 .fh h1{font-family:'Cinzel',serif;font-size:1.15rem;color:var(--gold);letter-spacing:.1em;margin:7px 0 3px}
-.fh p{font-size:1.05rem;color:var(--dim);letter-spacing:.1em}
+.fh p{font-size:1rem;color:var(--vl);line-height:1.5}
 .lang-row{display:flex;justify-content:center;margin:10px 0}
 .lang-wrap{display:inline-flex;border:1px solid var(--border);border-radius:20px;overflow:hidden}
 .lb{min-height:44px;padding:5px 20px;font-size:1rem;background:transparent;border:none;color:var(--dim);cursor:pointer;font-family:'Noto Serif TC',serif;transition:all .2s}
@@ -35,7 +35,7 @@ canvas#bg{position:fixed;inset:0;z-index:0;pointer-events:none}
 .r3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;align-items:end}
 .btn-go{width:100%;min-height:50px;margin-top:12px;padding:12px;border-radius:10px;background:linear-gradient(135deg,rgba(201,168,76,.25),rgba(124,111,160,.25));border:1px solid var(--gold);color:var(--gold);cursor:pointer;font-family:'Noto Serif TC',serif;font-size:1.05rem;letter-spacing:.07em;transition:all .25s}
 .btn-go:hover{background:linear-gradient(135deg,rgba(201,168,76,.4),rgba(124,111,160,.36))}
-.err{color:var(--red);font-size:.97rem;margin-top:6px;min-height:18px;text-align:center}
+.err{color:var(--red);font-size:1rem;text-align:center}
 .src-note{font-size:.875rem;color:var(--dim);text-align:center;margin-top:8px;line-height:1.5}
 .src-note a{color:var(--gold);text-decoration:none}
 .hero{background:linear-gradient(175deg,#0f1028 0%,#09091a 70%,var(--bg) 100%);padding:22px 10px 14px;text-align:center;border-bottom:1px solid var(--border);position:relative;overflow:hidden}
@@ -71,7 +71,7 @@ button:focus-visible,summary:focus-visible{outline:2px solid var(--gold2);outlin
 .slbl{font-family:'Cinzel',serif;font-size:.95rem;letter-spacing:.12em;color:var(--gold);text-transform:uppercase;margin-bottom:8px;display:flex;align-items:center;gap:6px;overflow-wrap:anywhere}
 .slbl::after{content:'';flex:1;height:1px;background:var(--border)}
 .tip-item{font-size:1.02rem;color:var(--gold2);font-weight:700;line-height:1.6;margin-bottom:6px;overflow-wrap:anywhere;white-space:normal}
-.lgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.lgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px}
 .lt{background:var(--card);border:1px solid var(--border);border-radius:10px;padding:8px 4px;text-align:center;min-width:0;overflow:hidden}
 .llt{font-size:.9rem;color:var(--violet);margin-bottom:3px}
 .llv{font-size:1.02rem;color:var(--gold2);font-weight:700;line-height:1.35;overflow-wrap:break-word}
@@ -122,6 +122,36 @@ button:focus-visible,summary:focus-visible{outline:2px solid var(--gold2);outlin
 .dtag.up{border-color:rgba(93,191,138,.4);color:var(--green)}
 .dtag.mid{border-color:var(--border);color:var(--gold)}
 .dtag.low{border-color:rgba(224,112,112,.3);color:var(--red)}
+
+.hd{display:flex;align-items:center;gap:10px;text-align:left}.hd .ava{margin:0;width:46px;height:46px;flex-shrink:0}.hd>div:nth-child(2){flex:1;min-width:0}
+.hero{padding:12px 12px 10px}.hero-name{margin-bottom:0;line-height:1.35}.hd-sub{font-size:.9rem;color:var(--vl);line-height:1.4;overflow-wrap:anywhere}
+.hero .tags{justify-content:flex-start;padding:0;margin:8px 0 0}.hero .tag{font-size:.875rem;padding:3px 4px;gap:2px}.hero .tags{gap:3px}.bar .hbtn{font-size:.95rem;padding:4px 2px}.hero .lb{padding:5px 11px;font-size:.94rem}.hero .lang-wrap{flex-shrink:0}
+.jump{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin:8px 0 12px}
+.jump button,.mini{min-height:44px;border-radius:10px;border:1px solid var(--border);background:var(--card);color:var(--gold2);font-size:1rem;font-family:inherit;cursor:pointer;padding:4px 8px;line-height:1.3}
+.jump button.main{border-color:var(--gold);background:rgba(201,168,76,.18);font-weight:700}
+.pane .sec>div[id],.pane .sec[id]{scroll-margin-top:68px}
+.hl{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.hl button{min-height:64px;text-align:left;border-radius:10px;padding:8px 10px;border:1px solid rgba(93,191,138,.5);background:none;color:var(--text);font:inherit;line-height:1.4;cursor:pointer}.hl button.n{border-color:rgba(224,112,112,.45)}
+.hl em{font-style:normal;font-size:.94rem;color:var(--green);display:block}.hl .n em{color:var(--red)}
+.wsel{width:100%;min-height:44px;background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.14);border-radius:8px;color:var(--gold2);font-size:1rem;font-family:inherit;text-align:center;text-align-last:center;padding:4px}.wsel option{background:#1a1a2e}
+.wlbl{padding:0 8px}.back-now{width:calc(100% - 24px);margin:10px 12px 0;display:block}
+.drow.now-d{border-color:var(--gold);box-shadow:inset 3px 0 0 var(--gold)}
+.sum{border-color:var(--gold);background:linear-gradient(160deg,#1b1a33,var(--card))}.sum .lead{font-size:1.1rem;line-height:1.7;color:var(--gold2);font-weight:700}
+.th{border-left:3px solid var(--gold);padding:2px 0 2px 10px;margin-top:12px}.th.g{border-color:var(--green)}.th.d{border-color:#a78bdb}.th.r{border-color:var(--red)}
+.qt{border-top:1px solid rgba(255,255,255,.1);padding-top:10px;margin-top:10px}.qt:first-child{border:0;padding:0;margin:0}.qt ul{list-style:none;margin:4px 0}.qt li{padding-left:14px;position:relative}.qt li::before{content:'·';position:absolute;left:3px;color:var(--gold)}
+.box .more,details.more.box{margin-bottom:8px}details.more.box{padding:2px 12px}details.more.box[open]{padding-bottom:12px}details.more.box>summary{color:var(--gold2);font-weight:700}
+.srcd{margin:10px 2px;border-top:1px solid var(--border)}.srcd>summary{font-size:.94rem!important;color:var(--dim)!important}.srcd .src-note,.srcd .rsrc{text-align:left!important;padding:0!important;margin:0}
+.pan{padding:10px 8px}.pr{display:grid;grid-template-columns:104px minmax(0,1fr);gap:6px;width:100%;min-height:44px;align-items:center;background:none;border:0;border-top:1px solid rgba(255,255,255,.08);color:var(--text);font:inherit;text-align:left;padding:4px 0;cursor:pointer}
+.pr .pl{font-size:.9rem;line-height:1.25}.pr .pl i{font-style:normal;color:var(--gold)}.pt{position:relative;display:block;background:repeating-linear-gradient(90deg,rgba(255,255,255,.1) 0 1px,transparent 1px 25%)}
+.pt u{position:absolute;text-decoration:none;border-radius:4px;overflow:hidden;white-space:nowrap}.pt u.s{height:19px;line-height:19px;font-size:.875rem;padding-left:4px;color:#0e0e1c;font-weight:700}.pt u.f{height:5px}
+.pt .ec{position:absolute;width:9px;height:9px;border-radius:50%;background:#fff;border:2px solid #0e0e1c;box-shadow:0 0 0 1px #fff;margin-left:-4px;bottom:0}.pt .nw{position:absolute;top:0;bottom:0;width:0;border-left:1px dashed var(--gold2)}
+.pax{display:grid;grid-template-columns:repeat(4,1fr);font-size:.875rem;color:var(--vl)}.leg{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:.875rem;color:var(--vl);margin-top:8px}.leg i{display:inline-block;width:16px;height:5px;border-radius:3px;margin-right:4px;vertical-align:middle}
+details.hs{background:var(--card);border:1px solid var(--border);border-radius:12px;margin-bottom:8px;scroll-margin-top:68px}details.hs[open]{border-color:var(--gold)}
+.hs>summary{list-style:none;cursor:pointer;min-height:56px;padding:9px 12px;display:grid;grid-template-columns:28px minmax(0,1fr) auto;gap:8px;align-items:center;line-height:1.4}.hs>summary::-webkit-details-marker{display:none}
+.hs>summary b{color:var(--gold2)}.hs>summary small{color:var(--vl);font-size:.9rem;display:block}.hs>summary::after{content:'＋';color:var(--gold);grid-column:3;grid-row:1}.hs[open]>summary::after{content:'－'}
+.hb{padding:0 12px 12px}.hb .fbt:first-child{margin-top:0}.chip{display:inline-block;font-size:.875rem;line-height:1.5;border-radius:9px;padding:0 7px;margin-left:4px;background:rgba(201,168,76,.2);color:var(--gold2)}
+.all{border:1px solid var(--gold);border-radius:10px;padding:9px 11px;background:rgba(201,168,76,.08);line-height:1.6}
+.opt{font-size:.9rem;color:var(--dim)}
 </style>
 </head>
 <body>
@@ -132,7 +162,7 @@ button:focus-visible,summary:focus-visible{outline:2px solid var(--gold2);outlin
   <div class="fh">
     <span class="gl">🌙</span>
     <h1 id="app-title">個人化占星週報</h1>
-    <p>12-HOUSE WEEKLY · 2027</p>
+    <p id="app-sub"></p>
   </div>
   <div class="lang-row">
     <div class="lang-wrap">
@@ -156,23 +186,19 @@ button:focus-visible,summary:focus-visible{outline:2px solid var(--gold2);outlin
       <div class="fi"><label id="lbl-tz" for="f-tz">時區 UTC</label><input type="number" inputmode="text" id="f-tz" step="any" min="-12" max="14" oninput="geoEdited()"></div>
     </div></details>
   </div>
-  <div class="src-note" id="src-note"></div>
-  <button class="btn-go" id="btn-go" onclick="generateReport()">✦ 產生我的個人化週報</button>
-  <div class="err" id="errMsg"></div>
+  <div class="err" id="errMsg" role="alert"></div>
+  <button class="btn-go" id="btn-go" onclick="generateReport()"></button>
+  <details class="more srcd"><summary class="src-sum"></summary><div class="src-note" id="src-note"></div></details>
 </div>
 
 <div id="reportPage">
   <div class="hero">
-    <div class="hero-lang">
-      <div class="lang-wrap">
-        <button class="lb" data-l="zh" onclick="setLang('zh')">中文</button>
-        <button class="lb" data-l="en" onclick="setLang('en')">English</button>
-      </div>
+    <div class="hd"><div class="ava" id="rAva">🌙</div>
+      <div><div class="hero-name" id="rName"></div><div class="hd-sub" id="rSub"></div></div>
+      <div class="lang-wrap"><button class="lb" data-l="zh" onclick="setLang('zh')">中文</button><button class="lb" data-l="en" aria-label="English" onclick="setLang('en')">EN</button></div>
     </div>
-    <div class="ava" id="rAva">🌙</div>
-    <div class="hero-name" id="rName"></div>
     <div class="tags" id="rTags"></div>
-      </div>
+  </div>
   <div class="tabs" role="tablist">
     <button class="tb" role="tab" data-t="today" onclick="setTab('today')"></button>
     <button class="tb" role="tab" data-t="week" onclick="setTab('week')"></button>
@@ -185,19 +211,20 @@ button:focus-visible,summary:focus-visible{outline:2px solid var(--gold2);outlin
   <div class="pane" id="p-week">
   <div class="wnav">
     <button class="wnb" id="wPrev" aria-label="上一週 Previous week" onclick="changeWeek(-1)">◀</button>
-    <div class="wlbl" id="wLbl"></div>
+    <div class="wlbl"><select class="wsel" id="wSel" onchange="CWK=this.value;renderWeek()"></select></div>
     <button class="wnb" id="wNext" aria-label="下一週 Next week" onclick="changeWeek(1)">▶</button>
   </div>
-  <div class="sec"><div class="slbl" id="tipTitle">⚠ 本週重大提示</div><div id="keyTips"></div></div>
-  <div class="sec"><div class="slbl" id="sl1">✨ 本週幸運元素</div><div class="lgrid" id="luckyGrid"></div></div>
-  <div class="sec" style="margin-top:15px"><div class="slbl" id="sl2">📊 十二宮位週運</div><div class="fliphint" id="flipHint"></div><div class="agrid" id="areasGrid"></div></div>
-  <div class="sec" style="margin-top:15px"><div class="slbl" id="sl3">📅 每日運勢</div><div id="dailyList"></div></div>
+  <button class="mini back-now" id="wNow" onclick="goWeek()"></button>
+  <div class="sec"><div class="slbl" id="tipTitle"></div><div id="keyTips"></div></div>
+  <div class="sec" style="margin-top:15px"><div class="slbl" id="sl2"></div><div class="fliphint" id="flipHint"></div><div class="agrid" id="areasGrid"></div></div>
+  <div class="sec" style="margin-top:15px"><div class="slbl" id="sl3"></div><div id="dailyList"></div></div>
+  <div class="sec" style="margin-top:15px"><div class="slbl" id="sl1"></div><div class="lgrid" id="luckyGrid"></div></div>
   <div class="sec" style="margin-top:15px">
     <details class="more"><summary id="sl4">十二宮位說明</summary>
     <div id="houseNotes" style="font-size:1rem;color:var(--vl);line-height:1.7"></div></details>
   </div>
   </div>
-  <div class="rsrc" id="rSrc" style="text-align:center;padding:14px 12px 4px"></div>
+  <div class="sec"><details class="more srcd"><summary class="src-sum"></summary><div class="rsrc" id="rSrc"></div></details></div>
   <div class="bar"><div class="bar-in">
     <button class="hbtn" id="edit-btn" onclick="goEdit()"></button>
     <button class="hbtn" id="save-btn" onclick="saveReport()"></button>
@@ -250,14 +277,15 @@ function luckyDays(daily){var O=[4,1,0,2,3,5,6,7,8];return daily.filter(function
 function scoreWhy(wk,sign){var z=LANG==='zh',s=WEEKS[weekKey(wk)].score[sign],P=z?PLANET_NAMES_ZH:PLANET_NAMES_EN,L=z?{0:'在此宮','0R':'逆行在此宮',60:'六分相',90:'四分相',120:'三分相',180:'對分相'}:{0:'in this house','0R':'retrograde in this house',60:'sextile',90:'square',120:'trine',180:'opposite'};
   var it=s[2].map(function(p){return P[p[0]].replace(/^\S+ /,'')+(z?'':' ')+L[p[1]]+' '+(p[2]>0?'+':'')+p[2];});return(z?'星等依據：基準 3':'Stars: base 3')+(it.length?(z?'；':'; ')+it.join(z?'、':', '):'')+(z?'（七天平均後四捨五入，限 1–5 顆；天王星、海王星、冥王星不計分）':' (7-day average, rounded, 1–5; Uranus, Neptune and Pluto are not scored)');}
 function editionYear(){return addDays(WMIN,6).getFullYear();}
-function getWeeklyData(wk,sun,ris){var wn=getWN(wk);var rec=WEEKS[weekKey(wk)],sc=[],ai;for(ai=0;ai<12;ai++)sc.push(rec.score[(ris+ai)%12][0]);var off=(wn+Math.floor(sun/3))%12;var colZH=LUCKY_COL_ZH[(sun+off)%12],colEN=LUCKY_COL_EN[(sun+off)%12];var colCSS=LUCKY_COL_CSS[(sun+off)%12];var kwArr=LANG==='zh'?LUCKY_KW_ZH:LUCKY_KW_EN;var col=LANG==='zh'?colZH:colEN, kw=kwArr[(sun+off)%12];var daily=[],dayNamesZH=['（一）','（二）','（三）','（四）','（五）','（六）','（日）'],dayNamesEN=[' Mon',' Tue',' Wed',' Thu',' Fri',' Sat',' Sun'],sign_em=['♈','♉','♊','♋','♌','♍','♎','♏','♐','♑','♒','♓'];for(var di=0;di<7;di++){var dt=addDays(wk,di);var yr=dt.getFullYear(),mo=dt.getMonth()+1,dy=dt.getDate();var ms={sign:WEEKS[weekKey(wk)].moon[di]};var dName=(mo)+'/'+dy+(LANG==='zh'?dayNamesZH[di]:dayNamesEN[di]);var sk=skyText(rec.sky[di]),mh=(ms.sign-ris+12)%12;daily.push({d:dName,moon:sign_em[ms.sign]+' '+(LANG==='zh'?SIGNS_ZH[ms.sign]:SIGNS_EN[ms.sign]),e:sk.e,a:sk.a,x:rec.sky[di],ph:rec.ph[di],mh:mh,ms:ms.sign,t:sk.e+(LANG==='zh'?'：':': ')+sk.a,fo:(LANG==='zh'?SKY_MISC_ZH:SKY_MISC_EN)[6]+(LANG==='zh'?AREAS_ZH:AREAS_EN)[mh],tag:sk.tag,cls:sk.cls,big:sk.big,p:sk.p,wd:LANG==='zh'?'週'+'一二三四五六日'[di]:dayNamesEN[di].trim()});}var day=luckyDays(daily);return{sc:sc,rank:sc.map(function(v,i){return i;}).sort(function(a,b){return rec.score[(ris+b)%12][1]-rec.score[(ris+a)%12][1]||a-b;}),col:col,colCSS:colCSS,day:day,kw:kw,daily:daily};}
-function stars(n){var s='';for(var i=0;i<5;i++)s+='<span style="color:'+(i<n?'#c9a84c':'rgba(255,255,255,.15)')+'">★</span>';return s;}
+function getWeeklyData(wk,sun,ris){var wn=getWN(wk);var rec=WEEKS[weekKey(wk)],sc=[],ai;for(ai=0;ai<12;ai++)sc.push(rec.score[(ris+ai)%12][0]);var off=(wn+Math.floor(sun/3))%12;var colZH=LUCKY_COL_ZH[(sun+off)%12],colEN=LUCKY_COL_EN[(sun+off)%12];var colCSS=LUCKY_COL_CSS[(sun+off)%12];var kwArr=LANG==='zh'?LUCKY_KW_ZH:LUCKY_KW_EN;var col=LANG==='zh'?colZH:colEN, kw=kwArr[(sun+off)%12];var daily=[],dayNamesZH=['（一）','（二）','（三）','（四）','（五）','（六）','（日）'],dayNamesEN=[' Mon',' Tue',' Wed',' Thu',' Fri',' Sat',' Sun'],sign_em=['♈','♉','♊','♋','♌','♍','♎','♏','♐','♑','♒','♓'];for(var di=0;di<7;di++){var dt=addDays(wk,di);var yr=dt.getFullYear(),mo=dt.getMonth()+1,dy=dt.getDate();var ms={sign:WEEKS[weekKey(wk)].moon[di]};var dName=(mo)+'/'+dy+(LANG==='zh'?dayNamesZH[di]:dayNamesEN[di]);var sk=skyText(rec.sky[di]),xt=dayExtra(dayKey(dt),rec.sky[di]);if(xt)sk.e+=(LANG==='zh'?'、':' + ')+xt;var mh=(ms.sign-ris+12)%12;daily.push({d:dName,moon:sign_em[ms.sign]+' '+(LANG==='zh'?SIGNS_ZH[ms.sign]:SIGNS_EN[ms.sign]),e:sk.e,a:sk.a,x:rec.sky[di],ph:rec.ph[di],mh:mh,ms:ms.sign,t:sk.e+(LANG==='zh'?'：':': ')+sk.a,fo:(LANG==='zh'?SKY_MISC_ZH:SKY_MISC_EN)[6]+(LANG==='zh'?AREAS_ZH:AREAS_EN)[mh],tag:sk.tag,cls:sk.cls,big:sk.big,p:sk.p,wd:LANG==='zh'?'週'+'一二三四五六日'[di]:dayNamesEN[di].trim()});}var day=luckyDays(daily);return{sc:sc,rank:sc.map(function(v,i){return i;}).sort(function(a,b){return rec.score[(ris+b)%12][1]-rec.score[(ris+a)%12][1]||a-b;}),col:col,colCSS:colCSS,day:day,kw:kw,daily:daily};}
+function stars(n){var s='<span role="img" aria-label="'+n+(LANG==='zh'?' 顆星，滿分 5':' of 5 stars')+'">';for(var i=0;i<5;i++)s+='<span style="color:'+(i<n?'#c9a84c':'rgba(255,255,255,.15)')+'">★</span>';return s+'</span>';}
 var USER=null,CWK=null,WEEKS=null,CITIES=null,WMIN='',WMAX='',PICK=null;
 var FL={
- zh:{h2:'☽ 輸入出生資料',name:'姓名',date:'出生日期',time:'出生時間',city:'出生城市',lon:'經度',lat:'緯度',tz:'時區 UTC',ph_name:'你的名字',ph_city:'例：台北',ph_lon:'121.52',ph_lat:'25.04',ph_tz:'8',btn:'✦ 產生我的個人化週報',req:'請填寫出生日期',sl:['✨ 本週幸運元素','📊 十二宮位週運','📅 每日運勢'],ll:['幸運色','幸運數字','幸運日','關鍵詞'],edit:'✎ 編輯',save:'儲存文字',src:'僅供占星文化參考，不具任何決策建議。行星位置：NASA JPL Horizons；城市：GeoNames（CC BY 4.0）；宮位：整宮制，一個星座為一宮。月亮星座以台北中午為準，天象日期為台北時間。每日天象與星等依行星位置計算，加減分規則為本站自訂；幸運日取當週標示「順利」的日子，幸運色、幸運數字與關鍵詞為趣味參考。',title:'個人化占星週報',geo:'找不到城市？自行填經緯度',notes:'十二宮位說明',tabs:['今天','本週','今年','我的星盤'],noTime:'不知道出生時間',needTime:'請填寫出生時間，或勾選「不知道出生時間」',badDate:'出生日期須在 1920 到 2027 年之間',natalErr:'星曆載入失敗，請檢查網路後再試',share:'✦ 分享',needCity:'請從清單選擇出生城市，或自行填經緯度與時區',badGeo:'經度須在 ±180、緯度在 ±66、時區在 -12 到 14 之間',picked:'已選：'},
- en:{h2:'☽ Enter Birth Data',name:'Name',date:'Birth Date',time:'Birth Time',city:'Birth City',lon:'Longitude',lat:'Latitude',tz:'UTC offset',ph_name:'Your name',ph_city:'e.g. Taipei',ph_lon:'121.52',ph_lat:'25.04',ph_tz:'8',btn:'✦ Generate My Weekly Report',req:'Please enter your birth date',sl:['✨ Lucky Elements','📊 12-House Forecast','📅 Daily Outlook'],ll:['Lucky Color','Lucky No.','Lucky Day','Keyword'],edit:'✎ Edit',save:'Save text',src:'For astrological interest only, not advice. Planet positions: NASA JPL Horizons. Cities: GeoNames (CC BY 4.0). Houses: Whole Sign. Moon sign taken at noon in Taipei; dates are Taipei time. Daily sky events and stars are computed from planet positions using this site’s own scoring rules; lucky days are days marked Smooth, while lucky color, numbers and keyword are just for fun.',title:'Personal Weekly Astrology',geo:'City not listed? Enter coordinates',notes:'About the 12 houses',tabs:['Today','Week','Year','My Chart'],noTime:'I don’t know my birth time',needTime:'Enter your birth time, or tick “I don’t know my birth time”',badDate:'Birth date must be between 1920 and 2027',natalErr:'Could not load the ephemeris. Check your connection and try again.',share:'✦ Share',needCity:'Choose a birth city from the list, or enter coordinates and time zone',badGeo:'Longitude must be within ±180, latitude within ±66, time zone -12 to 14',picked:'Selected: '}
+ zh:{h2:'☽ 輸入出生資料',name:'姓名',date:'出生日期',time:'出生時間',city:'出生城市',lon:'經度',lat:'緯度',tz:'時區 UTC',ph_name:'你的名字',ph_city:'例：台北',ph_lon:'121.52',ph_lat:'25.04',ph_tz:'8',btn:'✦ 看我的 2027',sub:'填出生資料，看今天、本週、今年與星盤',opt:'（可不填）',srcSum:'僅供占星文化參考 · 資料來源與說明',cityTip:'輸入後請從清單點選',req:'請填寫出生日期',sl:['✨ 本週幸運元素','🎴 十二宮位週運','📅 每日運勢'],ll:['幸運色','幸運數字','幸運日','關鍵詞'],edit:'✎ 修改資料',save:'儲存本週',saveY:'儲存今年',src:'僅供占星文化參考，不具任何決策建議。行星位置：NASA JPL Horizons；城市：GeoNames（CC BY 4.0）；宮位：整宮制，一個星座為一宮。月亮星座以台北中午為準，天象日期為台北時間。每日天象與星等依行星位置計算，加減分規則為本站自訂；幸運日取當週標示「順利」的日子，幸運色、幸運數字與關鍵詞為趣味參考。「今年」的整合把木星到冥王星、逆行、日月食與每週星等放在一起看，文字為本站撰寫的占星解讀。',title:'個人化占星週報',geo:'找不到城市？自行填經緯度',notes:'十二宮位說明',tabs:['今天','本週','今年','我的星盤'],noTime:'不知道出生時間',needTime:'請填寫出生時間，或勾選「不知道出生時間」',badDate:'出生日期須在 1920 到 2027 年之間',natalErr:'星曆載入失敗，請檢查網路後再試',share:'✦ 分享本週',needCity:'請從清單選擇出生城市，或自行填經緯度與時區',badGeo:'經度須在 ±180、緯度在 ±66、時區在 -12 到 14 之間',picked:'已選：'},
+ en:{h2:'☽ Enter Birth Data',name:'Name',date:'Birth Date',time:'Birth Time',city:'Birth City',lon:'Longitude',lat:'Latitude',tz:'UTC offset',ph_name:'Your name',ph_city:'e.g. Taipei',ph_lon:'121.52',ph_lat:'25.04',ph_tz:'8',btn:'✦ See my 2027',sub:'Enter your birth data to see today, this week, the year and your chart',opt:' (optional)',srcSum:'For astrological interest only · Sources and notes',cityTip:'Type, then tap a city in the list',req:'Please enter your birth date',sl:['✨ Lucky Elements','🎴 12-House Forecast','📅 Daily Outlook'],ll:['Lucky Color','Lucky No.','Lucky Day','Keyword'],edit:'✎ Edit',save:'Save week',saveY:'Save year',src:'For astrological interest only, not advice. Planet positions: NASA JPL Horizons. Cities: GeoNames (CC BY 4.0). Houses: Whole Sign. Moon sign taken at noon in Taipei; dates are Taipei time. Daily sky events and stars are computed from planet positions using this site’s own scoring rules; lucky days are days marked Smooth, while lucky color, numbers and keyword are just for fun. The yearly summary combines Jupiter to Pluto, retrogrades, eclipses and the weekly stars; its wording is this site’s own reading.',title:'Personal Weekly Astrology',geo:'City not listed? Enter coordinates',notes:'About the 12 houses',tabs:['Today','Week','Year','My Chart'],noTime:'I don’t know my birth time',needTime:'Enter your birth time, or tick “I don’t know my birth time”',badDate:'Birth date must be between 1920 and 2027',natalErr:'Could not load the ephemeris. Check your connection and try again.',share:'✦ Share week',needCity:'Choose a birth city from the list, or enter coordinates and time zone',badGeo:'Longitude must be within ±180, latitude within ±66, time zone -12 to 14',picked:'Selected: '}
 };
-function renderForm(){var f=FL[LANG];document.getElementById('app-title').textContent=f.title;document.getElementById('lbl-geo').textContent=f.geo;document.getElementById('lbl-notime').textContent=f.noTime;showPick();document.getElementById('form-h2').textContent=f.h2;document.getElementById('lbl-name').textContent=f.name;document.getElementById('lbl-date').textContent=f.date;document.getElementById('lbl-time').textContent=f.time;document.getElementById('lbl-city').textContent=f.city;document.getElementById('lbl-lon').textContent=f.lon;document.getElementById('lbl-lat').textContent=f.lat;document.getElementById('lbl-tz').textContent=f.tz;document.getElementById('f-name').placeholder=f.ph_name;document.getElementById('f-city').placeholder=f.ph_city;document.getElementById('f-lon').placeholder=f.ph_lon;document.getElementById('f-lat').placeholder=f.ph_lat;document.getElementById('f-tz').placeholder=f.ph_tz;document.getElementById('btn-go').textContent=f.btn;document.getElementById('src-note').textContent=f.src;}
+function renderForm(){var f=FL[LANG];document.getElementById('app-title').textContent=f.title;document.getElementById('lbl-geo').textContent=f.geo;document.getElementById('app-sub').textContent=f.sub;srcSum();document.getElementById('lbl-notime').textContent=f.noTime;showPick();document.getElementById('form-h2').textContent=f.h2;document.getElementById('lbl-name').innerHTML=f.name+'<span class="opt">'+f.opt+'</span>';document.getElementById('lbl-date').textContent=f.date;document.getElementById('lbl-time').textContent=f.time;document.getElementById('lbl-city').textContent=f.city;document.getElementById('lbl-lon').textContent=f.lon;document.getElementById('lbl-lat').textContent=f.lat;document.getElementById('lbl-tz').textContent=f.tz;document.getElementById('f-name').placeholder=f.ph_name;document.getElementById('f-city').placeholder=f.ph_city+(LANG==='zh'?'（':' (')+f.cityTip+(LANG==='zh'?'）':')');document.getElementById('f-lon').placeholder=f.ph_lon;document.getElementById('f-lat').placeholder=f.ph_lat;document.getElementById('f-tz').placeholder=f.ph_tz;document.getElementById('btn-go').textContent=f.btn;document.getElementById('src-note').textContent=f.src;}
+function srcSum(){document.querySelectorAll('.src-sum').forEach(function(e){e.textContent=FL[LANG].srcSum;});}
 function esc(x){return String(x).replace(/[&<>"']/g,function(c){return'&#'+c.charCodeAt(0)+';';});}
 function cityLabel(c){var z=c[1].split('/')[0];return LANG==='zh'&&z?z+'（'+c[0]+', '+c[2]+'）':c[0]+', '+c[2];}
 function showPick(){document.getElementById('cityOk').textContent=PICK?FL[LANG].picked+cityLabel(PICK):'';}
@@ -275,23 +303,36 @@ function u0(u){var o={};['name','dv','tv','city','lat','lon','tz','tzid','noTime
 function noTimeToggle(){var c=document.getElementById('f-notime').checked,t=document.getElementById('f-time');t.disabled=c;t.style.opacity=c?.4:1;}
 function showReport(){document.getElementById('formPage').style.display='none';document.getElementById('reportPage').style.display='block';renderReport();window.scrollTo(0,0);}
 function goEdit(){document.getElementById('reportPage').style.display='none';document.getElementById('formPage').style.display='block';if(USER){var set=function(i,v){document.getElementById(i).value=v==null?'':v;};set('f-name',USER.name);set('f-date',USER.dv);set('f-time',USER.tv);set('f-city',USER.city);document.getElementById('f-notime').checked=!!USER.noTime;if(USER.noTime)set('f-time','');noTimeToggle();PICK=USER.tzid?CITIES.filter(function(c){return c[3]===USER.lat&&c[4]===USER.lon;})[0]||null:null;set('f-lat',PICK?'':USER.lat);set('f-lon',PICK?'':USER.lon);set('f-tz',PICK?'':USER.tz);document.getElementById('geoMore').open=!PICK;}renderForm();window.scrollTo(0,0);}
-function saveReport(){if(!USER)return;var f=FL[LANG],SIGNS=LANG==='zh'?SIGNS_ZH:SIGNS_EN,AREAS=LANG==='zh'?AREAS_ZH:AREAS_EN;var wn=getWN(CWK),wd=getWeeklyData(CWK,USER.sun,USER.ris);var nums=NUMS_MAP[String(USER.num)]||[USER.num,1];var lines=[LANG==='zh'?'【個人化占星週報】':'[Personal Astrology Weekly]',USER.name+' | W'+wn+' '+fmtRange(CWK),'',(LANG==='zh'?'☀️ 太陽：':'☀️ Sun: ')+SIGNS[USER.sun]+(LANG==='zh'?'座':''),(LANG==='zh'?'↑ 上升：':'↑ Rising: ')+(USER.noTime?(LANG==='zh'?'未知（以太陽星座為第 1 宮）':'unknown (Sun sign as House 1)'):SIGNS[USER.ris]+(LANG==='zh'?'座':'')+' ('+USER.risDeg+'°)'),LANG==='zh'?'⭕ 行星位置：NASA JPL Horizons；宮位：整宮制':'⭕ Planets: NASA JPL Horizons; Whole Sign houses','',f.ll[0]+': '+wd.col+'  '+f.ll[1]+': '+nums.join('·')+'  '+f.ll[2]+': '+wd.day+'  '+f.ll[3]+': '+wd.kw,''];var TR=LANG==='zh'?TRENDS_ZH:TRENDS_EN;for(var ai=0;ai<12;ai++){var sc=wd.sc[ai],st='';for(var j=0;j<sc;j++)st+='★';for(var k=sc;k<5;k++)st+='☆';lines.push(AREAS_IC[ai]+' '+AREAS[ai]+' '+st);var tp=getTransitingPlanets(CWK,USER.ris,ai);if(!tp.length)lines.push(LANG==='zh'?'  本週沒有行星經過這一宮。':'  No planets pass through this house this week.');tp.forEach(function(t){lines.push('  '+pn(t.name)+(LANG==='zh'?'（':' (')+when(t)+(LANG==='zh'?'）：':'): ')+fx(t.name,ai));});aspFx(ai).forEach(function(x){lines.push('  '+x.t+(LANG==='zh'?'：':': ')+x.a);});lines.push('  '+scoreWhy(CWK,(USER.ris+ai)%12));TR[ai][1].forEach(function(a){lines.push('  ▸ '+a);});lines.push('  '+TR[ai][2]);lines.push('');}for(var di=0;di<wd.daily.length;di++){var d=wd.daily[di];lines.push(d.d+' '+d.moon+' '+d.t+(LANG==='zh'?'；':'; ')+d.fo+' ['+d.tag+']');}var blob=new Blob([lines.join('\n')],{type:'text/plain;charset=utf-8'});var a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='oracle_'+editionYear()+'_W'+pad(wn)+'_'+USER.name+'.txt';a.click();}
+function saveText(t,n){var a=document.createElement('a');a.href=URL.createObjectURL(new Blob([t],{type:'text/plain;charset=utf-8'}));a.download='oracle_'+editionYear()+'_'+n+'_'+USER.name+'.txt';a.click();}
+function saveReport(){if(!USER)return;if(TAB==='year')return saveText(yearText(),'year');var f=FL[LANG],SIGNS=LANG==='zh'?SIGNS_ZH:SIGNS_EN,AREAS=LANG==='zh'?AREAS_ZH:AREAS_EN;var wn=getWN(CWK),wd=getWeeklyData(CWK,USER.sun,USER.ris);var nums=NUMS_MAP[String(USER.num)]||[USER.num,1];var lines=[LANG==='zh'?'【個人化占星週報】':'[Personal Astrology Weekly]',USER.name+' | '+weekName(CWK),'',(LANG==='zh'?'☀️ 太陽：':'☀️ Sun: ')+SIGNS[USER.sun]+(LANG==='zh'?'座':''),(LANG==='zh'?'↑ 上升：':'↑ Rising: ')+(USER.noTime?(LANG==='zh'?'未知（以太陽星座為第 1 宮）':'unknown (Sun sign as House 1)'):SIGNS[USER.ris]+(LANG==='zh'?'座':'')+' ('+USER.risDeg+'°)'),LANG==='zh'?'⭕ 行星位置：NASA JPL Horizons；宮位：整宮制':'⭕ Planets: NASA JPL Horizons; Whole Sign houses','',f.ll[0]+': '+wd.col+'  '+f.ll[1]+': '+nums.join('·')+'  '+f.ll[2]+': '+wd.day+'  '+f.ll[3]+': '+wd.kw,''];var TR=LANG==='zh'?TRENDS_ZH:TRENDS_EN;for(var ai=0;ai<12;ai++){var sc=wd.sc[ai],st='';for(var j=0;j<sc;j++)st+='★';for(var k=sc;k<5;k++)st+='☆';lines.push(AREAS_IC[ai]+' '+AREAS[ai]+' '+st);var tp=getTransitingPlanets(CWK,USER.ris,ai);if(!tp.length)lines.push(LANG==='zh'?'  本週沒有行星經過這一宮。':'  No planets pass through this house this week.');tp.forEach(function(t){lines.push('  '+pn(t.name)+(LANG==='zh'?'（':' (')+when(t)+(LANG==='zh'?'）：':'): ')+fx(t.name,ai));});aspFx(ai).forEach(function(x){lines.push('  '+x.t+(LANG==='zh'?'：':': ')+x.a);});lines.push('  '+scoreWhy(CWK,(USER.ris+ai)%12));TR[ai][1].forEach(function(a){lines.push('  ▸ '+a);});lines.push('  '+TR[ai][2]);lines.push('');}for(var di=0;di<wd.daily.length;di++){var d=wd.daily[di];lines.push(d.d+' '+d.moon+' '+d.t+(LANG==='zh'?'；':'; ')+d.fo+' ['+d.tag+']');}saveText(lines.join('\n'),'W'+pad(wn));}
 function fmtRange(wk){var m=parseD(wk),su=addDays(wk,6);if(LANG==='zh')return(m.getMonth()+1)+'/'+m.getDate()+'（一）— '+(su.getMonth()+1)+'/'+su.getDate()+'（日）';return(m.getMonth()+1)+'/'+m.getDate()+' Mon — '+(su.getMonth()+1)+'/'+su.getDate()+' Sun';}
 function keyDays(wd){var b=wd.daily.filter(function(d){return d.big;}),l=wd.daily.filter(function(d){return!d.big&&d.cls==='low';});return b.concat(l).slice(0,2).sort(function(x,y){return wd.daily.indexOf(x)-wd.daily.indexOf(y);});}
 function bigThree(){var z=LANG==='zh',m=USER.natal[9],t=function(g,n,x){return'<span class="tag">'+g+' '+n+(z?' ':': ')+x+'</span>';};
   return t('☉',z?'太陽':'Sun',sg(USER.sun)+' '+Math.floor(USER.natal[0].lon%30)+'°')+t('☽',z?'月亮':'Moon',USER.moon2?USER.moon2.map(sg).join(z?'或':' or '):sg(Math.floor(m.lon/30))+(USER.noTime?'':' '+Math.floor(m.lon%30)+'°'))+t('↑',z?'上升':'Rising',USER.noTime?(z?'未知':'unknown'):sg(USER.ris)+' '+USER.risDeg+'°');}
 function renderReport(){if(!USER)return;document.querySelectorAll('.lb').forEach(function(b){b.classList.toggle('active',b.dataset.l===LANG);});
-  document.getElementById('rAva').textContent=SIGN_EM[USER.sun];var f=FL[LANG],nums=NUMS_MAP[String(USER.num)]||[USER.num,1],yr=editionYear();document.getElementById('rName').textContent=USER.name+(LANG==='zh'?' 的個人化週運 '+yr:' — Personal Weekly '+yr);document.getElementById('rTags').innerHTML='<span class="tag">🎂 '+USER.dv.replace(/-/g,'/')+'</span>'+'<span class="tag">📍 '+esc(USER.city||'—')+'</span>'+bigThree()+'<span class="tag">'+(LANG==='zh'?'✶ 幸運數字：':'✶ Lucky numbers: ')+nums.join('·')+'</span>';document.getElementById('rSrc').textContent=f.src;document.getElementById('edit-btn').textContent=f.edit;document.getElementById('save-btn').textContent=f.save;document.getElementById('share-btn').textContent=f.share;document.getElementById('sl4').textContent=f.notes;setTab(TAB);}
+  document.getElementById('rAva').textContent=SIGN_EM[USER.sun];var f=FL[LANG],yr=editionYear();document.getElementById('rName').textContent=USER.name+(LANG==='zh'?' 的占星週報 '+yr:' · Astrology '+yr);document.getElementById('rSub').textContent=USER.dv.replace(/-/g,'/')+(USER.city?' · '+USER.city:'');document.getElementById('rTags').innerHTML=bigThree();srcSum();document.getElementById('rSrc').textContent=f.src;document.getElementById('edit-btn').textContent=f.edit;document.getElementById('share-btn').textContent=f.share;document.getElementById('sl4').textContent=f.notes;setTab(TAB);}
+// 當天另有日月食或順逆行轉換、但主要天象是月相時，一併寫出（和「今年」一致）
+function dayExtra(k,x){if(!YEAR)return'';var z=LANG==='zh',o=YEAR.eclipses.filter(function(e){return e[2]===k;}).map(ecName);
+  YEAR.periods.forEach(function(p){if(p[0]==='retro')[3,4].forEach(function(i){if(p[i]===k&&!(x&&x[0]==='station'&&x[1]===p[1]))o.push(pn(p[1])+(z?'':' ')+(z?SKY_STATION_ZH:SKY_STATION_EN)[i-3][0]);});});return o.join(z?'、':' + ');}
+function dayKey(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());}
+function weekName(wk){return(LANG==='zh'?'第 '+getWN(wk)+' 週 · ':'Week '+getWN(wk)+' · ')+fmtRange(wk);}
+function luckyNums(){return(NUMS_MAP[String(USER.num)]||[USER.num,1]).join('·');}
+function noTimeNote(){return USER.noTime?'<div class="why" style="margin:0 0 8px">'+(LANG==='zh'?'沒有出生時間，宮位以太陽星座當第 1 宮。':'No birth time: houses count from your Sun sign.')+'</div>':'';}
+function openCard(i){var c=document.querySelectorAll('.flip')[i];if(!c.classList.contains('open'))flip(i);setTimeout(function(){c.scrollIntoView({block:'center',behavior:'smooth'});},c.classList.contains('open')?0:260);}
 function renderWeek(){if(!USER)return;var f=FL[LANG],AREAS=LANG==='zh'?AREAS_ZH:AREAS_EN,wn=getWN(CWK),wd=getWeeklyData(CWK,USER.sun,USER.ris);
-  // key weekly tips
-  var tips=[],i;keyDays(wd).forEach(function(d){tips.push('• '+d.d+' '+d.t);});var maxIdx=wd.rank[0];tips.push(LANG==='zh'?'• '+AREAS[maxIdx]+'：本週能量特別強，適合優先安排相關重要事項。':'• '+AREAS[maxIdx]+': highlighted; prioritize related actions this week.');if(tips.length>3)tips=tips.slice(0,3);document.getElementById('tipTitle').textContent=LANG==='zh'?'⚠ 本週重大提示':'⚠ Key Alerts This Week';var kh='';for(i=0;i<tips.length;i++)kh+='<div class="tip-item">'+tips[i]+'</div>';document.getElementById('keyTips').innerHTML=kh;
-  document.getElementById('wPrev').disabled=CWK<=WMIN;document.getElementById('wNext').disabled=CWK>=WMAX;document.getElementById('wLbl').textContent='W'+wn+' · '+fmtRange(CWK);
-  document.getElementById('luckyGrid').innerHTML='<div class="lt"><div class="llt">'+f.ll[0]+'</div><div class="llv" style="display:flex;align-items:center;justify-content:center;gap:6px"><span style="width:10px;height:10px;border-radius:50%;background:'+wd.colCSS+';flex-shrink:0;display:inline-block"></span>'+wd.col.replace('·','·\u200b')+'</div></div>'+'<div class="lt"><div class="llt">'+f.ll[2]+'</div><div class="llv">'+wd.day+'</div></div>'+'<div class="lt"><div class="llt">'+f.ll[3]+'</div><div class="llv">'+wd.kw.replace('·','·\u200b')+'</div></div>';
+  // 一眼看懂：星等最高、最低與兩件主要天象
+  var z=LANG==='zh',hi=wd.rank[0],lo=wd.rank[11],hl=function(c,t,i){return'<button class="'+c+'" onclick="openCard('+i+')"><em>'+t+'</em>'+AREAS[i]+'<br>'+stars(wd.sc[i])+'</button>';};
+  document.getElementById('tipTitle').textContent=z?'🔎 本週一眼看懂':'🔎 This week at a glance';
+  document.getElementById('keyTips').innerHTML='<div class="hl">'+hl('y',z?'星等最高，優先安排':'Highest: do first',hi)+hl('n',z?'星等最低，放慢一點':'Lowest: take it slow',lo)+'</div>'+noTimeNote()+keyDays(wd).map(function(d){return'<div class="tip-item">'+d.d+' '+d.t+'</div>';}).join('');
+  document.getElementById('wPrev').disabled=CWK<=WMIN;document.getElementById('wNext').disabled=CWK>=WMAX;
+  var o='';for(var wk=WMIN;wk<=WMAX;wk=getMon(addDays(wk,7)))o+='<option value="'+wk+'"'+(wk===CWK?' selected':'')+'>'+weekName(wk)+'</option>';var ws=document.getElementById('wSel');ws.innerHTML=o;ws.setAttribute('aria-label',z?'選擇週次':'Choose a week');
+  var nb=document.getElementById('wNow');nb.textContent=z?'↩ 回到本週':'↩ Back to this week';nb.style.display=CWK===getMon(todayTpe())?'none':'block';
+  document.getElementById('luckyGrid').innerHTML='<div class="lt"><div class="llt">'+f.ll[0]+'</div><div class="llv" style="display:flex;align-items:center;justify-content:center;gap:6px"><span style="width:10px;height:10px;border-radius:50%;background:'+wd.colCSS+';flex-shrink:0;display:inline-block"></span>'+wd.col.replace('·','·\u200b')+'</div></div>'+'<div class="lt"><div class="llt">'+f.ll[2]+'</div><div class="llv">'+wd.day+'</div></div>'+'<div class="lt"><div class="llt">'+f.ll[1]+'</div><div class="llv">'+luckyNums()+'</div></div>'+'<div class="lt"><div class="llt">'+f.ll[3]+'</div><div class="llv">'+wd.kw.replace('·','·\u200b')+'</div></div>';
   document.getElementById('flipHint').textContent=LANG==='zh'?'👆 每張牌都可以翻面：點一下，看本週行星經過的影響。':'👆 Every card flips: tap one to see how this week’s planets affect it.';
   document.getElementById('areasGrid').innerHTML=wd.sc.map(function(sc,ai){var g=getTransitingPlanets(CWK,USER.ris,ai).map(function(t){return pg(t.name);}).filter(function(x,i,a){return a.indexOf(x)===i;}).join('');
     return'<div class="flip"><div class="fin"><button class="ff" aria-expanded="false" onclick="flip('+ai+')"><span class="ic">'+AREAS_IC[ai]+'</span><span class="nm">'+AREAS[ai]+'</span><span>'+stars(sc)+'</span><span class="gl2"'+(g?'>'+g:' style="font-size:.875rem;letter-spacing:0;color:var(--dim)">'+(LANG==='zh'?'本週無行星':'no planets'))+'</span><span class="go">'+(LANG==='zh'?'↻ 翻牌':'↻ Flip')+'</span></button><div class="fb"></div></div></div>';}).join('');
-  var dh='';for(var di=0;di<wd.daily.length;di++){var d2=wd.daily[di];dh+='<div class="drow">'+'<div class="dr-d">'+d2.d+'<br><span class="dr-moon">'+d2.moon+'</span></div>'+'<div class="dr-t">'+d2.t+'<br><span class="dr-moon">'+d2.fo+'</span></div>'+'<span class="dtag '+d2.cls+'">'+d2.tag+'</span></div>'; }document.getElementById('dailyList').innerHTML=dh;document.getElementById('sl1').textContent=f.sl[0];document.getElementById('sl2').textContent=f.sl[1];document.getElementById('sl3').textContent=f.sl[2];
-  var notes="";for(var hi=0;hi<12;hi++){var label=(LANG==='zh'?AREAS_ZH[hi]:AREAS_EN[hi]);var ex=(LANG==='zh'?TRENDS_ZH[hi][2]:TRENDS_EN[hi][2]);notes+="<div class='note'><strong>"+label+"</strong>："+ex+"</div>";}var hn=document.getElementById("houseNotes");if(hn)hn.innerHTML=notes;}
+  var dh='';for(var di=0;di<wd.daily.length;di++){var d2=wd.daily[di];dh+='<div class="drow'+(dayKey(addDays(CWK,di))===todayTpe()?' now-d':'')+'">'+'<div class="dr-d">'+d2.d+'<br><span class="dr-moon">'+d2.moon+'</span></div>'+'<div class="dr-t">'+d2.t+'<br><span class="dr-moon">'+d2.fo+'</span></div>'+'<span class="dtag '+d2.cls+'">'+d2.tag+'</span></div>'; }document.getElementById('dailyList').innerHTML=dh;document.getElementById('sl1').textContent=f.sl[0];document.getElementById('sl2').textContent=f.sl[1];document.getElementById('sl3').textContent=f.sl[2];
+  var notes="";for(var hi=0;hi<12;hi++){var label=(LANG==='zh'?AREAS_ZH[hi]:AREAS_EN[hi]);var ex=(LANG==='zh'?TRENDS_ZH[hi][2]:TRENDS_EN[hi][2]);notes+="<div class='note'><strong>"+(hi+1)+'. '+label+"</strong>"+(LANG==='zh'?'：':': ')+ex+"</div>";}var hn=document.getElementById("houseNotes");if(hn)hn.innerHTML=notes;}
 // ---------- 本命星盤 ----------
 var NATAL={},YEAR=null,TAB='today',CHV='wheel';
 var NB=['Sun','Venus','Mercury','Mars','Jupiter','Saturn','Uranus','Neptune','Pluto','Moon','Chiron'];
@@ -325,16 +366,92 @@ function renderToday(){var z=LANG==='zh',t=todayTpe(),mon=getMon(t),wd=getWeekly
   var line=function(p){return'<div><b>'+pn(p[1])+(z?'逆行':' retrograde')+'</b> <small>'+span(p[3],p[4])+'</small></div>';};
   document.getElementById('p-today').innerHTML='<div class="sec"><div class="box"><div class="now">'+moonSvg(d.ph,30)+'<div><small>'+d.d+' · '+phaseName(d)+' · '+(z?'月亮':'Moon ')+sg(d.ms)+'</small><div class="big">'+d.e+'</div><div>'+d.a+'</div></div></div>'
    +'<div class="dd"><div class="y"><em>'+(z?'宜':'Do')+'</em>'+q[0]+'</div><div class="n"><em>'+(z?'忌':'Don’t')+'</em>'+q[1]+'</div></div></div>'
-   +'<div class="box"><small>'+(z?'今天月亮在您的':'Today the Moon is in your ')+hn(d.mh)+(z?'：':': ')+ar(d.mh)+'</small><div>'+fx(9,d.mh)+'</div></div>'
+   +'<div class="box"><small>'+(z?'今天月亮在你的':'Today the Moon is in your ')+hn(d.mh)+(z?'：':': ')+ar(d.mh)+'</small><div>'+fx(9,d.mh)+'</div></div>'
    +'<button class="lnk" onclick="goWeek()">'+(z?'翻開本週十二宮位 →':'Flip this week’s 12 houses →')+'</button>'
    +'<div class="slbl">'+(z?'☿ 逆行期間':'☿ Retrogrades')+'</div><div class="box">'+(now.length?'<small>'+(z?'進行中':'Now')+'</small>'+now.map(line).join(''):'<div>'+(z?'目前沒有行星逆行。':'No planet is retrograde now.')+'</div>')+(nx?'<small>'+(z?'下一個':'Next')+'</small>'+line(nx):'')+'</div></div>';}
 function goWeek(){CWK=getMon(todayTpe());setTab('week');}
 // ---------- 今年 ----------
-function renderYear(){var z=LANG==='zh',h='<div class="sec"><div class="slbl">'+(z?'🪐 今年的長期影響':'🪐 Long-term influences')+'</div>';
-  [4,5,6,7,8].forEach(function(p){h+='<div class="box"><b>'+pg(p)+' '+pn(p)+'</b>';YEAR.periods.filter(function(x){return x[0]==='sign'&&x[1]===p;}).forEach(function(x){var k=hs(x[2]);h+='<div style="margin-top:6px"><small>'+span(x[3],x[4])+' · '+sg(x[2])+' · '+hn(k)+'</small><div>'+ar(k)+(z?'：':': ')+fx(p,k)+'</div></div>';});h+='</div>';});
-  h+='<div class="slbl">'+(z?'↺ 逆行期間':'↺ Retrograde periods')+'</div><div class="box">'+YEAR.periods.filter(function(x){return x[0]==='retro';}).sort(function(a,b){return(a[3]||'')<(b[3]||'')?-1:1;}).map(function(x){return'<div><b>'+pn(x[1])+'</b> <small>'+span(x[3],x[4])+' · '+(z?'開始於':'starts in ')+hn(hs(x[2]))+'</small></div>';}).join('')+'<div class="why">'+(z?'逆行期間適合回顧與修正；重要的新計畫多留一點時間。':'Retrogrades suit review and revision; allow extra time for big new plans.')+'</div></div>';
-  var T={Annular:['日環食','Annular solar eclipse'],Total:['日全食','Total solar eclipse'],Penumbral:['半影月食','Penumbral lunar eclipse']};
-  h+='<div class="slbl">'+(z?'🌘 日月食':'🌘 Eclipses')+'</div><div class="box">'+YEAR.eclipses.map(function(e){var k=hs(e[3]);return'<div><b>'+dOnly(e[2])+' '+T[e[1]][z?0:1]+'</b> <small>'+sg(e[3])+' · '+hn(k)+' · '+ar(k)+'</small></div>';}).join('')+'<div class="why">'+(z?'日期為台北時間；不代表台灣看得到。':'Dates are Taipei time; visibility depends on location.')+'</div></div></div>';
+// 主線：打底＝土星＋海王星、機會＝木星、轉化＝冥王星＋日月食、變動＝天王星；宮位一律由 year.json 的星座換算
+function signAt(p,d){return YEAR.periods.filter(function(x){return x[0]==='sign'&&x[1]===p&&(!x[3]||x[3]<=d)&&(!x[4]||x[4]>d);})[0][2];}
+function yearHouses(){var y=editionYear(),a=y+'-01-02',b=y+'-12-30';return{base:hs(signAt(5,a)),grow:hs(signAt(4,a)),grow2:hs(signAt(4,b)),deep:hs(signAt(8,a)),turn:hs(signAt(6,a)),move:YEAR.periods.filter(function(x){return x[0]==='sign'&&x[1]===4&&x[3]>a&&x[3]<b;})[0][3]};}
+function ys(h){return(LANG==='zh'?YR_SHORT_ZH:YR_SHORT_EN)[h];}
+function yearThemes(h){var z=LANG==='zh',Y=yearHouses(),m=[];if(h===Y.base)m.push(z?'打底':'Foundation');if(h===Y.grow||h===Y.grow2)m.push(z?'機會':'Opportunity');if(h===Y.deep)m.push(z?'轉化':'Transformation');if(h===Y.turn)m.push(z?'變動':'Change');return m;}
+function yearLink(h){var z=LANG==='zh',m=yearThemes(h);return'<button class="mini" style="width:100%" onclick="goYearHouse('+h+')">'+(z?'看這一宮的全年'+(m.length?'（今年主線：'+m.join('、')+'）':'')+' →':'This house all year'+(m.length?' ('+m.join(', ')+')':'')+' →')+'</button>';}
+function goYearHouse(h){setTab('year');openHouse(h);}
+function openHouse(h){var d=document.getElementById('yh'+h);d.open=true;d.scrollIntoView();}
+function goWeekHouse(h){goWeek();openCard(h);}
+function jumpTo(id){document.getElementById(id).scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});}
+function goTo(wk){CWK=wk;setTab('week');window.scrollTo(0,0);}
+function ecName(e){return{Annular:['日環食','Annular solar eclipse'],Total:['日全食','Total solar eclipse'],Penumbral:['半影月食','Penumbral lunar eclipse']}[e[1]][LANG==='zh'?0:1];}
+// 每季：把該季每週星等平均（和「本週」同一份星等），找出最高與最低的宮位，再列出主要天象
+function quarters(){var y=editionYear(),Q=[0,1,2,3].map(function(){return{w:[],s:[0,0,0,0,0,0,0,0,0,0,0,0],r:[0,0,0,0,0,0,0,0,0,0,0,0],ev:[]};});
+  for(var wk=WMIN;wk<=WMAX;wk=getMon(addDays(wk,7))){var t=addDays(wk,3),q=t.getFullYear()<y?0:t.getFullYear()>y?3:Math.floor(t.getMonth()/3),c=WEEKS[weekKey(wk)].score;Q[q].w.push(wk);for(var h=0;h<12;h++){Q[q].s[h]+=c[(USER.ris+h)%12][0];Q[q].r[h]+=c[(USER.ris+h)%12][1];}}
+  var z=LANG==='zh',add=function(d,t){if(+d.slice(0,4)===y)Q[Math.floor((+d.slice(5,7)-1)/3)].ev.push([d,t]);},Y=yearHouses();
+  YEAR.periods.forEach(function(x){if(x[0]==='retro'&&x[3]&&(x[1]===2||x[1]===3))add(x[3],span(x[3],x[4])+' '+pn(x[1])+(z?'逆行：':' retrograde: ')+(x[1]===2?(z?'重要訊息和簽約多確認一次':'double-check messages and contracts'):(z?'行動先慢下來，不硬衝':'slow down, don’t force things')));});
+  YEAR.eclipses.forEach(function(e){add(e[2],dOnly(e[2])+' '+ecName(e)+(z?'：'+ys(hs(e[3]))+'到了轉折點':': turning point for '+ys(hs(e[3]))));});
+  add(Y.move,dOnly(Y.move)+(z?' 木星換宮：機會從「'+ys(Y.grow)+'」轉到「'+ys(Y.grow2)+'」':' Jupiter moves: opportunity shifts from '+ys(Y.grow)+' to '+ys(Y.grow2)));
+  YEAR.mutual.forEach(function(m){if(m[0]===4)add(m[3],dOnly(m[3])+(m[1]===5?(z?' 木星、土星相助：機會有扎實的底':' Jupiter trine Saturn: growth has solid footing'):(z?' 木星、天王星拉扯：別同時做兩件大事':' Jupiter square Uranus: avoid two big moves at once')));});
+  return Q.map(function(q){var n=q.w.length,o=q.s.map(function(v,i){return i;}).sort(function(a,b){return q.s[b]-q.s[a]||q.r[b]-q.r[a]||a-b;});return{w:q.w,hi:o[0],lo:o[11],av:q.s.map(function(v){return(v/n).toFixed(1);}),ev:q.ev.sort(function(a,b){return a[0]<b[0]?-1:1;}).map(function(e){return e[1];})};});}
+// 整合內容：畫面與文字檔共用
+function yearSum(){var z=LANG==='zh',Y=yearHouses(),d=function(a,b){return YEAR.mutual.filter(function(m){return m[0]===a&&m[1]===b;}).map(function(m){return dOnly(m[3]);}).join(z?'、':' and ');},e=YEAR.eclipses.filter(function(x){return hs(x[3])===Y.deep;}).map(function(x){return dOnly(x[2]);}).join(z?'、':' and ');
+  return{lead:z?'今年先在「'+ys(Y.base)+'」打好底，抓住「'+ys(Y.grow)+'」的機會，7 月底後把重心移到「'+ys(Y.grow2)+'」；同時放下「'+ys(Y.deep)+'」裡不再適合的東西，並替「'+ys(Y.turn)+'」的變動留彈性。'
+     :'Build a base in '+ys(Y.base)+', take the openings in '+ys(Y.grow)+', then shift to '+ys(Y.grow2)+' after late July. Let go of what no longer fits in '+ys(Y.deep)+', and leave room for change in '+ys(Y.turn)+'.',
+   th:[['',z?'打底':'Foundation',hn(Y.base)+' · '+(z?'土星＋海王星，整年':'Saturn + Neptune, all year'),(z?YR_BASE_ZH:YR_BASE_EN)[Y.base]],
+     ['g',z?'機會':'Opportunity',hn(Y.grow)+' → '+hn(Y.grow2)+' · '+(z?'木星，'+dOnly(Y.move)+' 換宮':'Jupiter, moves on '+dOnly(Y.move)),(z?YR_GROW_ZH:YR_GROW_EN)[Y.grow]],
+     ['d',z?'轉化':'Transformation',hn(Y.deep)+' · '+(z?'冥王星整年＋日月食 ':'Pluto all year + eclipses ')+e,(z?YR_DEEP_ZH:YR_DEEP_EN)[Y.deep]],
+     ['r',z?'變動':'Change',hn(Y.turn)+' · '+(z?'天王星，整年':'Uranus, all year'),fx(6,Y.turn)]],
+   ix:[[z?'整年互相幫忙':'Supportive all year',z?'天王星、海王星、冥王星彼此呈和諧角度：在「'+ys(Y.turn)+'」做小改變，會帶動「'+ys(Y.base)+'」和「'+ys(Y.deep)+'」一起鬆動，6 月最明顯。':'Uranus, Neptune and Pluto are in harmony: small changes in '+ys(Y.turn)+' also loosen '+ys(Y.base)+' and '+ys(Y.deep)+', most clearly in June.'],
+     [d(4,5)+(z?' 互相支持':': supportive'),z?'木星和土星相助：「'+ys(Y.grow)+'」的機會，靠「'+ys(Y.base)+'」的扎實接得住。適合做長期承諾。':'Jupiter and Saturn cooperate: steady work in '+ys(Y.base)+' lets you hold the openings in '+ys(Y.grow)+'. Good for long-term commitments.'],
+     [d(4,6)+(z?' 互相拉扯':': tension'),z?'木星和天王星拉扯：「'+ys(Y.grow2)+'」想擴大，「'+ys(Y.turn)+'」又想改變。先選一件做，大決定多等兩週。':'Jupiter and Uranus pull apart: '+'you want to expand '+ys(Y.grow2)+' and also change '+ys(Y.turn)+'. Pick one, and give big decisions two more weeks.']]};}
+// 一宮的全年：哪些行星何時經過（含其中的逆行）、日月食、和別宮的相位、每週星等的平均
+var SLOW=[5,7,8,6,4],FAST=[0,1,2,3],PCOL=['#f0d080','#f2a0c0','#7fc4f0','#e07070','#8fd19e','#c9b27a','#6fd6d0','#8ea6f0','#b79be0'];
+function yd(d){return Math.round((parseD(d)-new Date(editionYear(),0,1))/864e5);}
+function houseYear(h){var sign=(USER.ris+h)%12,y=editionYear(),A=y+'-01-01',B=(y+1)+'-01-01',mx=function(a,b){return a>b?a:b;},mn=function(a,b){return a<b?a:b;},o={h:h,pl:{},ec:YEAR.eclipses.filter(function(e){return e[3]===sign;})};
+  YEAR.periods.forEach(function(x){if(x[0]!=='sign'||x[2]!==sign||(x[3]||'')>=B||(x[4]||B)<=A)return;var rt=YEAR.periods.filter(function(r){return r[0]==='retro'&&r[1]===x[1]&&(r[3]||'')<(x[4]||'9')&&(r[4]||'9')>(x[3]||'');}).map(function(r){return[r[3]&&x[3]?mx(r[3],x[3]):r[3]||x[3],r[4]&&x[4]?mn(r[4],x[4]):r[4]||x[4]];});(o.pl[x[1]]=o.pl[x[1]]||[]).push({a:x[3],b:x[4],rt:rt});});
+  // 最集中的時段：同時經過的快行星最多、且至少連續 7 天；同數取最長
+  var at=function(d){return FAST.filter(function(p){return(o.pl[p]||[]).some(function(x){return(!x.a||x.a<=d)&&(!x.b||x.b>d);});});},runs=[],run=null;
+  for(var i=0;i<365;i++){var d=dayKey(new Date(y,0,1+i)),c=at(d),k=c.join();if(run&&run.k===k){run.e=d;run.len++;}else runs.push(run={k:k,c:c,s:d,e:d,n:c.length,len:1});}
+  var best=runs.filter(function(r){return r.n&&r.len>=7;}).sort(function(a,b){return b.n-a.n||b.len-a.len;})[0];
+  o.busy=best;var M=[],all=0,n=0;for(var wk=WMIN;wk<=WMAX;wk=getMon(addDays(wk,7))){var t=addDays(wk,3),m=t.getFullYear()<y?0:t.getFullYear()>y?11:t.getMonth(),v=WEEKS[weekKey(wk)].score[sign][0];(M[m]=M[m]||[]).push(v);all+=v;n++;}
+  o.mon=M.map(function(a){return a.reduce(function(p,q){return p+q;},0)/a.length;});o.avg=all/n;
+  var G={};YEAR.mutual.forEach(function(m){[[m[0],m[1]],[m[1],m[0]]].forEach(function(q){if(signAt(q[0],m[3])!==sign)return;var k=q.join()+'-'+hs(signAt(q[1],m[3]));(G[k]=G[k]||{p:q[0],q:q[1],g:m[2],to:hs(signAt(q[1],m[3])),d:[]}).d.push(dOnly(m[3]));});});o.mu=Object.keys(G).map(function(k){return G[k];});return o;}
+function mName(i){return LANG==='zh'?(i+1)+' 月':['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][i];}
+// 合起來看：主線文字（有慢行星時）＋日月食＋最集中的時段＋星等最高、最低的月份
+function houseSum(o){var z=LANG==='zh',Y=yearHouses(),h=o.h,T=[],J=z?'、':', ';
+  if(h===Y.base)T.push((z?YR_BASE_ZH:YR_BASE_EN)[h]);if(h===Y.grow)T.push((z?YR_GROW_ZH:YR_GROW_EN)[h]);if(h===Y.grow2)T.push(z?'上半年先做準備，7/26 木星進來後機會變多，適合擴大。'.replace('7/26',dOnly(Y.move)):'Prepare in the first half; openings grow once Jupiter arrives on '+dOnly(Y.move)+'.');if(h===Y.deep)T.push((z?YR_DEEP_ZH:YR_DEEP_EN)[h]);if(h===Y.turn)T.push(z?'這是今年最容易有變化的地方，先留彈性，再一次改一件。':'This is where change is most likely; stay flexible and change one thing at a time.');
+  if(!T.length)T.push(o.ec.length?(z?'今年沒有慢行星久留，重點在日月食前後。':'No slow planet settles here this year; the eclipse is the main event.'):(z?'今年沒有慢行星久留，由短期經過的行星帶動。':'No slow planet settles here this year; short visits set the tone.'));
+  if(o.ec.length&&h!==Y.deep){var so=o.ec[0][0]==='solar',ed=o.ec.map(function(e){return dOnly(e[2]);}).join(J);T.push(z?ed+(so?' 日食':' 月食')+'前後是轉折點，適合'+(so?'重新開始。':'做個了結。'):'The eclipse on '+ed+' marks a turning point: '+(so?'start fresh.':'bring something to a close.'));}
+  // 把同時經過的行星合成一句做法
+  var b=o.busy,D=z?['主動投入','維繫關係','把話說清楚','加快行動']:['put in energy','tend to relationships','talk things through','act faster'],C=z?{0:'別只顧自己',1:'花費先訂上限',2:'細節再確認一次',3:'別急躁'}:{0:'leave room for others',1:'set a spending limit',2:'double-check details',3:'don’t rush'},w=b.c.indexOf(3)>=0?3:b.c[b.c.length-1];
+  T.push(z?dOnly(b.s)+'–'+dOnly(b.e)+' 影響最集中（'+b.c.map(pn).join(J)+'）：適合在「'+ys(h)+'」上'+b.c.map(function(p){return D[p];}).join(J)+'；'+C[w]+'。':'Influences gather on '+dOnly(b.s)+'–'+dOnly(b.e)+' ('+b.c.map(pn).join(J)+'). For '+ys(h)+': '+b.c.map(function(p){return D[p];}).join(J)+'; '+C[w]+'.');
+  var hi=Math.max.apply(0,o.mon),lo=Math.min.apply(0,o.mon),f=function(v){var r=[];o.mon.forEach(function(x,i){if(Math.abs(x-v)>1e-9)return;var l=r[r.length-1];if(l&&l[1]===i-1)l[1]=i;else r.push([i,i]);});return r.map(function(q){return q[0]===q[1]?mName(q[0]):z?(q[0]+1)+'–'+mName(q[1]):mName(q[0])+'–'+mName(q[1]);}).join(J);};
+  T.push(hi-lo<.5?(z?'全年星等平穩。':'Stars stay even all year.'):(z?'星等最高在 '+f(hi)+'（'+hi.toFixed(1)+'），可以多排；最低在 '+f(lo)+'（'+lo.toFixed(1)+'），放慢一點。':'Stars peak in '+f(hi)+' ('+hi.toFixed(1)+'), so plan more then; they dip in '+f(lo)+' ('+lo.toFixed(1)+'), so go slower.'));return T;}
+function when2(p,x){var z=LANG==='zh';return span(x.a,x.b)+x.rt.map(function(r){return r[0]===x.a&&r[1]===x.b?(z?'（全程逆行）':' (retrograde throughout)'):(z?'（其中 ':' (retrograde ')+span(r[0],r[1])+(z?' 逆行）':')');}).join('');}
+function houseParts(o){var z=LANG==='zh',h=o.h,pick=function(L){return L.filter(function(p){return o.pl[p];}).map(function(p){return{t:pg(p)+' '+pn(p),w:o.pl[p].map(function(x){return when2(p,x);}),x:fx(p,h),p:p};});};
+  return{slow:pick(SLOW),fast:pick(FAST),ec:o.ec.map(function(e){return dOnly(e[2])+' '+ecName(e);}),mu:o.mu.map(function(m){var g=m.g!==90;return{c:g?'up':'low',t:m.d.join(z?'、':', ')+' '+pn(m.p)+(z?(g?'和':'和'):(g?' supports ':' clashes with '))+pn(m.q)+(z?(g?'相助':'拉扯'):''),x:z?(g?'和'+hn(m.to)+'「'+ys(m.to)+'」互相幫忙，兩邊一起做更順。':'和'+hn(m.to)+'「'+ys(m.to)+'」互相拉扯，別同時做兩件大事。'):(g?'Works with '+hn(m.to)+' ('+ys(m.to)+'); move both together.':'Pulls against '+hn(m.to)+' ('+ys(m.to)+'); avoid two big moves at once.')};})};}
+function houseCard(o){var z=LANG==='zh',h=o.h,P=houseParts(o),th=yearThemes(h),it=function(x){return'<div class="fxi"><b>'+x.t+'</b> <small>'+x.w.join(z?'；':'; ')+'</small><div>'+x.x+'</div></div>';},sec=function(t,b){return b?'<div class="fbt">'+t+'</div>'+b:'';};
+  return'<details class="hs" id="yh'+h+'"><summary><span>'+AREAS_IC[h]+'</span><span><b>'+hn(h)+' · '+ar(h)+'</b>'+th.map(function(t){return'<span class="chip">'+t+'</span>';}).join('')+'<small>'+P.slow.concat(P.fast).map(function(x){return pg(x.p);}).join(' ')+(P.ec.length?(z?' · 日月食 ':' · eclipses ')+P.ec.length:'')+' · ★ '+o.avg.toFixed(1)+'</small></span></summary><div class="hb">'
+   +sec(z?'長期停留的行星':'Planets that stay',P.slow.map(it).join(''))+sec(z?'短期經過的行星':'Short visits',P.fast.map(it).join(''))+sec(z?'日月食':'Eclipses',P.ec.length?'<div class="fxi">'+P.ec.join('<br>')+'</div>':'')+sec(z?'和其他宮位的連動':'Links with other houses',P.mu.map(function(m){return'<div class="fxi '+m.c+'"><b>'+m.t+'</b><div>'+m.x+'</div></div>';}).join(''))
+   +'<div class="fbt">'+(z?'✦ 合起來看':'✦ All together')+'</div><div class="all">'+houseSum(o).join(z?'':' ')+'</div><button class="mini" style="width:100%;margin-top:8px" onclick="goWeekHouse('+h+')">'+(z?'看這一宮的本週 →':'This house this week →')+'</button></div></details>';}
+// 全景圖：列＝宮位，橫軸＝一年；粗條＝慢行星，細條＝快行星，白點＝日月食
+function panorama(H){var z=LANG==='zh',pc=function(d){return Math.max(0,Math.min(100,yd(d)/365*100));},now=todayTpe();
+  return'<div class="box pan"><div class="pr" style="min-height:0;border:0;cursor:default"><span></span><span class="pax">'+[0,3,6,9].map(function(i){return'<span>'+mName(i)+'</span>';}).join('')+'</span></div>'+H.map(function(o){var y=0,b='',bar=function(p,c,hh){o.pl[p].forEach(function(x){var l=x.a?pc(x.a):0,r=x.b?pc(x.b):100;if(r<=l)return;b+='<u class="'+c+'" style="top:'+y+'px;left:'+l.toFixed(1)+'%;width:'+(r-l).toFixed(1)+'%;background:'+PCOL[p]+'">'+(c==='s'?pn(p):'')+'</u>';});y+=hh;};
+    SLOW.forEach(function(p){if(o.pl[p])bar(p,'s',21);});FAST.forEach(function(p){if(o.pl[p])bar(p,'f',7);});if(o.ec.length)y+=11;
+    return'<button class="pr" onclick="openHouse('+o.h+')"><span class="pl"><i>'+(o.h+1)+'</i> '+ys(o.h).charAt(0).toUpperCase()+ys(o.h).slice(1)+'</span><span class="pt" style="height:'+Math.max(y,20)+'px">'+b+o.ec.map(function(e){return'<span class="ec" style="left:'+pc(e[2]).toFixed(1)+'%"></span>';}).join('')+(+now.slice(0,4)===editionYear()?'<span class="nw" style="left:'+pc(now).toFixed(1)+'%"></span>':'')+'</span></button>';}).join('')
+   +'<div class="leg">'+FAST.map(function(p){return'<span><i style="background:'+PCOL[p]+'"></i>'+pn(p)+'</span>';}).join('')+'<span>○ '+(z?'日月食':'Eclipse')+'</span><span>┆ '+(z?'今天':'Today')+'</span></div></div>';}
+function yearText(){var z=LANG==='zh',Y=yearSum(),L=[USER.name+(z?' 的 '+editionYear()+' 年整合':' · '+editionYear()+' summary'),'',Y.lead,''];Y.th.forEach(function(t){L.push((z?'【'+t[1]+'】':'['+t[1]+'] ')+t[2],'  '+t[3]);});L.push('');Y.ix.forEach(function(t){L.push(t[0],'  '+t[1]);});
+  for(var k=0;k<12;k++){var o=houseYear(k),P=houseParts(o);L.push('',hn(k)+' · '+ar(k)+' ★ '+o.avg.toFixed(1));P.slow.concat(P.fast).forEach(function(x){L.push('  '+x.t+' '+x.w.join(z?'；':'; '),'    '+x.x);});P.ec.forEach(function(e){L.push('  '+e);});P.mu.forEach(function(m){L.push('  '+m.t+(z?'：':': ')+m.x);});L.push('  '+(z?'合起來看：':'All together: ')+houseSum(o).join(z?'':' '));}
+  quarters().forEach(function(q,i){L.push('',qName(i),'  '+(z?'星等最高：':'Highest: ')+ar(q.hi)+' '+q.av[q.hi],'  '+(z?'星等最低：':'Lowest: ')+ar(q.lo)+' '+q.av[q.lo]);q.ev.forEach(function(e){L.push('  · '+e);});});L.push('',FL[LANG].src);return L.join('\n');}
+function qName(i){return LANG==='zh'?['1–3 月','4–6 月','7–9 月','10–12 月'][i]:['Jan–Mar','Apr–Jun','Jul–Sep','Oct–Dec'][i];}
+function renderYear(){var z=LANG==='zh',Y=yearSum(),now=getMon(todayTpe()),H=[0,1,2,3,4,5,6,7,8,9,10,11].map(houseYear),h='<div class="sec"><div class="jump" style="margin-top:0"><button onclick="jumpTo(\'yPan\')">'+(z?'全景圖':'Overview')+'</button><button onclick="jumpTo(\'yHs\')">'+(z?'十二宮':'12 houses')+'</button><button onclick="jumpTo(\'ySum\')">'+(z?'全年整合':'Summary')+'</button></div>'+noTimeNote();
+  h+='<div id="yPan"><div class="slbl">'+(z?'🪐 今年全景':'🪐 The year at a glance')+'</div><div class="fliphint">'+(z?'每一列是一個宮位，看哪些行星在什麼時候經過。點一列看影響。':'Each row is a house: see which planets pass and when. Tap a row for what it means.')+'</div>'+panorama(H)+'</div>';
+  h+='<div id="yHs"><div class="slbl">'+(z?'🎴 十二宮的這一年':'🎴 Your year in 12 houses')+'</div>'+H.map(houseCard).join('')+'<div class="why" style="margin:0 0 12px">'+(z?'★ 是這一宮全年每週星等的平均。月亮約每月繞一圈，請看「今天」和「本週」。':'★ is this house’s average weekly stars for the year. The Moon circles monthly; see Today and Week.')+'</div></div>';
+  var rt=YEAR.periods.filter(function(x){return x[0]==='retro';}).sort(function(a,b){return(a[3]||'')<(b[3]||'')?-1:1;});
+  var sky='<details class="more box"><summary>'+(z?'逆行期間（'+rt.length+' 段）':'Retrograde periods ('+rt.length+')')+'</summary>'+rt.map(function(x){return'<div><b>'+pn(x[1])+'</b> <small>'+span(x[3],x[4])+' · '+(z?'開始於':'starts in ')+hn(hs(x[2]))+'</small></div>';}).join('')+'<div class="why">'+(z?'逆行期間適合回顧與修正；重要的新計畫多留一點時間。':'Retrogrades suit review and revision; allow extra time for big new plans.')+'</div></details>';
+  sky+='<details class="more box"><summary>'+(z?'日月食（'+YEAR.eclipses.length+' 次）':'Eclipses ('+YEAR.eclipses.length+')')+'</summary>'+YEAR.eclipses.map(function(e){var k=hs(e[3]);return'<div><b>'+dOnly(e[2])+' '+ecName(e)+'</b> <small>'+sg(e[3])+' · '+hn(k)+' · '+ar(k)+'</small></div>';}).join('')+'<div class="why">'+(z?'日期為台北時間；不代表台灣看得到。':'Dates are Taipei time; visibility depends on location.')+'</div></details>';
+  h+='<div id="ySum"><div class="slbl">'+(z?'✦ 全年整合':'✦ The year as a whole')+'</div><div class="box sum"><div class="lead">'+Y.lead+'</div>'+Y.th.map(function(t){return'<div class="th '+t[0]+'"><b>'+t[1]+'</b> <small>'+t[2]+'</small><div>'+t[3]+'</div></div>';}).join('')+'</div>';
+  h+='<div class="slbl">'+(z?'⇄ 它們怎麼互相影響':'⇄ How they interact')+'</div><div class="box">'+Y.ix.map(function(t,i){return'<div class="th '+['g','g','r'][i]+'"'+(i?'':' style="margin-top:0"')+'><b>'+t[0]+'</b><div>'+t[1]+'</div></div>';}).join('')+'</div>';
+  h+='<div class="slbl">'+(z?'🗓 四季節奏':'🗓 Quarter by quarter')+'</div><div class="box">'+quarters().map(function(q,i){var cur=q.w.indexOf(now)>=0;return'<div class="qt"><b>'+qName(i)+(cur?(z?'（現在）':' (now)'):'')+'</b><div>▲ '+(z?'星等最高：':'Highest: ')+ar(q.hi)+' <small>★ '+q.av[q.hi]+'</small></div><div>▼ '+(z?'星等最低：':'Lowest: ')+ar(q.lo)+' <small>★ '+q.av[q.lo]+'</small></div><ul>'+q.ev.map(function(e){return'<li>'+e+'</li>';}).join('')+'</ul><button class="mini" style="width:100%" onclick="goTo(\''+(cur?now:q.w[0])+'\')">'+(cur?(z?'看本週 →':'See this week →'):(z?'從這一季第一週看起 →':'Open its first week →'))+'</button></div>';}).join('')+'<div class="why">'+(z?'★ 是該季每週星等的平均，和「本週」用同一份星等。星等低不是不能做，是要慢慢做。':'★ is the average of that quarter’s weekly stars, the same stars as in Week. Low does not mean don’t; it means go slowly.')+'</div></div>'+sky+'</div></div>';
   document.getElementById('p-year').innerHTML=h;}
 // ---------- 我的星盤 ----------
 function natalAspects(){var o=[],n=USER.natal.filter(function(p){return p.i<=9;});for(var a=0;a<n.length;a++)for(var b=a+1;b<n.length;b++){var g=Math.abs(w180(n[a].lon-n[b].lon));[0,60,90,120,180].forEach(function(k){if(Math.abs(g-k)<=6)o.push([n[a],n[b],k]);});}return o;}
@@ -357,7 +474,7 @@ function renderChart(){var z=LANG==='zh',O=[0,9,2,1,3,4,5,6,7,8,10,11],r=functio
   document.getElementById('p-chart').innerHTML='<div class="sec"><div class="seg"><button class="tb" aria-selected="'+(CHV==='wheel')+'" onclick="setCH(\'wheel\')">'+(z?'星盤圖':'Wheel')+'</button><button class="tb" aria-selected="'+(CHV!=='wheel')+'" onclick="setCH(\'table\')">'+(z?'表格':'Table')+'</button></div>'
    +(USER.noTime?'<div class="box">'+(z?'沒有出生時間，所以不算上升星座，改以太陽星座當第 1 宮；行星位置用當天中午，月亮誤差約 7 度。':'Without a birth time there is no rising sign: your Sun sign is used as House 1. Planets are for noon; the Moon may be off by about 7°.')+'</div>':'')
    +(CHV==='wheel'?wheelSvg()+'<div class="box" id="hInfo">'+(z?'👆 點任一宮位，看它代表什麼。':'👆 Tap a house to see what it means.')+'</div><div class="why">'+(z?'綠線＝六分、三分相；紅線＝四分、對分相（容許 6 度）。':'Green = sextile or trine; red = square or opposition (6° orb).')+'</div>':'<div class="box">'+tb+'</div>')+'</div>';}
-function setTab(t){TAB=t;document.querySelectorAll('.tabs .tb').forEach(function(b,i){b.textContent=FL[LANG].tabs[i];b.setAttribute('aria-selected',b.dataset.t===t);});['today','week','year','chart'].forEach(function(k){document.getElementById('p-'+k).classList.toggle('on',k===t);});({today:renderToday,year:renderYear,chart:renderChart,week:renderWeek})[t]();if(t==='week')peek();}
+function setTab(t){TAB=t;document.querySelectorAll('.tabs .tb').forEach(function(b,i){b.textContent=FL[LANG].tabs[i];b.setAttribute('aria-selected',b.dataset.t===t);});['today','week','year','chart'].forEach(function(k){document.getElementById('p-'+k).classList.toggle('on',k===t);});document.getElementById('save-btn').textContent=t==='year'?FL[LANG].saveY:FL[LANG].save;({today:renderToday,year:renderYear,chart:renderChart,week:renderWeek})[t]();if(t==='week')peek();}
 // ---------- 翻牌 ----------
 function flip(ai){var c=document.querySelectorAll('.flip')[ai],o=document.querySelector('.flip.open');c.classList.remove('peek');
   var turn=function(el,open){el.classList.add('turn');setTimeout(function(){el.classList.toggle('open',open);if(open)el.querySelector('.fb').innerHTML=backHtml(ai);el.querySelector('.ff').setAttribute('aria-expanded',open);el.classList.remove('turn');var f=el.querySelector(open?'.fbk':'.ff');f.focus({preventScroll:true});if(open)el.scrollIntoView({block:'nearest',behavior:'smooth'});},200);};
@@ -370,7 +487,7 @@ function backHtml(ai){var z=LANG==='zh',wd=getWeeklyData(CWK,USER.sun,USER.ris),
   return'<div class="fbh"><span>'+AREAS_IC[ai]+'</span><span>'+hn(ai)+' · '+ar(ai)+'<br>'+stars(wd.sc[ai])+'</span><button class="fbk" onclick="flip('+ai+')">'+(z?'↻ 翻回正面':'↻ Flip back')+'</button></div>'
    +'<div class="fbt">'+(z?'本週行星經過的影響':'Planets passing through this week')+'</div>'+(tp.length?tp.map(function(t){return'<div class="fxi"><b>'+pg(t.name)+' '+pn(t.name)+'</b> <small>'+sg(t.sign)+' · '+when(t)+'</small><div>'+fx(t.name,ai)+'</div></div>';}).join(''):'<div class="fxi">'+(z?'本週沒有行星經過這一宮。':'No planets pass through this house this week.')+'</div>')
    +(as.length?'<div class="fbt">'+(z?'從其他宮位照過來的影響':'Influences from other houses')+'</div>'+as.map(function(x){return'<div class="fxi '+x.c+'"><b>'+x.t+'</b><div>'+x.a+'</div></div>';}).join(''):(tp.length?'':'<div>'+(z?'影響平穩，照原訂步調進行。':'A steady week here; keep your planned pace.')+'</div>'))
-   +'<div class="why">'+scoreWhy(CWK,(USER.ris+ai)%12)+'</div>';}
+   +yearLink(ai)+'<div class="why">'+scoreWhy(CWK,(USER.ris+ai)%12)+'</div>';}
 
 // 行星在本週落入的宮位；週中換座時，兩宮都列並附日期
 function getTransitingPlanets(wk,risSign,houseIdx){var rec=WEEKS[weekKey(wk)],out=[];if(!rec)return out;rec.planets.forEach(function(p){var seg=[{sign:p.signIndex}];(p.ingress||[]).forEach(function(g){var d=new Date(Date.parse(g.utc)+288e5),t=(d.getUTCMonth()+1)+'/'+d.getUTCDate();seg[seg.length-1].to=t;seg.push({sign:g.signIndex,from:t});});seg.forEach(function(x){if((x.sign-risSign+12)%12===houseIdx)out.push({name:p.planetIndex,sign:x.sign,from:x.from,to:x.to});});});var md=[];rec.moon.forEach(function(m,i){if((m-risSign+12)%12===houseIdx)md.push(addDays(wk,i));});if(md.length){var fd=function(d){return(d.getMonth()+1)+'/'+d.getDate();};out.push({name:9,sign:(risSign+houseIdx)%12,days:fd(md[0])+(md.length>1?'–'+fd(md[md.length-1]):'')});}return out;}
@@ -396,9 +513,9 @@ function shareCard(){
   // emoji avatar
   ctx.font='80px serif';ctx.textAlign='center';ctx.fillText(SIGN_EM[USER.sun],375,130);
   // name
-  ctx.fillStyle='#f0d080';ctx.font='bold 34px serif';ctx.fillText(USER.name+(LANG==='zh'?' · 週運':'\'s Weekly'),375,185);
+  ctx.fillStyle='#f0d080';ctx.font='bold 34px serif';ctx.fillText(USER.name+(LANG==='zh'?' 的占星週報 ':' · Astrology ')+editionYear(),375,185);
   // week
-  ctx.fillStyle='rgba(201,168,76,.7)';ctx.font='22px sans-serif';ctx.fillText('W'+wn+' · '+fmtRange(CWK),375,222);
+  ctx.fillStyle='rgba(201,168,76,.7)';ctx.font='22px sans-serif';ctx.fillText(weekName(CWK),375,222);
   // divider
   ctx.strokeStyle='rgba(201,168,76,.35)';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(80,245);ctx.lineTo(670,245);ctx.stroke();
   // lucky elements
@@ -410,7 +527,7 @@ function shareCard(){
   ctx.beginPath();ctx.moveTo(80,375);ctx.lineTo(670,375);ctx.stroke();
   // top 3 house scores
   ctx.fillStyle='rgba(255,255,255,.85)';ctx.font='bold 22px sans-serif';
-  ctx.fillText(LANG==='zh'?'本週能量排行':'Top Energy Houses',375,410);
+  ctx.fillText(LANG==='zh'?'本週星等最高的宮位':'Highest-Rated Houses',375,410);
   var sorted=wd.rank.slice(0,3).map(function(i){return{i:i,v:wd.sc[i]};});
   for(var k=0;k<sorted.length;k++){
     var stars_str='';for(var ss=0;ss<sorted[k].v;ss++)stars_str+='★';
@@ -423,7 +540,7 @@ function shareCard(){
   ctx.fillStyle='rgba(255,255,255,.85)';ctx.font='bold 22px sans-serif';
   ctx.fillText(LANG==='zh'?'每日天象（台北時間）':'Daily Sky (Taipei time)',375,608);
   ctx.font='20px sans-serif';
-  wd.daily.forEach(function(d,i){var y=648+i*38;ctx.textAlign='left';ctx.fillStyle='#c9a84c';ctx.fillText(d.d,130,y);ctx.fillStyle='#d4b8f0';ctx.fillText(d.e,275,y);ctx.textAlign='right';ctx.fillStyle=d.cls==='up'?'#5dbf8a':d.cls==='low'?'#e07070':'#c9a84c';ctx.fillText(d.tag,620,y);});
+  wd.daily.forEach(function(d,i){var y=648+i*38;ctx.textAlign='left';ctx.fillStyle='#c9a84c';ctx.fillText(d.d,130,y);ctx.fillStyle='#d4b8f0';ctx.fillText(d.e,275,y,275);ctx.textAlign='right';ctx.fillStyle=d.cls==='up'?'#5dbf8a':d.cls==='low'?'#e07070':'#c9a84c';ctx.fillText(d.tag,620,y);});
   ctx.textAlign='center';
   // watermark
   ctx.fillStyle='rgba(201,168,76,.6)';ctx.font='18px sans-serif';

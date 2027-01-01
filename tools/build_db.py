@@ -234,6 +234,8 @@ def main():
     db.executemany('INSERT INTO eclipse VALUES(?,?,?,?,?,?)', [(k, ty, d.isoformat(), t.strftime('%Y-%m-%dT%H:%MZ'), s, src) for k, ty, t, s, src, d in ecl])
     tpe = lambda t: t and (t + TPE).date().isoformat()
     year = {'periods': [[k, i, s, tpe(a), tpe(z)] for k, i, s, a, z in P2], 'eclipses': [[k, ty, tpe(t), s] for k, ty, t, s, _, _ in ecl]}
+    # 木星～冥王星彼此的準確相位（今年頁的整合用）：[行星, 行星, 角度, 台北日期]
+    year['mutual'] = [[e[2], e[4], e[3], tpe(e[0])] for e in evs if e[1] == 'mutual' and e[2] >= 4]
     # 月相角（台北中午，月亮減太陽，度）：畫月相圖用
     phase_deg = {}
     for i in range((WEEK_TO - WEEK_FROM).days + 7):
