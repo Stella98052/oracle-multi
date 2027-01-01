@@ -1,0 +1,28 @@
+table,column,definition,unit,source_id,formula
+source,*,資料來源登記：機構、網址、版本、取得日、原始檔,,,"官方檔沒有單獨公布日者，記取得日"
+position,lon,地心視黃經（當日黃道、含光行時與光行差）,度 0–360,JPL,原值
+position,lat,地心視黃緯,度,JPL,原值
+position,utc,資料時刻,UTC,JPL,每日 00:00；月亮另有 04:00（台北中午）
+ingress,utc,行星換星座的時刻,UTC,JPL,相鄰兩日黃經線性內插；太陽四次與官方二分二至核對
+week_sign,sign,該週週一 00:00 UTC 所在星座,0 牡羊–11 雙魚,JPL,floor(黃經 / 30)
+moon_day,sign,台北中午的月亮星座,0–11,JPL,floor(黃經 / 30)
+sky_event,kind,phase 月相／aspect 月亮相位／mutual 行星互相位／station 順逆行轉換／ingress 換座,,JPL,每日 00:00 黃經四點 Lagrange 內插，逐時找角度差過零
+sky_event,value,phase：0 新月 1 上弦 2 滿月 3 下弦；aspect 與 mutual：角度；station：0 逆行 1 順行；ingress：進入的星座,度或代碼,JPL,
+sky_event,picked,是否為當天網頁顯示的那一件,0／1,RULE,月相 > 順逆行轉換 > 換座 > 最接近台北中午的月亮相位
+score_rule,points,行星與宮位的角度對應的加減分,顆,RULE,本站自訂，不是官方或學術標準；天王星、海王星、冥王星不計分
+week_score_part,points,單一行星相位的貢獻,顆,RULE,規則分數 × 天數 / 7
+week_score,raw,該週該星座加減分合計,顆,RULE,分項加總
+week_score,stars,顯示星數,1–5 顆,RULE,3 + raw 四捨五入後限 1–5
+city,lat,城市緯度,度,GEONAMES,原值取四位小數
+city,lon,城市經度,度,GEONAMES,原值取四位小數
+city,tzid,IANA 時區名稱,,GEONAMES,原值
+city,population,人口,人,GEONAMES,原值；台灣城市全收，其他國家收 30 萬人以上
+city,name_zh,中文名（可搜尋的別名，正體優先）,,GEONAMES,原始別名只取漢字 2–7 字；沒有就留空
+text_item,value,網頁解讀文字（中英各一份）,,TEXT,TRENDS 的第 0 句已停用（固定寫宮位活躍，與實際行星不符）
+official_check,utc,美國海軍天文台公布的月相與二分二至,UTC,USNO,原值，只用來核對
+natal_position,lon,1919-12-25 起的地心視黃經（本命盤用）,度 0–360,JPL,原值；太陽、水星、月亮每日一筆，金星、火星每 2 日，其餘每 10 日
+natal_position,lat,地心視黃緯,度,JPL,原值
+sky_period,kind,retro 逆行期間／sign 停留在同一星座的期間,,JPL,由順逆行轉換與換座時刻配對；start_utc 或 end_utc 空白＝超出星曆範圍
+eclipse,type,日食或月食與類型,,USNO／GSFC,日期採官方清單；時刻採本案算出的朔望時刻
+eclipse,sign,發生時日食看太陽、月食看月亮所在星座,0–11,JPL,floor(黃經 / 30)
+schema_change,version,資料庫版本與變更紀錄,,RULE,見 data/seed/changelog.csv

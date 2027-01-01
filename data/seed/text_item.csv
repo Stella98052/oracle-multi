@@ -1,0 +1,677 @@
+﻿table,path,value
+SIGNS_ZH,0,牡羊
+SIGNS_ZH,1,金牛
+SIGNS_ZH,2,雙子
+SIGNS_ZH,3,巨蟹
+SIGNS_ZH,4,獅子
+SIGNS_ZH,5,處女
+SIGNS_ZH,6,天秤
+SIGNS_ZH,7,天蠍
+SIGNS_ZH,8,射手
+SIGNS_ZH,9,魔羯
+SIGNS_ZH,10,水瓶
+SIGNS_ZH,11,雙魚
+SIGNS_EN,0,Aries
+SIGNS_EN,1,Taurus
+SIGNS_EN,2,Gemini
+SIGNS_EN,3,Cancer
+SIGNS_EN,4,Leo
+SIGNS_EN,5,Virgo
+SIGNS_EN,6,Libra
+SIGNS_EN,7,Scorpio
+SIGNS_EN,8,Sagittarius
+SIGNS_EN,9,Capricorn
+SIGNS_EN,10,Aquarius
+SIGNS_EN,11,Pisces
+AREAS_ZH,0,自我、外表與生命力
+AREAS_ZH,1,財富與自我價值
+AREAS_ZH,2,溝通學習與周邊環境
+AREAS_ZH,3,家庭與內在安全感
+AREAS_ZH,4,創造力、戀愛與子女
+AREAS_ZH,5,日常工作與身體健康
+AREAS_ZH,6,伴侶與合作關係
+AREAS_ZH,7,他人資源與深層轉化
+AREAS_ZH,8,高等教育與遠行
+AREAS_ZH,9,事業成就與社會地位
+AREAS_ZH,10,朋友、社群與願望
+AREAS_ZH,11,潛意識與靈性療癒
+AREAS_EN,0,"Self, Body & Persona"
+AREAS_EN,1,"Money, Assets & Values"
+AREAS_EN,2,Communication & Local Life
+AREAS_EN,3,"Family, Home & Security"
+AREAS_EN,4,"Creativity, Romance & Children"
+AREAS_EN,5,Daily Work & Health
+AREAS_EN,6,Partners & One-to-One Bonds
+AREAS_EN,7,Shared Resources & Transformation
+AREAS_EN,8,Higher Learning & Travel
+AREAS_EN,9,"Career, Status & Reputation"
+AREAS_EN,10,"Friends, Networks & Ideals"
+AREAS_EN,11,"Subconscious, Spirit & Healing"
+LUCKY_COL_ZH,0,深紅·黑
+LUCKY_COL_ZH,1,珊瑚紅
+LUCKY_COL_ZH,2,翡翠綠
+LUCKY_COL_ZH,3,銀·白
+LUCKY_COL_ZH,4,金·橙
+LUCKY_COL_ZH,5,深藍·紫
+LUCKY_COL_ZH,6,玫瑰·粉
+LUCKY_COL_ZH,7,酒紅·金
+LUCKY_COL_ZH,8,橄欖綠
+LUCKY_COL_ZH,9,深咖啡
+LUCKY_COL_ZH,10,天藍·白
+LUCKY_COL_ZH,11,海綠·銀
+LUCKY_COL_EN,0,Crimson·Black
+LUCKY_COL_EN,1,Coral
+LUCKY_COL_EN,2,Emerald
+LUCKY_COL_EN,3,Silver·White
+LUCKY_COL_EN,4,Gold·Orange
+LUCKY_COL_EN,5,Navy·Purple
+LUCKY_COL_EN,6,Rose·Pink
+LUCKY_COL_EN,7,Wine·Gold
+LUCKY_COL_EN,8,Olive
+LUCKY_COL_EN,9,Dark Brown
+LUCKY_COL_EN,10,Sky Blue·White
+LUCKY_COL_EN,11,Sea Green·Silver
+LUCKY_KW_ZH,0,突破·行動
+LUCKY_KW_ZH,1,穩健·積累
+LUCKY_KW_ZH,2,溝通·聯結
+LUCKY_KW_ZH,3,直覺·滋養
+LUCKY_KW_ZH,4,創意·發光
+LUCKY_KW_ZH,5,整合·精進
+LUCKY_KW_ZH,6,平衡·外交
+LUCKY_KW_ZH,7,洞察·蛻變
+LUCKY_KW_ZH,8,擴展·冒險
+LUCKY_KW_ZH,9,踏實·建構
+LUCKY_KW_ZH,10,創新·覺醒
+LUCKY_KW_ZH,11,包容·釋放
+LUCKY_KW_EN,0,Breakthrough·Action
+LUCKY_KW_EN,1,Steady·Accumulate
+LUCKY_KW_EN,2,Communicate·Connect
+LUCKY_KW_EN,3,Intuition·Nurture
+LUCKY_KW_EN,4,Create·Shine
+LUCKY_KW_EN,5,Integrate·Refine
+LUCKY_KW_EN,6,Balance·Diplomacy
+LUCKY_KW_EN,7,Insight·Transform
+LUCKY_KW_EN,8,Expand·Adventure
+LUCKY_KW_EN,9,Ground·Build
+LUCKY_KW_EN,10,Innovate·Awaken
+LUCKY_KW_EN,11,Embrace·Release
+TRENDS_ZH,0.0,本週命宮能量被啟動，你會特別在意自己給人的印象與狀態，適合調整目標與步調。
+TRENDS_ZH,0.1.0,重新檢視今年的個人目標
+TRENDS_ZH,0.1.1,整理衣著與外在形象，讓自己看起來更有精神
+TRENDS_ZH,0.1.2,在重要場合練習主動開口與自我介紹
+TRENDS_ZH,0.2,第一宮（命宮）象徵自我、外表、第一印象、生命力與人格態度，描述你如何面對世界與他人眼中的你。
+TRENDS_ZH,1.0,第二宮被點亮，財務與自我價值感是本週重點，適合整理資源與盤點收支。
+TRENDS_ZH,1.1.0,列出本月固定收支與可運用的資源
+TRENDS_ZH,1.1.1,思考有哪些技能可以轉化為收入
+TRENDS_ZH,1.1.2,為大筆或衝動性購物設下明確上限
+TRENDS_ZH,1.2,第二宮（財帛宮）掌管財富、資源、動產與賺錢能力，也反映你如何看待自己的價值與安全感來源。
+TRENDS_ZH,2.0,第三宮活躍，溝通、學習與短途往來增加，適合寫作、簡報與安排小旅行。
+TRENDS_ZH,2.1.0,整理重要訊息與待回覆清單
+TRENDS_ZH,2.1.1,安排一次近郊走走或短程拜訪
+TRENDS_ZH,2.1.2,開始或重啟一個小型學習計畫
+TRENDS_ZH,2.2,第三宮（兄弟宮）象徵溝通、學習、短途旅行、手足關係與周邊環境，也與早期教育與日常資訊流動有關。
+TRENDS_ZH,3.0,第四宮被啟動，家庭與居家環境、內在安全感都需要被好好照顧。
+TRENDS_ZH,3.1.0,整理家中一個角落，營造能讓你放鬆的空間
+TRENDS_ZH,3.1.1,安排一次與家人安靜相處的時光
+TRENDS_ZH,3.1.2,檢視房屋、不動產或居住安排是否需要調整
+TRENDS_ZH,3.2,第四宮（田宅宮）主掌家庭、根基、不動產、隱私與晚年生活，是內在安全感與情感歸屬的重要來源。
+TRENDS_ZH,4.0,第五宮亮起，創造力、子女與戀愛議題被放大，適合玩樂、創作與表達真實感受。
+TRENDS_ZH,4.1.0,安排只為自己開心的興趣時間
+TRENDS_ZH,4.1.1,和重要的人分享作品或靈感
+TRENDS_ZH,4.1.2,給自己一點浪漫與遊戲感，不要太嚴肅
+TRENDS_ZH,4.2,第五宮（子女宮）涉及創造力、娛樂、戀愛、遊戲、投機與子女，是你享受人生與表達內心的舞台。
+TRENDS_ZH,5.0,第六宮被啟動，日常工作與身體健康是本週關鍵，適合調整節奏與工作流程。
+TRENDS_ZH,5.1.0,固定睡眠與飲食時間
+TRENDS_ZH,5.1.1,把龐大的待辦拆成小步驟，依優先順序執行
+TRENDS_ZH,5.1.2,安排運動、伸展或健康檢查
+TRENDS_ZH,5.2,第六宮（奴僕宮）掌管日常工作、健康、例行公事、寵物、同事、部屬與服務態度，反映你如何照顧身體並完成每天的責任。
+TRENDS_ZH,6.0,第七宮活躍，一對一關係與合作議題浮上檯面，適合談合作與釐清彼此期待。
+TRENDS_ZH,6.1.0,檢視重要合約或合作條件是否需要更新
+TRENDS_ZH,6.1.1,與伴侶或關鍵合作對象坦誠溝通需求
+TRENDS_ZH,6.1.2,練習在關係中平衡給予與接受
+TRENDS_ZH,6.2,第七宮（夫妻宮）象徵伴侶、合作、婚姻與公開的對手，是所有重要一對一人際關係的舞台。
+TRENDS_ZH,7.0,第八宮能量增強，親密關係、共同財務與深層情緒是本週主題。
+TRENDS_ZH,7.1.0,確認保險、稅務或共有財務的細節
+TRENDS_ZH,7.1.1,與信任的對象談一談內心深處的感受
+TRENDS_ZH,7.1.2,辨識並放下一個已經不適合的舊模式
+TRENDS_ZH,7.2,第八宮（疾厄宮）關係到他人資源、慾望、共同財產、遺產、生死、性與深層轉化，也是心理療癒的重要宮位。
+TRENDS_ZH,8.0,第九宮被點亮，高等學習、遠行與信念擴展特別有感，適合規劃長程目標。
+TRENDS_ZH,8.1.0,規劃或確認進修、留學或長途旅行計畫
+TRENDS_ZH,8.1.1,閱讀可以打開視野的書籍或課程
+TRENDS_ZH,8.1.2,思考你想相信什麼、未來要走向哪裡
+TRENDS_ZH,8.2,第九宮（遷移宮）掌管高等教育、長途旅行、宗教信仰、哲學思想與國外事務，是拓展世界觀與人生方向的宮位。
+TRENDS_ZH,9.0,第十宮活躍，事業成就與社會地位受到關注，適合推進職涯相關重要行動。
+TRENDS_ZH,9.1.0,更新履歷、作品集或專業簡介
+TRENDS_ZH,9.1.1,與上司、貴人討論你的職涯目標
+TRENDS_ZH,9.1.2,在公開場合好好展現專業
+TRENDS_ZH,9.2,第十宮（事業宮）象徵社會地位、成就、公眾名聲、職業目標與上司/權威，呈現你想在世界上留下的足跡。
+TRENDS_ZH,10.0,第十一宮能量上升，朋友、人脈與社群活動變多，適合拓展圈子與共創。
+TRENDS_ZH,10.1.0,參加一次社團、社群或公益活動
+TRENDS_ZH,10.1.1,主動關心久未聯絡的朋友
+TRENDS_ZH,10.1.2,檢視目前的人際圈是否支持你的理想
+TRENDS_ZH,10.2,第十一宮（福德宮）主掌社交圈、願望、團體活動、理想、大眾朋友與社會運動，是你與集體連結的領域。
+TRENDS_ZH,11.0,第十二宮被啟動，潛意識與靈性議題浮現，需要更多安靜與休息。
+TRENDS_ZH,11.1.0,刻意留出獨處與靜心的時間
+TRENDS_ZH,11.1.1,減少不必要的社交與資訊輸入
+TRENDS_ZH,11.1.2,寫下近期反覆出現的夢、擔心與靈感
+TRENDS_ZH,11.2,第十二宮（玄秘宮）關係到潛意識、隱密、靈性追求、幕後、犧牲與隱藏的敵人，也是療癒與釋放的深層空間。
+TRENDS_EN,0.0,1st house themes are activated — focus on how you appear and how you feel in your own skin.
+TRENDS_EN,0.1.0,Revisit your personal intentions for the year
+TRENDS_EN,0.1.1,Refresh your wardrobe or grooming to feel more aligned
+TRENDS_EN,0.1.2,Practice introducing yourself with confidence
+TRENDS_EN,0.2,"The 1st house (Ascendant) represents self, appearance, first impressions, vitality, and attitude — how you meet the world."
+TRENDS_EN,1.0,2nd house emphasis highlights money and self-worth — time to review resources.
+TRENDS_EN,1.1.0,"List monthly income, expenses, and movable assets"
+TRENDS_EN,1.1.1,Identify skills that could generate more income
+TRENDS_EN,1.1.2,Set a clear limit for big or emotional purchases
+TRENDS_EN,1.2,"The 2nd house rules wealth, resources, movable possessions, earning ability, and your sense of personal value and security."
+TRENDS_EN,2.0,"3rd house activation boosts communication, learning, and short trips."
+TRENDS_EN,2.1.0,Clear important messages and emails
+TRENDS_EN,2.1.1,Plan a short trip or local visit
+TRENDS_EN,2.1.2,Start or restart a bite-sized learning project
+TRENDS_EN,2.2,"The 3rd house relates to communication, learning, siblings, short-distance travel, early education, and your immediate environment."
+TRENDS_EN,3.0,4th house focus brings family and home into the spotlight.
+TRENDS_EN,3.1.0,Tidy or redecorate one area of your home
+TRENDS_EN,3.1.1,"Schedule quiet, quality time with family"
+TRENDS_EN,3.1.2,"Review housing, property, or long-term living arrangements"
+TRENDS_EN,3.2,"The 4th house governs family, roots, real estate, privacy, later life, and inner emotional security."
+TRENDS_EN,4.0,"5th house energy amplifies creativity, fun, and romance."
+TRENDS_EN,4.1.0,Make time for a purely joyful hobby
+TRENDS_EN,4.1.1,"Share your art, ideas, or playfulness"
+TRENDS_EN,4.1.2,Allow more warmth and spontaneity in love
+TRENDS_EN,4.2,"The 5th house is linked with creativity, pleasure, romance, games, speculation, and children."
+TRENDS_EN,5.0,6th house activation spotlights health and daily work routines.
+TRENDS_EN,5.1.0,Keep sleep and meals on a steady rhythm
+TRENDS_EN,5.1.1,Break big tasks into manageable steps
+TRENDS_EN,5.1.2,Schedule movement or a health checkup
+TRENDS_EN,5.2,"The 6th house covers daily work, health, routines, pets, co-workers, employees, and your attitude toward service."
+TRENDS_EN,6.0,7th house themes of partnership and agreements come forward.
+TRENDS_EN,6.1.0,Review key contracts or collaborations
+TRENDS_EN,6.1.1,Have an honest talk with a partner or ally
+TRENDS_EN,6.1.2,Reflect on balance between giving and receiving
+TRENDS_EN,6.2,"The 7th house represents partners, marriage, cooperation, and open enemies — all major one-to-one relationships."
+TRENDS_EN,7.0,8th house emphasis deepens intimacy and shared resources.
+TRENDS_EN,7.1.0,"Review shared finances, insurance, or inheritances"
+TRENDS_EN,7.1.1,Share deeper feelings with someone you trust
+TRENDS_EN,7.1.2,Name a pattern you are ready to transform
+TRENDS_EN,7.2,"The 8th house concerns other people's resources, desire, shared assets, inheritance, sex, death, profound transformation, and psychological healing."
+TRENDS_EN,8.0,"9th house activation expands study, travel, and worldview."
+TRENDS_EN,8.1.0,Plan or confirm long-distance travel or study
+TRENDS_EN,8.1.1,Read material that broadens your perspective
+TRENDS_EN,8.1.2,Clarify what you believe about your future direction
+TRENDS_EN,8.2,"The 9th house rules higher education, long journeys, religion, philosophy, and foreign affairs."
+TRENDS_EN,9.0,10th house is lit up — career and public image take center stage.
+TRENDS_EN,9.1.0,Update your CV or portfolio
+TRENDS_EN,9.1.1,Initiate a conversation with a boss or mentor
+TRENDS_EN,9.1.2,Showcase your expertise in a visible arena
+TRENDS_EN,9.2,"The 10th house governs career, social status, reputation, life goals, and relationships to authority figures."
+TRENDS_EN,10.0,11th house energy strengthens friendships and networks.
+TRENDS_EN,10.1.0,Attend a group or community event
+TRENDS_EN,10.1.1,Reconnect with friends you miss
+TRENDS_EN,10.1.2,Assess whether your circles support your dreams
+TRENDS_EN,10.2,"The 11th house represents social circles, wishes, group activities, ideals, and collective movements."
+TRENDS_EN,11.0,"12th house emphasis invites rest, reflection, and spiritual care."
+TRENDS_EN,11.1.0,Protect time for solitude and quiet
+TRENDS_EN,11.1.1,Reduce non-essential social and media input
+TRENDS_EN,11.1.2,Journal dreams and recurring emotional themes
+TRENDS_EN,11.2,"The 12th house is linked with the subconscious, secrets, spiritual seeking, behind-the-scenes work, sacrifice, and hidden enemies."
+PLANET_NAMES_ZH,0,☀ 太陽
+PLANET_NAMES_ZH,1,♀ 金星
+PLANET_NAMES_ZH,2,☿ 水星
+PLANET_NAMES_ZH,3,♂ 火星
+PLANET_NAMES_ZH,4,♃ 木星
+PLANET_NAMES_ZH,5,♄ 土星
+PLANET_NAMES_ZH,6,♅ 天王星
+PLANET_NAMES_ZH,7,♆ 海王星
+PLANET_NAMES_ZH,8,♇ 冥王星
+PLANET_NAMES_ZH,9,☽ 月亮
+PLANET_NAMES_ZH,10,⚷ 凱龍星
+PLANET_NAMES_ZH,11,☊ 北交點
+PLANET_NAMES_EN,0,☀ Sun
+PLANET_NAMES_EN,1,♀ Venus
+PLANET_NAMES_EN,2,☿ Mercury
+PLANET_NAMES_EN,3,♂ Mars
+PLANET_NAMES_EN,4,♃ Jupiter
+PLANET_NAMES_EN,5,♄ Saturn
+PLANET_NAMES_EN,6,♅ Uranus
+PLANET_NAMES_EN,7,♆ Neptune
+PLANET_NAMES_EN,8,♇ Pluto
+PLANET_NAMES_EN,9,☽ Moon
+PLANET_NAMES_EN,10,⚷ Chiron
+PLANET_NAMES_EN,11,☊ North Node
+SKY_GOOD_ZH,0,適合主動表現、爭取支持
+SKY_GOOD_ZH,1,適合聚會、和解與表達心意
+SKY_GOOD_ZH,2,適合討論、簽約與學習
+SKY_GOOD_ZH,3,行動力足，適合處理積壓的事
+SKY_GOOD_ZH,4,適合拓展、學習與規劃旅行
+SKY_GOOD_ZH,5,適合訂長期計畫、整理財務
+SKY_GOOD_ZH,6,適合嘗試新方法
+SKY_GOOD_ZH,7,適合創作、靜心與休息
+SKY_GOOD_ZH,8,適合深入研究、斷捨離
+SKY_GOOD_EN,0,step forward and ask for support
+SKY_GOOD_EN,1,"meet people, make peace, show affection"
+SKY_GOOD_EN,2,"discuss, sign and study"
+SKY_GOOD_EN,3,good drive; clear your backlog
+SKY_GOOD_EN,4,"expand, learn, plan a trip"
+SKY_GOOD_EN,5,"plan long-term, tidy finances"
+SKY_GOOD_EN,6,try a new approach
+SKY_GOOD_EN,7,"create, meditate, rest"
+SKY_GOOD_EN,8,"research deeply, let go of clutter"
+SKY_HARD_ZH,0,想法和感受容易拉扯，先聽再說
+SKY_HARD_ZH,1,容易過度消費或討好，量力而為
+SKY_HARD_ZH,2,訊息容易誤會，重要內容再確認一次
+SKY_HARD_ZH,3,容易急躁，避免爭執
+SKY_HARD_ZH,4,容易答應太多，先算時間和成本
+SKY_HARD_ZH,5,壓力感較重，先做最重要的一件
+SKY_HARD_ZH,6,計畫容易有變，預留彈性
+SKY_HARD_ZH,7,容易想得太美，重要決定再查證
+SKY_HARD_ZH,8,情緒較強，避免硬碰硬
+SKY_HARD_EN,0,head and heart pull apart; listen first
+SKY_HARD_EN,1,watch overspending and people-pleasing
+SKY_HARD_EN,2,messages get crossed; double-check
+SKY_HARD_EN,3,tempers run short; avoid arguments
+SKY_HARD_EN,4,easy to overpromise; check time and cost
+SKY_HARD_EN,5,pressure builds; do the one key task
+SKY_HARD_EN,6,plans may shift; leave room
+SKY_HARD_EN,7,easy to idealize; verify big decisions
+SKY_HARD_EN,8,strong emotions; avoid power struggles
+SKY_PHASE_ZH,0.0,新月
+SKY_PHASE_ZH,0.1,適合許願、設定新目標
+SKY_PHASE_ZH,1.0,上弦月
+SKY_PHASE_ZH,1.1,適合克服阻礙、調整做法
+SKY_PHASE_ZH,2.0,滿月
+SKY_PHASE_ZH,2.1,適合收尾、檢視成果，情緒也較滿
+SKY_PHASE_ZH,3.0,下弦月
+SKY_PHASE_ZH,3.1,適合整理、放下不需要的事
+SKY_PHASE_EN,0.0,New Moon
+SKY_PHASE_EN,0.1,set intentions and new goals
+SKY_PHASE_EN,1.0,First Quarter
+SKY_PHASE_EN,1.1,"push past obstacles, adjust"
+SKY_PHASE_EN,2.0,Full Moon
+SKY_PHASE_EN,2.1,finish and review; feelings run high
+SKY_PHASE_EN,3.0,Last Quarter
+SKY_PHASE_EN,3.1,tidy up and let go
+SKY_STATION_ZH,0.0,開始逆行
+SKY_STATION_ZH,0.1,適合回顧與修正，新計畫先放慢
+SKY_STATION_ZH,1.0,恢復順行
+SKY_STATION_ZH,1.1,卡住的事可以慢慢往前推
+SKY_STATION_EN,0.0,turns retrograde
+SKY_STATION_EN,0.1,review and revise; slow new plans
+SKY_STATION_EN,1.0,turns direct
+SKY_STATION_EN,1.1,stalled matters can move again
+SKY_MISC_ZH,0,進入
+SKY_MISC_ZH,1,座
+SKY_MISC_ZH,2,相關主題換場，適合調整步調
+SKY_MISC_ZH,3,月亮沒有主要相位
+SKY_MISC_ZH,4,照原訂步調進行
+SKY_MISC_ZH,5,月亮與
+SKY_MISC_ZH,6,今日重點：
+SKY_MISC_EN,0,enters 
+SKY_MISC_EN,1,
+SKY_MISC_EN,2,its themes shift; adjust your pace
+SKY_MISC_EN,3,No major Moon aspect
+SKY_MISC_EN,4,keep your planned pace
+SKY_MISC_EN,5,Moon 
+SKY_MISC_EN,6,Focus: 
+SKY_ASPECT_ZH,0,合相
+SKY_ASPECT_ZH,1,六分相
+SKY_ASPECT_ZH,2,四分相
+SKY_ASPECT_ZH,3,三分相
+SKY_ASPECT_ZH,4,對分相
+SKY_ASPECT_EN,0,conjunct
+SKY_ASPECT_EN,1,sextile
+SKY_ASPECT_EN,2,square
+SKY_ASPECT_EN,3,trine
+SKY_ASPECT_EN,4,opposite
+SKY_TAG_ZH,0,順利
+SKY_TAG_ZH,1,轉換
+SKY_TAG_ZH,2,謹慎
+SKY_TAG_ZH,3,平穩
+SKY_TAG_EN,0,Smooth
+SKY_TAG_EN,1,Shift
+SKY_TAG_EN,2,Caution
+SKY_TAG_EN,3,Steady
+HOUSE_FX_ZH,0.0,存在感變強，適合表達想法、重新出發；別只顧自己。
+HOUSE_FX_ZH,0.1,注意力放在收入與花費，適合盤點資源；別用花錢證明自己。
+HOUSE_FX_ZH,0.2,訊息和往來變多，適合提案、學習；別急著下結論。
+HOUSE_FX_ZH,0.3,重心回到家裡，適合整理空間、陪家人；給自己充電時間。
+HOUSE_FX_ZH,0.4,想玩、想創作，適合約會與發表作品；別太在意掌聲。
+HOUSE_FX_ZH,0.5,日常事務變重要，適合整理流程、調整作息；別什麼都自己扛。
+HOUSE_FX_ZH,0.6,一對一關係受關注，適合談合作、把話說清楚；多聽對方。
+HOUSE_FX_ZH,0.7,會碰到共有的錢與較深的情緒，適合處理保險、稅務；界線要清楚。
+HOUSE_FX_ZH,0.8,視野打開，適合進修、旅行與規劃方向；計畫要落到日期。
+HOUSE_FX_ZH,0.9,工作表現容易被看見，適合報告成果、爭取機會；言行要一致。
+HOUSE_FX_ZH,0.10,朋友與團體帶來動力，適合參加活動、談願景；別為了合群勉強自己。
+HOUSE_FX_ZH,0.11,需要安靜，適合收尾、休息、整理心情；重要的事先不急著公開。
+HOUSE_FX_ZH,1.0,魅力提升，適合打理形象、認識新朋友；別只求討喜。
+HOUSE_FX_ZH,1.1,對錢與美的感受變好，適合買需要的好東西；先訂上限。
+HOUSE_FX_ZH,1.2,說話更圓融，適合道謝、和解與短程出遊；別把話說得太滿。
+HOUSE_FX_ZH,1.3,家裡氣氛較和諧，適合布置空間、請客；舊事點到為止。
+HOUSE_FX_ZH,1.4,戀愛與創作運較好，適合約會、看展；享受之餘留意花費。
+HOUSE_FX_ZH,1.5,同事較好相處，適合美化工作環境、放慢步調；別拖延該做的事。
+HOUSE_FX_ZH,1.6,伴侶與合作關係較順，適合約定、和好；自己的需要也要說。
+HOUSE_FX_ZH,1.7,親密感加深，適合談共同財務與信任；別用錢換安全感。
+HOUSE_FX_ZH,1.8,喜歡新鮮的人與文化，適合旅行、學語言；別只看美好的一面。
+HOUSE_FX_ZH,1.9,人緣有助工作，適合拜訪、公關與提案；實力也要拿得出來。
+HOUSE_FX_ZH,1.10,朋友聚會多，適合結識同好、互相介紹；聚會預算先抓好。
+HOUSE_FX_ZH,1.11,享受獨處，適合藝術、靜心；曖昧不明的關係先看清楚。
+HOUSE_FX_ZH,2.0,腦筋轉得快，適合自我介紹、寫作；說之前先想一下。
+HOUSE_FX_ZH,2.1,適合比價、記帳、談價格；簽字前再看一次數字。
+HOUSE_FX_ZH,2.2,溝通與學習效率高，適合寫信、考試、開會；一次處理一件。
+HOUSE_FX_ZH,2.3,家人對話變多，適合討論房屋與家務分工；語氣放軟。
+HOUSE_FX_ZH,2.4,靈感多，適合寫作、教學、陪孩子；玩笑話留意分寸。
+HOUSE_FX_ZH,2.5,適合整理清單、改善流程；別被小細節困住。
+HOUSE_FX_ZH,2.6,適合談條件、協商與諮詢；聽完再回答。
+HOUSE_FX_ZH,2.7,適合研究、查證合約與帳目；猜測的事先求證。
+HOUSE_FX_ZH,2.8,適合申請、進修、規劃行程；文件多留備份。
+HOUSE_FX_ZH,2.9,適合簡報、寫企劃、和主管溝通；重點先講。
+HOUSE_FX_ZH,2.10,團體討論熱絡，適合腦力激盪；群組訊息別照單全收。
+HOUSE_FX_ZH,2.11,想得多說得少，適合寫日記、整理資料；睡前少滑手機。
+HOUSE_FX_ZH,3.0,行動力強，適合開始新事與運動；說話別太衝。
+HOUSE_FX_ZH,3.1,賺錢動力強，適合爭取報酬；避免衝動購物。
+HOUSE_FX_ZH,3.2,說話直接，適合解決拖延的溝通；開車與回訊息都慢一點。
+HOUSE_FX_ZH,3.3,家中事務多，適合修繕、搬動；火氣別帶回家。
+HOUSE_FX_ZH,3.4,熱情與競爭心上升，適合運動、創作；感情別操之過急。
+HOUSE_FX_ZH,3.5,工作量增加，適合一口氣清掉積壓；留意休息，避免過勞。
+HOUSE_FX_ZH,3.6,關係中容易有火花或爭執，適合把問題談開；先降溫再談。
+HOUSE_FX_ZH,3.7,情緒強烈，適合處理債務與難題；別冒不必要的風險。
+HOUSE_FX_ZH,3.8,想衝出去，適合旅行、挑戰新課題；意見不同不必爭輸贏。
+HOUSE_FX_ZH,3.9,事業企圖心強，適合主動出擊；和主管相處留點餘地。
+HOUSE_FX_ZH,3.10,適合帶頭做事、推動團體計畫；尊重不同步調。
+HOUSE_FX_ZH,3.11,力氣容易悶在心裡，適合獨自運動、默默準備；別壓抑怒氣。
+HOUSE_FX_ZH,4.0,自信與機會增加，適合拓展新方向；承諾量力而為。
+HOUSE_FX_ZH,4.1,財務上較有成長機會，適合增加技能與收入來源；花費別跟著放大。
+HOUSE_FX_ZH,4.2,學習與人脈擴大，適合進修、寫作；資訊要篩選。
+HOUSE_FX_ZH,4.3,家庭帶來支持，適合改善居住、團聚；大筆支出先算清楚。
+HOUSE_FX_ZH,4.4,創作與戀愛機會多，適合發展興趣；別靠運氣做決定。
+HOUSE_FX_ZH,4.5,工作機會增加，適合改善健康習慣；別接太多。
+HOUSE_FX_ZH,4.6,容易遇到貴人與合作，適合結盟；條件仍要寫清楚。
+HOUSE_FX_ZH,4.7,較容易得到他人資源，適合談共同財務；借貸要謹慎。
+HOUSE_FX_ZH,4.8,適合進修、出國、拓展信念；目標要能執行。
+HOUSE_FX_ZH,4.9,事業擴展、名聲提升，適合爭取更大舞台；根基要跟上。
+HOUSE_FX_ZH,4.10,朋友圈擴大，適合加入社團、實現願望；慎選投入的時間。
+HOUSE_FX_ZH,4.11,內在成長，適合靜心、助人；幫忙也要有界線。
+HOUSE_FX_ZH,5.0,責任感加重，適合重新整理自己的目標；別對自己太苛刻。
+HOUSE_FX_ZH,5.1,財務要務實，適合存錢、減少負擔；慢慢來會更穩。
+HOUSE_FX_ZH,5.2,思考變得嚴謹，適合扎實學習、寫正式文件；多給彼此時間。
+HOUSE_FX_ZH,5.3,家庭責任增加，適合處理房屋與長輩事務；情緒要有出口。
+HOUSE_FX_ZH,5.4,玩樂變少，適合把興趣練成專長；別忘了放鬆。
+HOUSE_FX_ZH,5.5,工作要求變高，適合建立規律與流程；身體不適就去檢查。
+HOUSE_FX_ZH,5.6,關係接受考驗，適合談長期承諾與分工；問題別拖。
+HOUSE_FX_ZH,5.7,適合清理債務、釐清共同責任；別獨自承受壓力。
+HOUSE_FX_ZH,5.8,學習要下苦功，適合考證照、完成論文；一步一步來。
+HOUSE_FX_ZH,5.9,事業責任重，努力會被檢驗，適合累積長期成果。
+HOUSE_FX_ZH,5.10,朋友變少但更可靠，適合承擔團體職務；選擇重質不重量。
+HOUSE_FX_ZH,5.11,適合結束舊事、整理內心負擔；安排固定的獨處時間。
+HOUSE_FX_ZH,6.0,想改變自己，適合嘗試新風格；大決定多想幾天。
+HOUSE_FX_ZH,6.1,收入或花費容易變動，適合準備預備金；避免冒進。
+HOUSE_FX_ZH,6.2,想法新穎，適合學新工具；行程與設備留備案。
+HOUSE_FX_ZH,6.3,居家或家人情況容易有變，適合彈性安排；先穩住作息。
+HOUSE_FX_ZH,6.4,創意大膽，感情有驚喜，適合做實驗；別為刺激而冒險。
+HOUSE_FX_ZH,6.5,工作方式改變，適合導入新方法；給身體適應時間。
+HOUSE_FX_ZH,6.6,關係需要更多自由，適合重新約定相處方式；別突然切斷。
+HOUSE_FX_ZH,6.7,共同財務可能有意外，適合檢查保障；保持冷靜。
+HOUSE_FX_ZH,6.8,觀念被打開，適合接觸不同文化；旅行保留彈性。
+HOUSE_FX_ZH,6.9,職涯可能轉向，適合嘗試新角色；離開前先想好下一步。
+HOUSE_FX_ZH,6.10,認識不同圈子的人，適合創新合作；保留自己的判斷。
+HOUSE_FX_ZH,6.11,直覺突然變清楚，適合放下舊習慣；睡眠要顧好。
+HOUSE_FX_ZH,7.0,變得敏感、有想像力，適合創作；別失去自己的界線。
+HOUSE_FX_ZH,7.1,金錢觀較模糊，適合重新想清楚什麼有價值；帳目要記清楚。
+HOUSE_FX_ZH,7.2,適合寫詩、音樂與傾聽；重要訊息再確認。
+HOUSE_FX_ZH,7.3,渴望安穩的歸屬，適合療癒家庭關係；別美化過去。
+HOUSE_FX_ZH,7.4,浪漫而有靈感，適合藝術；感情要看清事實。
+HOUSE_FX_ZH,7.5,容易疲累，適合溫和的作息；工作範圍要說清楚。
+HOUSE_FX_ZH,7.6,對伴侶有很多期待，適合體諒；別把對方理想化。
+HOUSE_FX_ZH,7.7,情感界線模糊，適合心靈探索；財務合約請專業人士看。
+HOUSE_FX_ZH,7.8,對信仰與遠方有嚮往，適合靈性旅行；資訊要查證。
+HOUSE_FX_ZH,7.9,理想影響職涯，適合做有意義的工作；目標要具體。
+HOUSE_FX_ZH,7.10,重視共同理想，適合公益；別被團體情緒帶走。
+HOUSE_FX_ZH,7.11,直覺與夢境較多，適合靜心、寫夢；別逃避現實的事。
+HOUSE_FX_ZH,8.0,正在深度改變自己，適合放下舊形象；別用強硬保護自己。
+HOUSE_FX_ZH,8.1,和金錢的關係在改變，適合找出真正的安全感；別過度掌控。
+HOUSE_FX_ZH,8.2,看事情更深入，適合研究與深談；別用言語壓人。
+HOUSE_FX_ZH,8.3,家庭舊模式浮現，適合面對根源問題；慢慢來。
+HOUSE_FX_ZH,8.4,創作與感情都很強烈，適合全心投入；留意占有慾。
+HOUSE_FX_ZH,8.5,工作與生活習慣需要大整理，適合戒掉壞習慣；別逼太緊。
+HOUSE_FX_ZH,8.6,關係中的權力會浮現，適合重建平等；別勉強留住。
+HOUSE_FX_ZH,8.7,深層轉化的時期，適合處理心結與共同資產；需要時找人協助。
+HOUSE_FX_ZH,8.8,信念正在改寫，適合深入研究；尊重不同觀點。
+HOUSE_FX_ZH,8.9,事業方向徹底調整，適合掌握長期影響力；手段要正當。
+HOUSE_FX_ZH,8.10,人際圈重新洗牌，適合離開消耗你的關係；慢慢建立信任。
+HOUSE_FX_ZH,8.11,潛意識在清理，適合心理諮商與獨處；別獨自鑽牛角尖。
+HOUSE_FX_ZH,9.0,情緒直接寫在臉上，適合照顧自己。
+HOUSE_FX_ZH,9.1,在意安全感，適合買日用品、記帳。
+HOUSE_FX_ZH,9.2,想找人說話，適合聯絡朋友、散步。
+HOUSE_FX_ZH,9.3,想待在家，適合下廚、早點休息。
+HOUSE_FX_ZH,9.4,心情較輕鬆，適合玩樂、陪孩子。
+HOUSE_FX_ZH,9.5,適合整理環境、清掉小事。
+HOUSE_FX_ZH,9.6,在意別人的感受，適合好好相處。
+HOUSE_FX_ZH,9.7,情緒較深，適合獨處或和信任的人談。
+HOUSE_FX_ZH,9.8,想出去透氣，適合看書、規劃旅行。
+HOUSE_FX_ZH,9.9,工作情緒容易被看見，適合專心做好一件事。
+HOUSE_FX_ZH,9.10,想和朋友在一起，適合聚會。
+HOUSE_FX_ZH,9.11,需要安靜，適合睡飽、少安排行程。
+HOUSE_FX_EN,0.0,"You stand out; share ideas and start fresh, but leave room for others."
+HOUSE_FX_EN,0.1,"Focus shifts to income and spending; take stock, and don't spend to prove yourself."
+HOUSE_FX_EN,0.2,"More messages and errands; pitch and learn, but don't rush to conclusions."
+HOUSE_FX_EN,0.3,"Home comes first; tidy up, be with family and recharge."
+HOUSE_FX_EN,0.4,"You want to play and create; date or show your work, without chasing applause."
+HOUSE_FX_EN,0.5,"Daily tasks matter; fix routines and sleep, and don't carry everything alone."
+HOUSE_FX_EN,0.6,"One-to-one ties are in focus; negotiate, speak clearly and listen."
+HOUSE_FX_EN,0.7,"Shared money and deeper feelings surface; handle insurance or tax, and keep boundaries clear."
+HOUSE_FX_EN,0.8,"Your view widens; study, travel, plan, and put dates on it."
+HOUSE_FX_EN,0.9,"Your work is visible; present results, seek chances and stay consistent."
+HOUSE_FX_EN,0.10,"Friends and groups energize you; join in, without forcing yourself to fit."
+HOUSE_FX_EN,0.11,"You need quiet; wrap up, rest and reflect before going public."
+HOUSE_FX_EN,1.0,"Your charm rises; refresh your look and meet people, without only pleasing."
+HOUSE_FX_EN,1.1,"You enjoy money and beauty; buy something useful, with a limit set first."
+HOUSE_FX_EN,1.2,"Your words soften; thank, reconcile or take a short trip, but don't overpromise."
+HOUSE_FX_EN,1.3,"Home feels warmer; decorate or host, and go easy on old issues."
+HOUSE_FX_EN,1.4,"Romance and creativity flow; date or see art, and watch the cost."
+HOUSE_FX_EN,1.5,"Coworkers are easier; brighten your workspace, without putting things off."
+HOUSE_FX_EN,1.6,"Partnerships smooth out; make agreements or make up, and voice your needs too."
+HOUSE_FX_EN,1.7,"Closeness deepens; talk trust and shared money, and don't buy security."
+HOUSE_FX_EN,1.8,"New people and cultures appeal; travel or learn a language, with eyes open."
+HOUSE_FX_EN,1.9,"Goodwill helps your career; network and pitch, backed by substance."
+HOUSE_FX_EN,1.10,"More gatherings; meet like-minded people, and set a budget."
+HOUSE_FX_EN,1.11,"Solitude feels good; enjoy art and calm, and see unclear ties clearly."
+HOUSE_FX_EN,2.0,"Your mind is quick; write and introduce yourself, and pause before speaking."
+HOUSE_FX_EN,2.1,"Compare prices, budget and negotiate; recheck numbers before signing."
+HOUSE_FX_EN,2.2,"Communication and study go well; write, test and meet, one thing at a time."
+HOUSE_FX_EN,2.3,More family talk; discuss housing and chores in a gentle tone.
+HOUSE_FX_EN,2.4,"Ideas flow; write, teach and play, and mind your jokes."
+HOUSE_FX_EN,2.5,Sort lists and improve workflow; don't get stuck in details.
+HOUSE_FX_EN,2.6,"Good for terms, talks and advice; listen fully before you reply."
+HOUSE_FX_EN,2.7,"Research, and check contracts and accounts; verify what you only suspect."
+HOUSE_FX_EN,2.8,"Apply, study and plan trips; keep backup copies."
+HOUSE_FX_EN,2.9,"Present, plan and talk to your boss; lead with the key point."
+HOUSE_FX_EN,2.10,"Group talk is lively; brainstorm, but don't believe every message."
+HOUSE_FX_EN,2.11,"You think more than you say; journal, sort files and put the phone down at night."
+HOUSE_FX_EN,3.0,"High drive; start something and exercise, but soften your tone."
+HOUSE_FX_EN,3.1,Strong urge to earn; ask for fair pay and avoid impulse buys.
+HOUSE_FX_EN,3.2,"You speak directly; settle delayed talks, and slow down on the road and in replies."
+HOUSE_FX_EN,3.3,"Busy at home; repair and rearrange, and leave your temper outside."
+HOUSE_FX_EN,3.4,"Passion and rivalry rise; play sports or create, and don't rush love."
+HOUSE_FX_EN,3.5,Workload grows; clear the backlog and rest enough.
+HOUSE_FX_EN,3.6,Sparks or friction in partnerships; talk it out after cooling down.
+HOUSE_FX_EN,3.7,"Intense feelings; tackle debts and hard issues, without needless risk."
+HOUSE_FX_EN,3.8,"You want adventure; travel or take on a new topic, and skip the need to win."
+HOUSE_FX_EN,3.9,"Career ambition peaks; take initiative, and leave room with your boss."
+HOUSE_FX_EN,3.10,Lead a group project; respect other people's pace.
+HOUSE_FX_EN,3.11,"Energy turns inward; exercise alone, prepare quietly and don't bottle up anger."
+HOUSE_FX_EN,4.0,"Confidence and chances grow; branch out, and promise only what you can do."
+HOUSE_FX_EN,4.1,"Room to grow financially; build skills and income, and keep spending in check."
+HOUSE_FX_EN,4.2,"Learning and contacts expand; study and write, and filter information."
+HOUSE_FX_EN,4.3,"Family supports you; improve your home, and calculate big costs first."
+HOUSE_FX_EN,4.4,"More creative and romantic chances; grow a hobby, and don't decide by luck."
+HOUSE_FX_EN,4.5,"More work chances; build healthy habits, and don't take on too much."
+HOUSE_FX_EN,4.6,"Helpful partners appear; team up, and still write the terms down."
+HOUSE_FX_EN,4.7,Others' resources open up; discuss shared finances and be careful with loans.
+HOUSE_FX_EN,4.8,"Great for study, travel and beliefs; keep goals doable."
+HOUSE_FX_EN,4.9,Career and reputation grow; aim higher and strengthen the base.
+HOUSE_FX_EN,4.10,"Your circle widens; join groups, and choose where your time goes."
+HOUSE_FX_EN,4.11,"Inner growth; meditate and help others, with boundaries."
+HOUSE_FX_EN,5.0,"More responsibility; restructure your goals, and be kind to yourself."
+HOUSE_FX_EN,5.1,"Be practical with money; save and cut burdens, slow and steady."
+HOUSE_FX_EN,5.2,"Thinking gets rigorous; study deeply, write formal papers and allow time."
+HOUSE_FX_EN,5.3,"Family duties grow; handle property and elders, and find an outlet."
+HOUSE_FX_EN,5.4,"Less play; turn a hobby into a skill, and remember to relax."
+HOUSE_FX_EN,5.5,"Work demands more; build routines, and see a doctor if unwell."
+HOUSE_FX_EN,5.6,"Ties are tested; discuss commitment and roles, and don't delay issues."
+HOUSE_FX_EN,5.7,Clear debts and shared duties; don't carry the pressure alone.
+HOUSE_FX_EN,5.8,"Study takes effort; earn a certificate or finish a paper, step by step."
+HOUSE_FX_EN,5.9,"Heavy career duty; effort is examined, so build lasting results."
+HOUSE_FX_EN,5.10,Fewer but truer friends; take a role in a group and choose quality.
+HOUSE_FX_EN,5.11,Close old matters and lighten inner loads; schedule time alone.
+HOUSE_FX_EN,6.0,"You want change; try a new style, and sleep on big decisions."
+HOUSE_FX_EN,6.1,Money may fluctuate; build a cushion and avoid rash moves.
+HOUSE_FX_EN,6.2,"Fresh ideas; learn new tools, and have a backup for plans and devices."
+HOUSE_FX_EN,6.3,Home may shift; stay flexible and keep routines steady.
+HOUSE_FX_EN,6.4,"Bold ideas and romantic surprises; experiment, not just for thrills."
+HOUSE_FX_EN,6.5,Work methods change; adopt new ones and let your body adjust.
+HOUSE_FX_EN,6.6,"Relationships need space; renegotiate, and don't cut ties suddenly."
+HOUSE_FX_EN,6.7,Shared finances may surprise you; review coverage and stay calm.
+HOUSE_FX_EN,6.8,Your views open; explore other cultures and keep travel flexible.
+HOUSE_FX_EN,6.9,"Career may turn; try a new role, and plan before you leave."
+HOUSE_FX_EN,6.10,"You meet new circles; co-create, and keep your own judgment."
+HOUSE_FX_EN,6.11,Sudden insights; drop old habits and protect your sleep.
+HOUSE_FX_EN,7.0,"Sensitive and imaginative; create, and keep your boundaries."
+HOUSE_FX_EN,7.1,Money feels vague; rethink what matters and keep clear records.
+HOUSE_FX_EN,7.2,"Good for poetry, music and listening; confirm key messages."
+HOUSE_FX_EN,7.3,"You long to belong; heal family ties, without idealizing the past."
+HOUSE_FX_EN,7.4,"Romantic and inspired; make art, and see love as it is."
+HOUSE_FX_EN,7.5,You tire easily; keep gentle routines and define your tasks.
+HOUSE_FX_EN,7.6,"High hopes for a partner; be kind, and don't idealize."
+HOUSE_FX_EN,7.7,"Blurry emotional lines; explore inwardly, and have a professional read contracts."
+HOUSE_FX_EN,7.8,"Faith and far places call; travel with meaning, and check facts."
+HOUSE_FX_EN,7.9,Ideals shape your career; choose meaningful work with concrete goals.
+HOUSE_FX_EN,7.10,"Shared ideals matter; volunteer, without being swept away."
+HOUSE_FX_EN,7.11,"Dreams and intuition grow; meditate and record them, and face real tasks."
+HOUSE_FX_EN,8.0,"Deep self-change; let go of an old image, without turning hard."
+HOUSE_FX_EN,8.1,"Your tie to money is changing; find real security, without over-control."
+HOUSE_FX_EN,8.2,"You see deeper; research and talk honestly, without overpowering others."
+HOUSE_FX_EN,8.3,"Old family patterns surface; face the roots, slowly."
+HOUSE_FX_EN,8.4,"Intense creativity and love; commit fully, and watch possessiveness."
+HOUSE_FX_EN,8.5,"Habits need an overhaul; quit a bad one, without pushing too hard."
+HOUSE_FX_EN,8.6,"Power issues surface; rebuild equality, and don't force it to last."
+HOUSE_FX_EN,8.7,"A time of deep change; work through old wounds and shared assets, with help if needed."
+HOUSE_FX_EN,8.8,Beliefs are being rewritten; study deeply and respect other views.
+HOUSE_FX_EN,8.9,"Career direction transforms; build lasting influence, fairly."
+HOUSE_FX_EN,8.10,Your circle reshuffles; leave draining ties and build trust slowly.
+HOUSE_FX_EN,8.11,"The subconscious clears out; counseling and solitude help, so don't spiral alone."
+HOUSE_FX_EN,9.0,Feelings show on your face; take care of yourself.
+HOUSE_FX_EN,9.1,You want security; buy basics and log spending.
+HOUSE_FX_EN,9.2,You want to talk; call a friend or take a walk.
+HOUSE_FX_EN,9.3,You want to stay in; cook and rest early.
+HOUSE_FX_EN,9.4,Your mood lightens; play and spend time with kids.
+HOUSE_FX_EN,9.5,Tidy up and clear small tasks.
+HOUSE_FX_EN,9.6,You sense others' feelings; enjoy company.
+HOUSE_FX_EN,9.7,Feelings run deep; be alone or talk with someone you trust.
+HOUSE_FX_EN,9.8,You want air; read or plan a trip.
+HOUSE_FX_EN,9.9,Your mood shows at work; do one thing well.
+HOUSE_FX_EN,9.10,You want your friends; get together.
+HOUSE_FX_EN,9.11,You need quiet; sleep well and keep the day light.
+SKY_DO_ZH,0.0,主動開口
+SKY_DO_ZH,0.1,逞強
+SKY_DO_ZH,0.2,先聽對方說
+SKY_DO_ZH,0.3,硬要爭對錯
+SKY_DO_ZH,1.0,聚會、道謝
+SKY_DO_ZH,1.1,花費過頭
+SKY_DO_ZH,1.2,訂好預算
+SKY_DO_ZH,1.3,討好每個人
+SKY_DO_ZH,2.0,簽約、開會
+SKY_DO_ZH,2.1,話說太滿
+SKY_DO_ZH,2.2,再確認一次
+SKY_DO_ZH,2.3,急著回覆
+SKY_DO_ZH,3.0,清掉積壓的事
+SKY_DO_ZH,3.1,一次做太多
+SKY_DO_ZH,3.2,運動、降溫
+SKY_DO_ZH,3.3,爭執、趕時間
+SKY_DO_ZH,4.0,學習、規劃旅行
+SKY_DO_ZH,4.1,承諾太多
+SKY_DO_ZH,4.2,先算時間成本
+SKY_DO_ZH,4.3,衝動加碼
+SKY_DO_ZH,5.0,整理財務
+SKY_DO_ZH,5.1,對自己太嚴
+SKY_DO_ZH,5.2,先做一件要事
+SKY_DO_ZH,5.3,硬撐
+SKY_DO_ZH,6.0,試新方法
+SKY_DO_ZH,6.1,說改就改
+SKY_DO_ZH,6.2,預留備案
+SKY_DO_ZH,6.3,臨時大決定
+SKY_DO_ZH,7.0,創作、休息
+SKY_DO_ZH,7.1,想得太美
+SKY_DO_ZH,7.2,查證事實
+SKY_DO_ZH,7.3,含糊答應
+SKY_DO_ZH,8.0,深入研究
+SKY_DO_ZH,8.1,鑽牛角尖
+SKY_DO_ZH,8.2,給彼此空間
+SKY_DO_ZH,8.3,硬碰硬
+SKY_DO_EN,0.0,Speak up
+SKY_DO_EN,0.1,Showing off
+SKY_DO_EN,0.2,Listen first
+SKY_DO_EN,0.3,Needing to be right
+SKY_DO_EN,1.0,"Meet, say thanks"
+SKY_DO_EN,1.1,Overspending
+SKY_DO_EN,1.2,Set a budget
+SKY_DO_EN,1.3,Pleasing everyone
+SKY_DO_EN,2.0,"Sign, meet"
+SKY_DO_EN,2.1,Overstating
+SKY_DO_EN,2.2,Double-check
+SKY_DO_EN,2.3,Rushed replies
+SKY_DO_EN,3.0,Clear backlog
+SKY_DO_EN,3.1,Doing too much
+SKY_DO_EN,3.2,"Exercise, cool down"
+SKY_DO_EN,3.3,"Arguments, hurry"
+SKY_DO_EN,4.0,"Learn, plan travel"
+SKY_DO_EN,4.1,Overpromising
+SKY_DO_EN,4.2,Count the cost
+SKY_DO_EN,4.3,Impulsive bets
+SKY_DO_EN,5.0,Sort finances
+SKY_DO_EN,5.1,Being harsh on yourself
+SKY_DO_EN,5.2,Do one key task
+SKY_DO_EN,5.3,Pushing through
+SKY_DO_EN,6.0,Try a new way
+SKY_DO_EN,6.1,Changing on a whim
+SKY_DO_EN,6.2,Keep a backup
+SKY_DO_EN,6.3,Sudden big moves
+SKY_DO_EN,7.0,"Create, rest"
+SKY_DO_EN,7.1,Wishful thinking
+SKY_DO_EN,7.2,Check facts
+SKY_DO_EN,7.3,Vague promises
+SKY_DO_EN,8.0,Research deeply
+SKY_DO_EN,8.1,Obsessing
+SKY_DO_EN,8.2,Give space
+SKY_DO_EN,8.3,Power struggles
+SKY_EV_ZH,0.0,許願、寫下目標
+SKY_EV_ZH,0.1,急著看結果
+SKY_EV_ZH,1.0,調整做法
+SKY_EV_ZH,1.1,半途而廢
+SKY_EV_ZH,2.0,收尾、檢視成果
+SKY_EV_ZH,2.1,情緒化決定
+SKY_EV_ZH,3.0,整理、放下
+SKY_EV_ZH,3.1,開太多新頭
+SKY_EV_ZH,4.0,回顧、修正
+SKY_EV_ZH,4.1,倉促開始新計畫
+SKY_EV_ZH,5.0,慢慢往前推
+SKY_EV_ZH,5.1,一次補完所有進度
+SKY_EV_ZH,6.0,調整步調
+SKY_EV_ZH,6.1,照舊硬做
+SKY_EV_ZH,7.0,照原訂步調
+SKY_EV_ZH,7.1,沒事找事
+SKY_EV_EN,0.0,Set intentions
+SKY_EV_EN,0.1,Expecting results now
+SKY_EV_EN,1.0,Adjust your approach
+SKY_EV_EN,1.1,Quitting halfway
+SKY_EV_EN,2.0,"Finish, review"
+SKY_EV_EN,2.1,Emotional decisions
+SKY_EV_EN,3.0,"Tidy, let go"
+SKY_EV_EN,3.1,Starting too much
+SKY_EV_EN,4.0,"Review, revise"
+SKY_EV_EN,4.1,Rushing new plans
+SKY_EV_EN,5.0,Move ahead slowly
+SKY_EV_EN,5.1,Catching up all at once
+SKY_EV_EN,6.0,Adjust your pace
+SKY_EV_EN,6.1,Forcing old habits
+SKY_EV_EN,7.0,Keep your pace
+SKY_EV_EN,7.1,Making busywork

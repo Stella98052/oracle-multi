@@ -1,0 +1,16 @@
+planet,aspect,points,note
+Sun,0,1,太陽在此宮
+Venus,0,1,吉星在此宮
+Venus,60,0.5,吉星六分相
+Venus,120,1,吉星三分相
+Jupiter,0,2,吉星在此宮
+Jupiter,60,0.5,吉星六分相
+Jupiter,120,1,吉星三分相
+Mercury,0,0.5,水星順行在此宮
+Mercury,0R,-1,水星逆行在此宮
+Mars,0,-1,凶星在此宮
+Mars,90,-0.5,凶星四分相
+Mars,180,-1,凶星對分相
+Saturn,0,-1,凶星在此宮
+Saturn,90,-0.5,凶星四分相
+Saturn,180,-1,凶星對分相
