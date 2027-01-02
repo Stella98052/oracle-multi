@@ -1,0 +1,9 @@
+﻿topic_id,name_zh,name_en,houses,bazi,reason,source_id
+0,自己與朋友,Self and friends,0 10,god:0 1,第 1、11 宮；比肩、劫財指同輩,RULE
+1,金錢,Money,1 7,god:4 5,第 2、8 宮；偏財、正財指財物,RULE
+2,表達與創作,Expression,2 4,god:2 3,第 3、5 宮；食神、傷官指才華與表達,RULE
+3,工作與責任,Work and duty,5 9,god:6 7,第 6、10 宮；七殺、正官指壓力與職責,RULE
+4,進修與支持,Study and support,8,god:8 9,第 9 宮；偏印、正印指學習與庇護,RULE
+5,伴侶與合作,Partnership,6,day,第 7 宮；日支通行視為伴侶的位置,RULE
+6,家庭,Home,3,,第 4 宮；第一版八字沒有可用的依據,RULE
+7,休息與內心,Rest and inner life,11,,第 12 宮；第一版八字沒有可用的依據,RULE

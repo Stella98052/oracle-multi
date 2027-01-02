@@ -216,6 +216,11 @@ def main():
     CREATE TABLE tag(code TEXT PRIMARY KEY, name_zh TEXT, name_en TEXT, kind TEXT);
     CREATE TABLE setting(key TEXT PRIMARY KEY, value TEXT, note TEXT);
     CREATE TABLE interpretation(combo_key TEXT, lang TEXT, content_type TEXT, summary TEXT, advice TEXT, tags TEXT, source_id TEXT, version INT, PRIMARY KEY(combo_key, lang, content_type));
+    CREATE TABLE heavenly_stem(stem_id INT PRIMARY KEY, name_zh TEXT, name_en TEXT, element_id INT, yang INT);
+    CREATE TABLE earthly_branch(branch_id INT PRIMARY KEY, name_zh TEXT, name_en TEXT, element_id INT, hidden_stems TEXT, animal_zh TEXT, animal_en TEXT);
+    CREATE TABLE bazi_relation(kind TEXT, name_zh TEXT, name_en TEXT, direction INT, a INT, b INT, source_id TEXT, PRIMARY KEY(kind, a, b));
+    CREATE TABLE ten_god(god_id INT PRIMARY KEY, name_zh TEXT, direction INT, reason TEXT, source_id TEXT);
+    CREATE TABLE cross_topic(topic_id INT PRIMARY KEY, name_zh TEXT, name_en TEXT, houses TEXT, bazi TEXT, reason TEXT, source_id TEXT);
     CREATE TABLE text_item(tbl TEXT, path TEXT, value TEXT, PRIMARY KEY(tbl, path));
     ''')
     head = open(os.path.join(RAW, 'jpl/Sun.txt'), encoding='utf-8').read(3000)
@@ -232,6 +237,12 @@ def main():
         ('RULE', 'oracle-multi 自訂規則', 'https://github.com/Stella98052/oracle-multi', '2027', '2027-01-01', 'data/seed/score_rule.csv', '不是官方資料'),
         ('TEXT', 'oracle-multi 解讀文字', 'https://github.com/Stella98052/oracle-multi', '2027', '2027-01-01', 'data/seed/text_item.csv', '原 index.html 文字，加上每日天象文字'),
         ('NTEXT', 'oracle-multi 解讀文字（行星 × 星座／宮位／相位）', 'https://github.com/Stella98052/oracle-multi', '1', '2027-01-02', 'data/seed/interpretation.csv', '本案自寫的占星解讀，不是官方資料'),
+        ('HKO', '香港天文台', 'https://www.hko.gov.hk/tc/gts/astronomy/Solar_Term.htm', '2026–2028 節氣時刻；公曆與農曆對照表', '2027-01-02', 'data/raw/bazi/', '八字節氣，只用來核對'),
+        ('NAOJ', '日本國立天文台 暦計算室', 'https://eco.mtk.nao.ac.jp/cgi-bin/koyomi/caldb.cgi', '日本の暦日データベース ver.1.2a', '2027-01-02', 'data/raw/bazi/', '日干支，只用來核對'),
+        ('BZREF', '天干地支通行對照', 'https://eco.mtk.nao.ac.jp/koyomi/wiki/B4B3BBD9.html', '暦Wiki 2022-07-25', '2027-01-02', 'data/raw/bazi/nao_kanshi.html', '月干支表見暦Wiki；五行與藏干為命理通行版本，不是官方資料'),
+        ('ZHW_BRANCH', '維基百科 地支', 'https://zh.wikipedia.org/wiki/地支', 'revid 94685149', '2027-01-02', 'data/raw/reference/zhwiki_地支.json', '六合、三合、沖、刑、害；CC BY-SA；命理通行說法'),
+        ('ZHW_STEM', '維基百科 天干', 'https://zh.wikipedia.org/wiki/天干', 'revid 94918284', '2027-01-02', 'data/raw/reference/zhwiki_天干.json', '天干化合、相沖；CC BY-SA；命理通行說法'),
+        ('GJTS625', '欽定古今圖書集成 藝術典 第625卷（維基文庫）', 'https://zh.wikisource.org/wiki/欽定古今圖書集成/博物彙編/藝術典/第625卷', 'revid 1942588', '2027-01-02', 'data/raw/reference/zhwikisource_圖書集成_藝術典_625_text.json', '官印財食為吉、煞傷梟敗為凶；古籍說法，不是科學結論'),
         ('REF', 'Wikipedia（占星慣例參考）', 'https://en.wikipedia.org/wiki/Astrological_sign', 'revid 1368239448、1392965519、1386430854、1361119177', '2027-01-02', 'data/raw/reference/', '星座、相位、宮位、守護星四頁；CC BY-SA；只用來核對屬性')])
     db.executemany('INSERT INTO data_dictionary VALUES(?,?,?,?,?,?)', [
         tuple(r.values()) for r in csv.DictReader(open(os.path.join(OUT, 'seed/data_dictionary.csv'), encoding='utf-8-sig'))])
@@ -365,6 +376,23 @@ def main():
             raise ValueError(f"文字表順序不連續：{r['table']} {r['path']}")
         node.append(r['value'])
     chart = chart_tables(db, text)
+    # 八字對照表：天干 [中, 英, 五行, 陽]；地支 [中, 英, 五行, 藏干編號, 生肖中, 生肖英]
+    sb = [list(csv.reader(open(os.path.join(OUT, 'seed', f + '.csv'), encoding='utf-8-sig')))[1:] for f in ('heavenly_stem', 'earthly_branch')]
+    db.executemany('INSERT INTO heavenly_stem VALUES(?,?,?,?,?)', sb[0])
+    db.executemany('INSERT INTO earthly_branch VALUES(?,?,?,?,?,?,?)', sb[1])
+    names = ''.join(r[1] for r in sb[0])
+    chart['bz'] = {'st': [[r[1], r[2], int(r[3]), int(r[4])] for r in sb[0]], 'br': [[r[1], r[2], int(r[3]), [names.index(c) for c in r[4]], r[5], r[6]] for r in sb[1]]}
+    # 八字擴充：合沖刑害、十神方向、與星盤的主題對照
+    bx = [list(csv.reader(open(os.path.join(OUT, 'seed', f + '.csv'), encoding='utf-8-sig')))[1:] for f in ('bazi_relation', 'ten_god', 'cross_topic')]
+    for t, rows in zip(('bazi_relation', 'ten_god', 'cross_topic'), bx):
+        db.executemany(f"INSERT INTO {t} VALUES({','.join('?' * len(rows[0]))})", rows)
+    if db.execute("SELECT COUNT(*) FROM (SELECT source_id FROM bazi_relation UNION SELECT source_id FROM ten_god UNION SELECT source_id FROM cross_topic) WHERE source_id NOT IN (SELECT source_id FROM source)").fetchone()[0]:
+        raise ValueError('八字表有未登記的來源')
+    kinds = list(dict.fromkeys(r[0] for r in bx[0]))
+    chart['bz'].update(rk=[next([k, r[1], r[2], int(r[3])] for r in bx[0] if r[0] == k) for k in kinds], rel=[[kinds.index(r[0]), int(r[4]), int(r[5])] for r in bx[0]],
+                       tp=[[r[1], r[2], [int(x) for x in r[3].split()], [int(x) for x in r[4][4:].split()] if r[4].startswith('god:') else r[4]] for r in bx[2]],
+                       band=float(db.execute("SELECT value FROM setting WHERE key='cross_band'").fetchone()[0]),
+                       ver=int(db.execute("SELECT value FROM setting WHERE key='rule_version'").fetchone()[0]))
     db.commit()
     if db.execute('PRAGMA integrity_check').fetchone()[0] != 'ok':
         raise RuntimeError('資料庫檢查不通過')

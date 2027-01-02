@@ -1,0 +1,13 @@
+﻿branch_id,name_zh,name_en,element_id,hidden_stems,animal_zh,animal_en
+0,子,Zi,4,癸,鼠,Rat
+1,丑,Chou,2,己癸辛,牛,Ox
+2,寅,Yin,0,甲丙戊,虎,Tiger
+3,卯,Mao,0,乙,兔,Rabbit
+4,辰,Chen,2,戊乙癸,龍,Dragon
+5,巳,Si,1,丙庚戊,蛇,Snake
+6,午,Wu,1,丁己,馬,Horse
+7,未,Wei,2,己丁乙,羊,Goat
+8,申,Shen,3,庚壬戊,猴,Monkey
+9,酉,You,3,辛,雞,Rooster
+10,戌,Xu,2,戊辛丁,狗,Dog
+11,亥,Hai,4,壬甲,豬,Pig

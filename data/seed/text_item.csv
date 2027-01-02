@@ -647,3 +647,185 @@ TN_HARD_EN,5,Your {x}: pressure and limits; do one thing at a time and ask for h
 TN_HARD_EN,6,Your {x}: sudden changes; stay flexible and avoid snap decisions.
 TN_HARD_EN,7,Your {x}: confusion or idealizing; verify contracts and promises.
 TN_HARD_EN,8,"Your {x}: a tug of war; don’t force it, and keep your limits."
+BZ_DAY_ZH,0,像大樹：正直、有主見，慢慢長高；適合設長期目標，也練習彎一下。
+BZ_DAY_ZH,1,像花草藤蔓：柔軟、會借力，適應力好；適合找對環境與夥伴，別太在意別人眼光。
+BZ_DAY_ZH,2,像太陽：熱情、直接，願意照亮別人；適合站出來帶動氣氛，也記得留體力。
+BZ_DAY_ZH,3,像燭火：細膩、體貼，看得見別人的需要；適合深入做一件事，別悶著不說。
+BZ_DAY_ZH,4,像高山：穩重、守信，讓人放心；適合擔責任，也試著早一點改變。
+BZ_DAY_ZH,5,像田土：包容、務實，懂得照顧；適合培養人與事，別把所有事攬在身上。
+BZ_DAY_ZH,6,像鋼鐵：果斷、重義氣，做事俐落；適合解決難題，說話可以放軟一點。
+BZ_DAY_ZH,7,像珠寶：講究、敏銳，重視品質；適合做精緻的事，別對自己太挑剔。
+BZ_DAY_ZH,8,像江海：靈活、眼界廣，點子流動快；適合開拓與連結，記得收尾。
+BZ_DAY_ZH,9,像雨露：安靜、直覺強，懂得滋養；適合研究與陪伴，別想太多而不動。
+BZ_DAY_EN,0,"Like a tall tree: upright and sure of yourself, growing slowly. Set long-term goals and practise being a little more flexible."
+BZ_DAY_EN,1,Like vines and flowers: flexible and good at finding support. Choose the right setting and people; worry less about opinions.
+BZ_DAY_EN,2,"Like the sun: warm, direct and generous. Step forward and lift the mood, and save some energy for yourself."
+BZ_DAY_EN,3,"Like candlelight: subtle, caring and quick to see needs. Go deep into one thing, and say what you feel."
+BZ_DAY_EN,4,Like a mountain: steady and true to your word. You carry responsibility well; try changing a little sooner.
+BZ_DAY_EN,5,"Like garden soil: accepting, practical and caring. Help people and projects grow without taking on everything."
+BZ_DAY_EN,6,"Like steel: decisive, loyal and quick to act. You solve hard problems; soften your words a little."
+BZ_DAY_EN,7,"Like a jewel: precise, perceptive and quality-minded. Do refined work, and be less hard on yourself."
+BZ_DAY_EN,8,"Like a great river: flexible, broad-minded and full of ideas. Explore and connect, and remember to finish."
+BZ_DAY_EN,9,"Like dew and rain: quiet, intuitive and nourishing. Good at research and support; don’t overthink and stall."
+BZ_GOD_ZH,0,比肩
+BZ_GOD_ZH,1,劫財
+BZ_GOD_ZH,2,食神
+BZ_GOD_ZH,3,傷官
+BZ_GOD_ZH,4,偏財
+BZ_GOD_ZH,5,正財
+BZ_GOD_ZH,6,七殺
+BZ_GOD_ZH,7,正官
+BZ_GOD_ZH,8,偏印
+BZ_GOD_ZH,9,正印
+BZ_GOD_EN,0,Peer
+BZ_GOD_EN,1,Rival
+BZ_GOD_EN,2,Talent
+BZ_GOD_EN,3,Voice
+BZ_GOD_EN,4,Indirect Wealth
+BZ_GOD_EN,5,Direct Wealth
+BZ_GOD_EN,6,Trial
+BZ_GOD_EN,7,Duty
+BZ_GOD_EN,8,Insight
+BZ_GOD_EN,9,Support
+BZ_YEAR_ZH,0,和同伴並肩、靠自己站穩的一年；適合獨立做決定，合作先講好分工。
+BZ_YEAR_ZH,1,人際往來多、花費也容易變多的一年；適合組隊，錢的事先寫清楚。
+BZ_YEAR_ZH,2,放慢腳步、享受創作的一年；適合學才藝、顧好作息。
+BZ_YEAR_ZH,3,想表達、想突破的一年；適合創作、教學與提案，說話留一點餘地。
+BZ_YEAR_ZH,4,適合留意外來機會的一年；可以拓展人脈或副業，先算好能承受多少風險。
+BZ_YEAR_ZH,5,踏實累積的一年；適合理財、整理收支，把小事做完。
+BZ_YEAR_ZH,6,壓力與挑戰較明顯的一年；適合一次攻一個難題，留時間休息。
+BZ_YEAR_ZH,7,責任與規矩變多的一年；適合考證照、建立制度，爭取信任。
+BZ_YEAR_ZH,8,往內研究的一年；適合鑽研專業、獨處充電，別和大家斷了聯絡。
+BZ_YEAR_ZH,9,適合尋求支持、投入學習的一年；可以進修、向前輩請教，也要動手實踐。
+BZ_YEAR_EN,0,"A year to stand on your own feet alongside peers. Decide for yourself, and agree on roles before teaming up."
+BZ_YEAR_EN,1,"A social year in which spending can grow too. Build teams, and put money matters in writing."
+BZ_YEAR_EN,2,"A year to enjoy, make things and take your time. Learn a craft and keep good routines."
+BZ_YEAR_EN,3,"A year to express yourself and break new ground. Create, teach and pitch; leave some room in what you say."
+BZ_YEAR_EN,4,"A year to explore new opportunities. Expand your network or consider a side project, and first assess how much risk you can take."
+BZ_YEAR_EN,5,"A year of steady building. Manage money, track spending and finish the small things."
+BZ_YEAR_EN,6,A year with clearer pressure and challenge. Tackle one hard thing at a time and make room for rest.
+BZ_YEAR_EN,7,"A year of duty and structure. Earn a certificate, set up systems and build trust."
+BZ_YEAR_EN,8,"A year of inward study. Deepen a skill and recharge alone, without losing touch."
+BZ_YEAR_EN,9,"A year to seek support and learn. Explore further study, ask mentors for advice and put what you learn into practice."
+BZ_ELEM_ZH,0,木
+BZ_ELEM_ZH,1,火
+BZ_ELEM_ZH,2,土
+BZ_ELEM_ZH,3,金
+BZ_ELEM_ZH,4,水
+BZ_ELEM_EN,0,Wood
+BZ_ELEM_EN,1,Fire
+BZ_ELEM_EN,2,Earth
+BZ_ELEM_EN,3,Metal
+BZ_ELEM_EN,4,Water
+BZ_MANY_ZH,0,成長與計畫的力量強；先選一個方向，別同時開太多頭。
+BZ_MANY_ZH,1,熱情與行動的力量強；記得停下來休息、把話放慢。
+BZ_MANY_ZH,2,穩定與承擔的力量強；每週試一件新事，別太固定。
+BZ_MANY_ZH,3,決斷與標準的力量強；對人對己都放寬一點。
+BZ_MANY_ZH,4,思考與變通的力量強；想好就動手，別一直想。
+BZ_MANY_EN,0,Growth and planning are strong; choose one direction at a time.
+BZ_MANY_EN,1,"Passion and action are strong; pause, rest and slow your words."
+BZ_MANY_EN,2,Stability and duty are strong; try one new thing a week.
+BZ_MANY_EN,3,You tend to be decisive and set high standards. Go a little easier on yourself and others.
+BZ_MANY_EN,4,"Thought and adaptability are strong; once you know, act."
+BZ_NONE_ZH,0,可以多接觸樹木、訂小計畫。
+BZ_NONE_ZH,1,可以多曬太陽、主動說出想法。
+BZ_NONE_ZH,2,可以固定作息、把一件事做完。
+BZ_NONE_ZH,3,可以練習取捨、把東西整理乾淨。
+BZ_NONE_ZH,4,可以多安靜閱讀、給自己留白。
+BZ_NONE_EN,0,spend time among trees and make small plans
+BZ_NONE_EN,1,get some sun and speak up
+BZ_NONE_EN,2,keep a routine and finish one thing
+BZ_NONE_EN,3,practise choosing and tidy up
+BZ_NONE_EN,4,read quietly and leave some time to yourself
+BZ_REL_ZH,0,容易談得攏、有人幫忙；答應前仍看清條件。
+BZ_REL_ZH,1,同屬一組三合，可以留意合作的機會；只有兩支，不算完整三合。
+BZ_REL_ZH,2,容易有變動、要重新安排；重要決定多留時間。
+BZ_REL_ZH,3,容易較勁或卡住；先把規則講清楚。
+BZ_REL_ZH,4,容易有小誤會；多確認一次。
+BZ_REL_ZH,5,容易被吸引、有合作機會；先看清條件。
+BZ_REL_ZH,6,想法容易相反；先聽完再決定。
+BZ_REL_EN,0,Easier agreement and help; still read the terms before you say yes.
+BZ_REL_EN,1,Same trine group; look for chances to cooperate. Two branches alone do not make a full trine.
+BZ_REL_EN,2,Change and rearranging are likely; give big decisions more time.
+BZ_REL_EN,3,Rivalry or getting stuck; agree on the rules first.
+BZ_REL_EN,4,Small misunderstandings; check once more.
+BZ_REL_EN,5,Attraction and openings to cooperate; look at the terms first.
+BZ_REL_EN,6,Views may oppose; hear people out before deciding.
+BZ_PIL_ZH,0,年柱（長輩與成長環境）
+BZ_PIL_ZH,1,月柱（工作與同事）
+BZ_PIL_ZH,2,日柱（自己與伴侶）
+BZ_PIL_ZH,3,時柱（晚輩與未來計畫）
+BZ_PIL_EN,0,year pillar (elders and roots)
+BZ_PIL_EN,1,month pillar (work and colleagues)
+BZ_PIL_EN,2,day pillar (self and partner)
+BZ_PIL_EN,3,hour pillar (juniors and plans ahead)
+BZ_MON_ZH,0,靠自己站穩，先分好工。
+BZ_MON_ZH,1,留意應酬與支出，金錢往來先寫清楚。
+BZ_MON_ZH,2,放慢步調，做喜歡的作品。
+BZ_MON_ZH,3,多表達、提新點子，說話留餘地。
+BZ_MON_ZH,4,留意外來機會，先評估風險。
+BZ_MON_ZH,5,整理收支，把小事做完。
+BZ_MON_ZH,6,壓力較大，一次處理一件事。
+BZ_MON_ZH,7,守規矩、建立信任。
+BZ_MON_ZH,8,安靜研究，也要保持聯絡。
+BZ_MON_ZH,9,學習與請教，適合找支持。
+BZ_MON_EN,0,Stand on your own feet; agree on roles first.
+BZ_MON_EN,1,Keep an eye on social commitments and spending. Put financial agreements in writing.
+BZ_MON_EN,2,Slow down and make something you enjoy.
+BZ_MON_EN,3,Speak up and pitch ideas; leave room in what you say.
+BZ_MON_EN,4,Watch for outside openings; weigh the risk first.
+BZ_MON_EN,5,Sort out money and finish small tasks.
+BZ_MON_EN,6,More pressure; handle one thing at a time.
+BZ_MON_EN,7,Follow the rules and build trust.
+BZ_MON_EN,8,"Study quietly, and keep in touch."
+BZ_MON_EN,9,"Learn, ask and look for support."
+BZ_ACT_ZH,0,和同伴分好工
+BZ_ACT_ZH,1,把金錢往來寫清楚
+BZ_ACT_ZH,2,做喜歡的作品
+BZ_ACT_ZH,3,發表作品與提案
+BZ_ACT_ZH,4,評估外來的機會
+BZ_ACT_ZH,5,整理收支
+BZ_ACT_ZH,6,一次解決一件難事
+BZ_ACT_ZH,7,把責任與規則談清楚
+BZ_ACT_ZH,8,安靜鑽研一門專業
+BZ_ACT_ZH,9,進修或向前輩請教
+BZ_ACT_EN,0,agree on roles with your peers
+BZ_ACT_EN,1,put money matters in writing
+BZ_ACT_EN,2,make something you enjoy
+BZ_ACT_EN,3,share your work and ideas
+BZ_ACT_EN,4,weigh up outside opportunities
+BZ_ACT_EN,5,sort out your budget
+BZ_ACT_EN,6,solve one hard problem at a time
+BZ_ACT_EN,7,agree on duties and rules
+BZ_ACT_EN,8,study one subject in depth
+BZ_ACT_EN,9,take a course or ask a mentor
+BZ_RACT_ZH,0,談合作，答應前看清條件
+BZ_RACT_ZH,1,找人合作
+BZ_RACT_ZH,2,重新安排，多留一點時間
+BZ_RACT_ZH,3,先把規則講清楚
+BZ_RACT_ZH,4,多確認一次
+BZ_RACT_ZH,5,談合作，答應前看清條件
+BZ_RACT_ZH,6,先聽完再決定
+BZ_RACT_EN,0,discuss cooperation and check the terms
+BZ_RACT_EN,1,look for a partner
+BZ_RACT_EN,2,rearrange things and allow extra time
+BZ_RACT_EN,3,agree on the rules first
+BZ_RACT_EN,4,double-check
+BZ_RACT_EN,5,discuss cooperation and check the terms
+BZ_RACT_EN,6,"listen first, then decide"
+BZ_PG_ZH,0,可以向長輩請教，或請家人幫忙。
+BZ_PG_ZH,1,可以找同事一起做，主動談分工。
+BZ_PG_ZH,2,適合和伴侶一起訂計畫。
+BZ_PG_ZH,3,適合帶新人，或推進長期計畫。
+BZ_PG_EN,0,Ask your elders for advice or your family for help.
+BZ_PG_EN,1,Team up with colleagues and discuss roles.
+BZ_PG_EN,2,Make plans together with your partner.
+BZ_PG_EN,3,Mentor someone or move a long-term plan forward.
+BZ_PB_ZH,0,和長輩或家裡的規矩想法不同時，先聽完再說。
+BZ_PB_ZH,1,工作的分工和期限，先用文字寫下來。
+BZ_PB_ZH,2,和伴侶先講好界線，也別太逼自己。
+BZ_PB_ZH,3,孩子、晚輩或長期計畫，留一點彈性。
+BZ_PB_EN,0,"When you and your elders disagree, listen first."
+BZ_PB_EN,1,Put roles and deadlines at work in writing.
+BZ_PB_EN,2,"Agree on boundaries with your partner, and be gentle with yourself."
+BZ_PB_EN,3,"Keep plans with children, juniors or the long term flexible."

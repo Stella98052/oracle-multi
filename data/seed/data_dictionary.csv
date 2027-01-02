@@ -1,4 +1,4 @@
-table,column,definition,unit,source_id,formula
+﻿table,column,definition,unit,source_id,formula
 source,*,資料來源登記：機構、網址、版本、取得日、原始檔,,,"官方檔沒有單獨公布日者，記取得日"
 position,lon,地心視黃經（當日黃道、含光行時與光行差）,度 0–360,JPL,原值
 position,lat,地心視黃緯,度,JPL,原值
@@ -33,3 +33,8 @@ aspect,orb,相位角度與名稱；orb 空白＝尚未使用（shown=0）,度,RE
 tag,code,文案標籤代碼,,RULE,topic＝主題；polarity＝順暢／挑戰／融合
 setting,value,全站計算設定,,RULE,見 note
 interpretation,summary,解讀文字（summary；advice），每組合每語言一筆,,NTEXT,combo_key＝星體_星座／星體_H宮／星體_星體_相位性質；兩星依 body_id 由小到大
+heavenly_stem,element_id,十天干的五行（0 木 1 火 2 土 3 金 4 水）；yang＝1 陽 0 陰,,BZREF,固定對照
+earthly_branch,hidden_stems,十二地支的五行與藏干，第一個是本氣,,BZREF,固定對照；採通行版本
+bazi_relation,direction,兩個干或支的關係；1 順、-1 練習；a、b 為代碼由小到大,,ZHW_BRANCH,固定對照；同一對可同時有兩種關係（如丑未又沖又刑）；兩支即論刑、天干四沖為本站採用的簡化說法，各派不同
+ten_god,direction,十神的方向：1 順、0 持平、-1 練習,,GJTS625,官印財食為吉、煞傷梟敗為凶；比肩未列故為 0
+cross_topic,houses,八字與星盤合看用的宮位（0–11，共 12 宮各用一次）與十神,,RULE,本案自訂的主題對照，不代表兩套系統等價

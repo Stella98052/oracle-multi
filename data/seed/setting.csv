@@ -3,3 +3,8 @@ house_system,whole_sign,全站只用整宮制
 zodiac,tropical,回歸黃道
 natal_orb,6,主要相位容許度（度），本案自訂
 transit_orb,1,流年行星對本命行星的容許度（度），本案自訂
+bazi_year_start,315,八字年柱：太陽黃經 315 度（立春）換年
+bazi_day_start,23,八字日柱：23:00（子初）換日；另一派 00:00，出生在 23 點後時畫面會提醒
+bazi_time,standard,八字時柱：出生地標準時間，夏令時間先扣除；真太陽時不同時畫面會提醒
+cross_band,0.25,八字與星盤合看：某宮從立春到年底的平均（四捨五入前）比自己 12 宮平均高或低幾顆，才算較好或較弱，本案自訂
+rule_version,11,八字與星盤合看的規則版本；改門檻、期間、配對或同分處理時加一，並寫入 changelog
